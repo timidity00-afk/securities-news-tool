@@ -3,10 +3,10 @@
  "sample": false,
  "industry": [
   {
-   "title": "증권사 모바일앱 민원 5년 새 10배 급증",
-   "source": "TradingView",
-   "date": "11.28 20:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DcWVXZDNVNmJaVHBqRjVQX3h4MURFb1ZCbnZZa3ZqYXIzcVpLNWVtNUhlZzhBYk1RczN4U0JPVUZadWktVU9mRWU2U0NuanF2S2RCQUxOQkRhV0U5Nnd0aW0wZjZfbFFW?oc=5"
+   "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+   "source": "매일경제",
+   "date": "11.29 06:04",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RRV8yUGJKWjJfT01GVTN5RDFBR3FQdzFZcXo1SU00NC1WZS1aa3FYVHZVbkNibzk2NnBad1RLelFOVlhWOTRHTlBlTXJZajdPdkZFNw?oc=5"
   },
   {
    "title": "바이낸스, 주식 선물에 증권사 유동성 연결 추진",
@@ -225,6 +225,12 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdHVXT0dLVjNuMUJxX0pGeWZyN0Fpa2VpYzhycUY2OHlvNXBFY2FxM1d6ZWJTaExtdEIza2ljb0dySE9Fd3R0bmI3Vk5kS1JXQ3E4Mjl2X2YxVlF4N2x5QzdYVWNQa2t6OHBF0gFuQVVfeXFMUG1DTktQTlRHbGxULWFhaHRueEVCeDlTbVNTbzdJdlJsZ3ZrS2FoWnc0eW1RUzZ2azJmTTBkRWt4RDNnaWh4MkdZNk5Xem9uZUY5YVZyNXpEX0JhQXIwdm5WenB0S3JlWllRT1pHeGc?oc=5"
   },
   {
+   "title": "[단독] BNK투자증권 차기 대표에 PF·트레이딩 전문가 등 각축",
+   "source": "MTN 머니투데이방송",
+   "date": "11.27 09:11",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05RzMxZ1ZjaVJWY25CcDJnREtPaWZaZHlKMWtyci1EY0kzU1dlQ25nU2l3blpjRlJCMm5MMEgxa25DR3pJOE5lM2JEamZXM2RxR2hFdEtzV3lScTdDY3BN?oc=5"
+  },
+  {
    "title": "[아주증시포커스] 증권사 건전성 훼손? 자본 확충은 얼마?…출격 앞둔 증안펀드 딜레마 外",
    "source": "아주경제",
    "date": "11.27 08:00",
@@ -243,7 +249,7 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfSTFfZEFHbEJ0Zld1VHFMRHZjQXVsYm5UUGtYVFliTnFrOEFPRUwyaDkzNjRXeEI4bVVvR2NXZTNwcTRGeHB2SnBUblh5eWpJOVVSOU1LY0RjcVVKNTl3MWhVQWJlZG5VS0xBSHJYT3duY1U40gF0QVVfeXFMUF9JMV9kQUdsQnRmV3VUcUxEdmNBdWxiblRQa1hUWWJOcWs4QU9FTDJoOTM2NFd4QjhtVW9HY1dlM3BxNEZ4cHZKcFRuWHl5akk5VVI5TUtjRGNxVUo1OXcxaFVBYmVkblVLTEFIclhPd25jVTg?oc=5"
   }
  ],
- "industry_updated": "2026-11-29 05:30",
+ "industry_updated": "2026-11-29 06:28",
  "industry_days": 2,
  "hmc": [
   {
@@ -523,6 +529,12 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6X2g3Vi1sZWlETW91bG1EZUpCeTBYN1U5RTlxd2tGV2g3RGVPVklsdERtdUZPSENsQjM3V3FhUWtibG9rWXAwbS1rME9RQVZtN2M0VkJCM2ZvbnVjWVAwMXFnd9IBZ0FVX3lxTE1Ba3BCTy11WnV1WDA4UGttTGVaUGVBS0VDRlItNzRRd0E5SzR2dEFsRE80Smh0OUtzZW5LU3RKV3ZrVUh4MEUxTDBjN3J4NkFEUEJERGlMRkJpVXc4STFVT29oSXg0M0U?oc=5"
   },
   {
+   "title": "[리포트 브리핑]카카오, '인적분할 후 카카오 AI 매수 권고' 목표가 39,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "11.19 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9peDVrNjh1NGpjU3JHYm9VZlNJNUxiNkVORnltNVBBWWtieWM2T1ZWOGJBS3dIanh0bXZPdWk0ZWh1T2lsMklVN1VhZ1RvWlhOYUxwSmpDWnM4UDJR?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]NHN, '국내 핵심 네오클라우드로 발돋움, 추후 일본확장도 기대' 목표가 100,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "11.19 17:00",
@@ -545,12 +557,6 @@
    "source": "인포스탁데일리",
    "date": "11.19 12:37",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNckYzbXFkT2N2R1ZOaFNJVlRxOTE3enhaRnNSeW1PbHBIbEljSjIzN3JLN3NodTVFQS1vMG1NamdxQ3p4cHpEQTh2Z1Ezd3FrX0VMY1k5Nkd4OURuNnJVYmJiUmVwZG1mbzFmVUVkN1ZoRWl3Ymc?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]카카오, '인적분할 후 카카오 AI 매수 권고' 목표가 39,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "11.19 10:54",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9peDVrNjh1NGpjU3JHYm9VZlNJNUxiNkVORnltNVBBWWtieWM2T1ZWOGJBS3dIanh0bXZPdWk0ZWh1T2lsMklVN1VhZ1RvWlhOYUxwSmpDWnM4UDJR?oc=5"
   },
   {
    "title": "[리포트 브리핑]크래프톤, '26년보다 나은 모멘텀, 확신할 수는 없는 실적' 목표가 280,000원 - 현대차증권",
@@ -607,7 +613,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcjgyNWQwRm5zZ3ZnczNYVUU4WlVYNXRJeHd6RnVCQldPNS02dTQ4OFpEOUhiTzhORGI0SXdpeHN4QWxhdmd6VHE3LXhMWlBnb2gtU3dYTm4wNlhz?oc=5"
   }
  ],
- "hmc_updated": "2026-11-29 05:30",
+ "hmc_updated": "2026-11-29 06:28",
  "hmc_days": 14,
- "updated": "2026-11-29 05:30"
+ "updated": "2026-11-29 06:28"
 }
