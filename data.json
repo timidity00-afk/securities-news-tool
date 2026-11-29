@@ -3,6 +3,24 @@
  "sample": false,
  "industry": [
   {
+   "title": "고난도 상품 심의 문턱 더 낮춘 증권사…금감원, 검사서 드러나",
+   "source": "비즈워치",
+   "date": "11.29 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VT1dubU9JeWFPOXdpaTduM0ZGeVE4YWs1V19jY010NzNZNWJZNjc0SThWMEdRa29heHV3ODRFZGtoSnNjWWRUaFFJOGtqbDR3QVJsX3o3WVdqT2JocC1IdmMyYUY0eWoteFE?oc=5"
+  },
+  {
+   "title": "금감원, 금융상품 설계부터 소비자 보호 점검...증권사·운용사에 기준 제시",
+   "source": "소비자가 만드는 신문",
+   "date": "11.29 12:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBka0kwWEVUWlppQXBIVjQtM3BEOUhEZ3lJMVpERkdsUzJIUF9IdXFLN1ExdHBYM2tRcUdRYldHRnlSLW5iTXZ4azlocWhlUkZiSm9nVWwzRjlTeEJmV3NLb1I2M2JuVFBMeFpHZ0dnS1ZnZGs?oc=5"
+  },
+  {
+   "title": "금감원, 투자상품 만들 때 소비자 불이익 점검 기준 제시",
+   "source": "뉴스웍스",
+   "date": "11.29 12:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNy1aNzhfRUVxY0Vsa3hVOFVhNHBjZm1TQWtLY3Vyb1pBMWpETV9XQTJLelRaOUdCbV93aDU2SHZxeWRuX2dYMTNWbG5SU3NrVmJwTmpCaU95b1ZFajdXWjZHRmxnTF9TY1p5bVgtMNIBc0FVX3lxTE5BR3hJeVo5Ym5YZ0VUX1lta1BhdU8tWnRUUVRLYldNR3Y4VGhGeVBabFM3RnliTEFfN1Y5ZHdHZ1BYeXFrN0J6dTBoek9lVmFRSXVENkswT0VNM1lwNGJVTGlQelgwMHhEV2tBd0FlVTJWbHc?oc=5"
+  },
+  {
    "title": "증권사, 연 5%대 발행어음 경쟁… 고금리 앞세워 고객 잡기",
    "source": "IT조선",
    "date": "11.29 08:30",
@@ -21,10 +39,10 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RRV8yUGJKWjJfT01GVTN5RDFBR3FQdzFZcXo1SU00NC1WZS1aa3FYVHZVbkNibzk2NnBad1RLelFOVlhWOTRHTlBlTXJZajdPdkZFNw?oc=5"
   },
   {
-   "title": "증권사 모바일앱 민원 5년 새 10배 급증",
-   "source": "TradingView",
-   "date": "11.28 20:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DcWVXZDNVNmJaVHBqRjVQX3h4MURFb1ZCbnZZa3ZqYXIzcVpLNWVtNUhlZzhBYk1RczN4U0JPVUZadWktVU9mRWU2U0NuanF2S2RCQUxOQkRhV0U5Nnd0aW0wZjZfbFFW?oc=5"
+   "title": "KRX 애프터마켓 첫 개장 앞두고 주요 증권사 잇단 전산장애(종합)",
+   "source": "뉴스통",
+   "date": "11.28 23:38",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQME5HRGRvS2s2dmRmTjQycXpPTEV2eHVsbFFDcmdVa1hyVlpoeEJKQjY3RmM3SEJLeVBfTXlRaXhCczdHVWVwUVBrb2lJR2xQNUlrT2diTnJxYVJ1Zm03WnpnLTlUb283YnRuaE9QTl9zYzVOc3FjcGhXWElEUEVxLU85Sng4YWZNZ3pXM0p3WlFWQ3F4ZTFjRTBTX2pkS3YyZ1JpWUFGd3V1dXJRTXFuUHRRdWlTekE0dEVBSlFKeG55N0lPT2pRRA?oc=5"
   },
   {
    "title": "VPBankS는 증권업계 30주년을 기념하는 일련의 행사에 함께 참여합니다.",
@@ -36,7 +54,13 @@
    "title": "바이낸스, 주식 선물에 증권사 유동성 연결 추진",
    "source": "토큰포스트",
    "date": "11.28 20:26",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTDFnN0t6WHJwM2x3dVdaZGI4WHZHTGh4YXNGWE9hMGRsTkVOb243Ujk5d3BhMGhyQXlsd000eW5DQUFvNHJ6d1RQWkhsT3NGQTE2ckRKb0w1dmJBTEVsVtIBZkFVX3lxTE9iaVU1SkRIMkRaYzY0ZURrU1p2SURhMGNRbzIwampEeHZyS2duaEhoZGk1V1JOWlgwTFNoRmM5amljVUZ6SnlySmpqSy1WUURhRkVEU3FkZGk2SllwREZZM29QWlQwQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iaVU1SkRIMkRaYzY0ZURrU1p2SURhMGNRbzIwampEeHZyS2duaEhoZGk1V1JOWlgwTFNoRmM5amljVUZ6SnlySmpqSy1WUURhRkVEU3FkZGk2SllwREZZM29QWlQwQdIBZkFVX3lxTE9iaVU1SkRIMkRaYzY0ZURrU1p2SURhMGNRbzIwampEeHZyS2duaEhoZGk1V1JOWlgwTFNoRmM5amljVUZ6SnlySmpqSy1WUURhRkVEU3FkZGk2SllwREZZM29QWlQwQQ?oc=5"
+  },
+  {
+   "title": "홍콩 ELS 사태 후 ELT 판도 역전…증권사 점유율 60% 육박",
+   "source": "Dosya Haber",
+   "date": "11.28 19:18",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VODNuQzJ2dndiQlBQLTNTNGRsZ0hPaHJJRXpZUkVtZnRlSU9Wc2Utak15YlIxWUl0cTlyTnV5Q3dodXBpSnlKY1VrRUVrUzVyR3lQQ0NZUHBYQ2FwNnhtZVd2R0JELWVRbkkxSEMybw?oc=5"
   },
   {
    "title": "11월 28일 모니모 모니스쿨 퀴즈 정답…증권사가 발행하는 상품은?",
@@ -49,6 +73,12 @@
    "source": "자본시장뉴스",
    "date": "11.28 18:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kNnV3VnV3NjExZkhqM2cyb0pGNDctNGVINU1TR3ltU0tFYlJzbUV2emZRVURZNlduQzlXcC1tWU5ZMUVFLURwbG5jZ1RRNWQ4N0JrN3dVNGhCcHpLaWxEemtHdjBlSTA?oc=5"
+  },
+  {
+   "title": "MB 그룹은 지난 30년간 베트남 증권 업계에서 구축해온 금융 생태계를 재확인합니다.",
+   "source": "Vietnam.vn",
+   "date": "11.28 17:08",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWhUcVVXV2t5OHRUTVZvMjZMRS1wZHhld014dW8yTllOMUtYYnpQSEx4MEhHYnNVMlh2STlNdFdrMFg5OWRLQy1yQ0RxeVlDS3k5c3pybjR3aG93NURScjgyVWl6cVVZWlFwQUFKMllVeWxsclhoNWx4QTVZTDdDOUlGbEYxUVk0U2tMVEJCOXhkZnBvOEVVeVNQTENNbXJ5SGRBd2xiQzIwZw?oc=5"
   },
   {
    "title": "증권사 말만 믿었다가 9억 날린 골프장 사업",
@@ -79,6 +109,12 @@
    "source": "뉴스웨이",
    "date": "11.28 08:07",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ec0R2TGRZWmRxZkI1bW12MERMNFFqZVpIazVzSDdnZ0Q3ZFBOT214M2V0VnVCc0tjZUJ6TEpPQTNpcTJ2THU3U0ltakhWTDdDN29QbVFpZzF6eGE0dlY5VEE2VkNBeFluQWc?oc=5"
+  },
+  {
+   "title": "레민훙 총리는 베트남 증권업계 전통의 날 30주년 기념식에 참석했다.",
+   "source": "Vietnam.vn",
+   "date": "11.28 03:45",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVBQZnV6Nm1BbTk3bzl2Y0pOdkFUeVZPTnMzV29lTm5QUHpxQVF4S0ctZ2pRS09LUE1KejZ6N1VlNGpnNnBQZEdGelA0ekMtaWdGbGw3aUx6ZUYwQWRNZXc0LW9TMWtJVnJ3aUwtTzlkUUtIcXZrRDhNVFlnRFcyOUdHNmhLRVI2NC1reEd6SGhRMWZVY2hrOFdBSnp1X2FnY0xTTnhmazVIMnk5VjF0UWxTT0RxX2ZkdWw0ZTFmdGpCZw?oc=5"
   },
   {
    "title": "[증권사 3Q 성적] ⑩하나증권, IB 충당금 영향…WM 실적 성장",
@@ -171,6 +207,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZkZJSGV5SXFyX2hSZ1hWbzJGUmlKV3ozWHEzdDZDZnIySWxqTWNMRXJaQ3BVYUhZZGdUZ09fY3YtdzRBdUY1YTlVMG1SSEdZbWROQ2d3MGVwZw?oc=5"
   },
   {
+   "title": "제도적 혁신을 창출하고 투자 환경의 질을 경쟁 우위로 활용하여 베트남 증시를 활성화합니다(*)",
+   "source": "Vietnam.vn",
+   "date": "11.27 16:56",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb01GSDctSDQxWXFMdTZjMm9XbWNtMFRxLW9LenNrS3FDLXdIM2hXcFJNc1pEX2dndFYwRnlOWDE4NV82SUQtSjg5cUdxb0FhdjNmYVFXOEl2SHN2N01QbUtRNTFmTW5PaGtUWlQycUxKVy1SQk1VVVB0YVMwaTFNRV9sSHdCbWhTa0o4azFqc3BHZEVQMzBmNXRDLUhiTVF3T1ZYNmF0X0lKYWxWSzBCdFBuVEhaaWRfQzBPNHM1QVVGOVRxSmt1SlgxZGR6QzBEUzZWMTdyTQ?oc=5"
+  },
+  {
    "title": "연말 앞둔 증권사, 주식·연금자산 유치전 후끈…“옮기면 혜택 드립니다”",
    "source": "데일리e뉴스",
    "date": "11.27 16:46",
@@ -183,6 +225,12 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVYmIwOXFEUkRnQWRBOEItQ3JVd1F0c0E5Zm83eExOcVFkLUNNblBUQ2VtWk52d0lBU2Q5dTI1cjFFSGNaWVIzUVRJdi1XdTBYaXJXcUZmbERrczJRUjFxSm53N0xXTmdjX2haUXlJNNIBc0FVX3lxTFBYSmNRODM3WkZHYV9PQ1A2VXdVUGJUNHdzOVNzX1p0Rzgtd2xVU0xyNW9ydFR1MWhsN1AyY21XeTF5a1owcFJKdmY2ZmJSc1RCcjdwTzVVQkhaaThUMWptZkszZXFJZWJhOFZhamJvTm43Rzg?oc=5"
   },
   {
+   "title": "일본의 한 주요 증권사에서 400만 건이 넘는 계좌 정보가 유출됐다.",
+   "source": "Vietnam.vn",
+   "date": "11.27 16:30",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkNGWjBXNklfZmlNNmUwQ3VQN1g5UTZfWkdCbUY0RGV3a3BtSXp0bkRTc2FZMGxOeVJfZC1VcElCSnU1YXNzNGdCVFVBU2FMUnRIeWZHaVc5SnpDU2pCZE5JRUxMQUhocEVIY1F5bjFrdHUybmZ2YU5kbDE0a01sQ3dYMjNfNFRfam1QRU9iNl94TDRlQWhkTWRobThPUVB3TjdDdmZIcS1tb2du?oc=5"
+  },
+  {
    "title": "[현장] 투자정보 분석부터 전략 설계까지···증권사, AI로 투자 문턱 낮춘다",
    "source": "서울파이낸스",
    "date": "11.27 16:16",
@@ -193,6 +241,12 @@
    "source": "더밸류뉴스",
    "date": "11.27 16:15",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lQVBlTGtxMVlJRUdYOHRocFZsMzVyODNsY001aGxoWFUxLTdOcVg4LXpwaVEyRjI0eGpueWczQ1NnUEN6bHA5aGUxekN6akF1c3ZCTQ?oc=5"
+  },
+  {
+   "title": "IPO시장 '한파' 4000억원 공모 무산···증권사 IB 실적 '변수'",
+   "source": "현대경제신문",
+   "date": "11.27 15:58",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWFlYTGVmOUF4T1FfdjQxcWtLVUx3MjNPMnNIN0dpZFBpV3k0Z3YzNzBma3FaVFFPTFBuWEZMbFBoc1FxTzl2VEhMdVhtNjE4azdhV0ZNUkxxMXIzanNZSU1aajZ6cEZL0gFrQVVfeXFMTVM1ZjRfbmk2T0Z1cDEyZ3I2UVhtWEpkZkJ6ZllVZm9IR1Bxamd0bm9OM1cwVzNUekJsZHdGcEtJNktmR0pjendDMTU1N3lGa3Atc0dqQ2ZCV0NNcEFZaXRvTGtFMjlpcDlNbXM?oc=5"
   },
   {
    "title": "[증권사 경영 리포트]'자기자본 초격차' 한투증권, 자본효율성 입증 '과제'",
@@ -219,6 +273,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MQTZkOURTeEFBWUthSzk0cFdMOG02MWJlNFcyRS1jQUxmZl9MemNQbVlzSTFzdWtVVllBUkppV0dsU2hmZ05nWjFiQURwZjBFejFfQTlweWhxd9IBWEFVX3lxTE9sNFZ2ckxSaWU2RmVqVHJ1aW9aLUE3Wk9ySGhBcUllZS1JMmxrMWJuMTA1N1E4Rll4b3VSckwzdDgwRExRdllyNzYyR3NiaUdVMk1vc0kyTHc?oc=5"
   },
   {
+   "title": "증권사 믿고 맡겼는데 '몰빵 투자'?…지점형 랩어카운트 부실운용·수수료 논란 도마 위",
+   "source": "와이드경제",
+   "date": "11.27 14:04",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FQXdGMWZiQ213eGx1X204QnVxVFU5cFVoTXJKN01mUHlYQzdDWG5veG1Wb21wWktIT2RDeEF6THpmR1ZNU19pSklaZzNkcW92OUloSmpNTGoyYkJKTUQtZlppdVJ6bXVOcERwRA?oc=5"
+  },
+  {
    "title": "증권사 믿고 맡겼는데 '몰빵 투자'?…랩어카운트 부실운용 왜 반복되나",
    "source": "뉴시스",
    "date": "11.27 13:51",
@@ -241,33 +301,9 @@
    "source": "Vietnam.vn",
    "date": "11.27 13:27",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVFFUV9fRHRqbzQ2LXlHdG9Gb2pwOGR4Q3V5aFUxNHdNc3hxTjltVllTQWM5dF9RSFFEd1BqbFk1MFMtRW9XeGhpaW1TMjVxblhpY0FvbWhEOGpuMVpuOHFUYVdGeF91eF9JUXBzNFd1ZlowQWNPekd1dk0wTS1OakV6TF9xYlVsMDlGaVgzOUszU2hPUHUzeDdqLUpoTURzZWlINXRn?oc=5"
-  },
-  {
-   "title": "레민흥 총리가 베트남 증권업계 전통의 날 30주년 기념식에서 한 연설.",
-   "source": "Vietnam.vn",
-   "date": "11.27 12:59",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1hlTmJOOXhpb2dTWkF5bXNzX0VpcHg5MHpjZkgzUnhMTHZkY2VlNkhJVUJIUzRnS25zYjNSUWw3M0lSRjNWQzB2dVhieVZsaTM4cC1hNDFhMjVpRUF0MHZ4WGNmMWRhTkt5d1lxVnYwaFlTbmVWMXp2RUFmcWl5dm42cmFPZEdmeWxPNFcxUEUzZUFhUE1JN3FlbEpqTU1TMlVHNDMwWXdwLWF3TW9LeGR5Y05JVDgxNW1pdFo1Yi1YOXhLRHRoRQ?oc=5"
-  },
-  {
-   "title": "2026.11.27.(금) 증권사리포트 \"세미파이브 - Make ASIC Great Again\"",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "11.27 12:35",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHhUaXhSTzFGVXhvbk1uT1VtVFFiMDZYX21POW42N2J1ZGV1b19waXZ5M24xbXU3VllRbllReVZERlNranlYLVlOZEE5a0ZXekVyYndNTUVPdEdwekI1QjY5V0k3ZFZvcll2YmRMVFRyV04yd2c4MnVsWUpHSm5kM0tB?oc=5"
-  },
-  {
-   "title": "금투업계, 자립준비청년 139명에 ISA 3년간 15억 지원",
-   "source": "화이트페이퍼",
-   "date": "11.27 12:25",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5NnFVMld0dUdGd0Ffb1NTSlplNUxMZG9aT2dtVnNIQ0U0OFRmSlNFbGhhOXhYcFBoLXh6RENrcEFYVU9Db2VWSGJhdHdBaTNLSTNFU0syc3JfNUJvT3owUjJqY1dfRl9keDZZQVFPb9IBc0FVX3lxTE0xOEdJaXlJc1dlcFNFcFJuTnBqSkdoSlNvdWFFZVlOLVhRc1dNWFNmYUZ0UmlTWmJDLUZPU3AtTUFPclFYU3hBMGFjYVlPX05mUzJaVXV1TDFjOTV1Zy1UeXZRV2VvelpVLVZkbXNuQjhGaVU?oc=5"
-  },
-  {
-   "title": "레민훙 총리는 베트남 증권업계 전통 기념일 30주년 기념식에 참석했다.",
-   "source": "Vietnam.vn",
-   "date": "11.27 12:05",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZYa3dDUHV5UDBIbXdSak1SVHEtbGNybHNkRGNaQ2FiVTRscVRhN2djVUZmVUIwZEk1WE5TTk5RY2ptNFhxd0llY1lOVTRXLWE3UFNYWHJZZF80dy0xNGd2UjV0bGJOeFZIWU45elBtNjRWNk1fRmNFcTdOemhpRWE2T2JFTHMxR3hoN2VNa0s3TW9IRDJVTkF6bkRmSzN5cmZJTk5IdXBMaTNaTVhhQm1XekY?oc=5"
   }
  ],
- "industry_updated": "2026-11-29 12:03",
+ "industry_updated": "2026-11-29 13:12",
  "industry_days": 2,
  "hmc": [
   {
@@ -347,12 +383,6 @@
    "source": "글로벌이코노믹",
    "date": "11.27 09:48",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhqRHdNRTcwOWMxRWQ5b2I1VVVkTjVHNUZqN3JITWlSZXc0cjRSMHIycTg3RkNLUTBrYkw0bEdURlNPVlBYMDFTVTBEbGhTT3ViRmd1VU1SYkxLLVloR1pkLTluM0o1WXZONjZ5SXdlTldabTByNWFBLTBTNFhuU3o2b2VQVUZO?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]로보티즈, '분기 실적보다 2027년 성장성에 주목' 목표가 415,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "11.27 08:50",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fcnRoRERjc2hpUmluV0I4Y3l0NjAxOEVEYkVSb0VIUVdDbXBJSkhLdHMwUFMxWkJIemlBYkg1UlpGYnZuTFgyanZ4WnJCZnY0dXNCbEdnLTFVOHJ4?oc=5"
   },
   {
    "title": "[리포트 브리핑]한국가스공사, '양날의 LNG 가격 상승' 목표가 49,000원 - 현대차증권",
@@ -625,7 +655,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcjgyNWQwRm5zZ3ZnczNYVUU4WlVYNXRJeHd6RnVCQldPNS02dTQ4OFpEOUhiTzhORGI0SXdpeHN4QWxhdmd6VHE3LXhMWlBnb2gtU3dYTm4wNlhz?oc=5"
   }
  ],
- "hmc_updated": "2026-11-29 12:03",
+ "hmc_updated": "2026-11-29 13:12",
  "hmc_days": 14,
- "updated": "2026-11-29 12:03"
+ "updated": "2026-11-29 13:12"
 }
