@@ -3,10 +3,28 @@
  "sample": false,
  "industry": [
   {
+   "title": "“증권업 몸집 키운다”…유진그룹, 다올투자증권 인수 우선협상대상자 선정",
+   "source": "디지털데일리",
+   "date": "12.01 13:56",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtY19Wc1lZQm44eWJDdEw5OWFkd0FHZEdybmxZdy1kcFJBZTg5RlBmQXRxNnVWNFBvNkZRSVpzTlpiY3ZMaVM0TDUtdEtWY1pMWDdhT3loTkhSNnJrY19MOEdDeE0?oc=5"
+  },
+  {
+   "title": "'빚투 개미' 늘자…10대 증권사 이자 작년보다 더 벌었다",
+   "source": "한국경제",
+   "date": "12.01 13:45",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WM3hYaUVrVnV1YzVnRjYwWEVNa1Z1YUJXRDZXZDREdjFmZDNuUkk1a0pLNTdjRXNjVnBrQWZETGUzeXJGcllueFYxemRFSlZVeF8ydHlMZmgwQQ?oc=5"
+  },
+  {
    "title": "호실적이냐, 내부통제 책임이냐…임기만료 앞둔 증권사 CEO ‘연임 시험대’",
    "source": "네이버 프리미엄콘텐츠",
    "date": "12.01 11:25",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnkxSE9UZ0FfMFplMndaODV1Zk9ZUjFTY1hDeEZmOERsU1dBWGtEcHVPM0N5ZThxQ1VjMmx3NU11cHI0SWx4LXVpUXhMYWNOWnhxZHJTTmRBcnBGWXNhbzJ4eHN0NlN6dlBSekQ0bHdtcjh5Zkl3aDJDTkpDaWo1X0djdw?oc=5"
+  },
+  {
+   "title": "현대차증권, 코스피 상장 증권사 중 유일한 지배구조 A등급",
+   "source": "화이트페이퍼",
+   "date": "12.01 10:38",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BUmNiWnA1NEZweU1zdDI1V2U0enJTUUxpbnk2M1EzQzlkODhMemgycng1WVN1TE1jcl9RQzRuaXFTQng3NGMxck1OcjBmMnVmTC1jalNBckdsY2hYSndSMThUSEVtb1dSYmpubVR4ZlfSAXNBVV95cUxPcGNoQndkWUpMNDY3LUI3d1JmTTZBLUZabC1QSWMxdlZBOUU4TW9naHJrekc5QVAwZzlEZHFjSElQY0pabU1LWFNCWTIzM1luV1ptR2dLZ3l2RlpSV0NYcUgwYldQZDYta2QxV2VUMllsMzlR?oc=5"
   },
   {
    "title": "한국투자증권·대신증권 CMA 3%대…증권사 9곳 줄인상",
@@ -53,7 +71,7 @@
   {
    "title": "호실적에도 복잡한 인사 셈법…금융지주 증권사 CEO 거취는",
    "source": "인베스트조선",
-   "date": "12.01 07:00",
+   "date": "12.01 07:05",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGl5U3ltTC1kcC1tSXFEaXI0amROZWxmUjhjWExyWUVoRklfZlFGcWpHLW5UQ3hjNk9NbFBVRFVSc3poQldFUkw0SjQxWUZiczhIWFUxN2tSaU5WTHdlRGxEeHVzcTFfU3NKUW82N2RlazdROW5lOGdCRm9qS2haVzN4aw?oc=5"
   },
   {
@@ -67,6 +85,12 @@
    "source": "뉴스1",
    "date": "12.01 06:45",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45ZHNTSjRwcnd4REZIRU9DRVF5X2YybURaTFhPYWZtU0tRMlhiZWlhUjVUczlkY0dBX3Jfdkl3X3hVM09ibFRUUl9oZ3VWeTdxTi04dEdzeUtCU05pV2x3?oc=5"
+  },
+  {
+   "title": "금융위 증권시장안정펀드 규모 확대 검토",
+   "source": "머니터링",
+   "date": "12.01 06:35",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rSXBRdVZkT19DTFlCblBOMVBBckJYWU1oNlVIOXg3X3FxTGtGekZ6QldPdzZzaFVTWnhDUVpDR3N1amJyNkdublRXX2xrZw?oc=5"
   },
   {
    "title": "증권사, 내년 코스피 상단 8000~9000…'상고하저'와 '상저하고' 갈렸다 [2027 증시 대전망]",
@@ -165,16 +189,16 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5RElEV0IxWHItR1l6bXFWZGkzNDlNTzhIanVNazJJRmVHS29yQmxERmkwZm9FN2dwU1g0Ymh0TjVlVUNFb21lREVDbU9OSzJKb3hjSFAwSEE0Q3FKREFGSzFIVVd4TUFhR09uRzIyVC1hMWJSNVHSAWZBVV95cUxQclZ6ck93Zi03QWdLM3FmajlGRUpkR2xwb1BaSHAxWm9sUFB4M0dObW1QOUhHNV9RVFFQOWlZdHE0SjNMWW4wcVlfZmNBanZMM2VpYnpKb1dYTlEwWUZvaEN0STJSb2c?oc=5"
   },
   {
+   "title": "[증권사 경영 리포트] KB증권, 전통의 BK 강호···활황장서 날개",
+   "source": "뉴스프리존",
+   "date": "11.30 16:38",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZzd6elNjLWJzMnY0dUJaR1BXRERod0IyeGNJbUJKNUxpd0tERmZtUm9hSDlyZmZKZF9OekNfRlEydXlwVmJVMVVzOTlncWZKeFRkSGdSMjNGa3BhOGpkTG1Zd1REcmZsVVZjWUJVUjFINlV2TGNJ0gF3QVVfeXFMTTFnN3p6U2MtYnMydjR1QlpHUFdERGh3QjJ4Y0ltQko1TGl3S0RGZm1Sb2FIOXJmZkpkX056Q19GUTJ1eXBWYlUxVXM5OWdxZkp4VGRIZ1IyM0ZrcGE4amRMbVl3VERyZmxVVmNZQlVSMUg2VXZMY0k?oc=5"
+  },
+  {
    "title": "증안펀드 몸집 키운다…증권사들, 추가 출자에 복잡한 속내",
    "source": "머니투데이",
    "date": "11.30 16:33",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tYUp0NDA3cmMtZkMzXzhMM0VMd2phOUVDMUdMTnJHQXZyZWc4T2E2X09WeUlIbkFBS3F2ZXIxQmtlWl95Ym92WUdSdVN1SkF4YU1ZVEhpbENoUlI3UUNEVWtRTDJ2QlE0OVBfU2dB0gFuQVVfeXFMTm1hSnQ0MDdyYy1mQzNfOEwzRUx3amE5RUMxR0xOckdBdnJlZzhPYTZfT1Z5SUhuQUFLcXZlcjFCa2VaX3lib3ZZR1J1U3VKQXhhTVlUSGlsQ2hSUjdRQ0RVa1FMMnZCUTQ5UF9TZ0E?oc=5"
-  },
-  {
-   "title": "[증권사 경영 리포트] KB증권, 전통의 BK 강호···활황장서 날개",
-   "source": "뉴스프리존",
-   "date": "11.30 16:32",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1cUhvVkpUU0NtMHI1MUEyMnUwRjB2MWp4UGRHZmVMel9EVmt6MUNUcFc1R19VSGFycU1peUJ3RVMtZTg3X0VPT2lyT00wajQwUk53WjI2VXRrN0JSZktpTVdGSEJnWGJQbGw3Ry1nRUhpMkHSAXdBVV95cUxNMWc3enpTYy1iczJ2NHVCWkdQV0REaHdCMnhjSW1CSjVMaXdLREZmbVJvYUg5cmZmSmRfTnpDX0ZRMnV5cFZiVTFVczk5Z3FmSnhUZEhnUjIzRmtwYThqZExtWXdURHJmbFVWY1lCVVIxSDZVdkxjSQ?oc=5"
   },
   {
    "title": "증권사, 투자 이후까지 챙긴다…서비스 차별화로 승부",
@@ -349,40 +373,28 @@
    "source": "오늘경제",
    "date": "11.29 17:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOFAtLTc1QTBGRHdKSS01TkFENTBqaVZMVXJ1NG5wM2ljTzd6eTFDSnZhekJDOThhNnJiallmMjl5MzRPcXJhYXptVV9yd3lUN2JjcFRHVVYtMnB3Q00wWTBzTkVrcTBPYlE2UmNWZURNYms?oc=5"
-  },
-  {
-   "title": "고난도 상품 심의 문턱 더 낮춘 증권사…금감원, 검사서 드러나",
-   "source": "비즈워치",
-   "date": "11.29 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VT1dubU9JeWFPOXdpaTduM0ZGeVE4YWs1V19jY010NzNZNWJZNjc0SThWMEdRa29heHV3ODRFZGtoSnNjWWRUaFFJOGtqbDR3QVJsX3o3WVdqT2JocC1IdmMyYUY0eWoteFE?oc=5"
-  },
-  {
-   "title": "금감원, 금융상품 설계부터 소비자 보호 점검...증권사·운용사에 기준 제시",
-   "source": "소비자가 만드는 신문",
-   "date": "11.29 12:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBka0kwWEVUWlppQXBIVjQtM3BEOUhEZ3lJMVpERkdsUzJIUF9IdXFLN1ExdHBYM2tRcUdRYldHRnlSLW5iTXZ4azlocWhlUkZiSm9nVWwzRjlTeEJmV3NLb1I2M2JuVFBMeFpHZ0dnS1ZnZGs?oc=5"
-  },
-  {
-   "title": "금감원, 투자상품 만들 때 소비자 불이익 점검 기준 제시",
-   "source": "뉴스웍스",
-   "date": "11.29 12:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNy1aNzhfRUVxY0Vsa3hVOFVhNHBjZm1TQWtLY3Vyb1pBMWpETV9XQTJLelRaOUdCbV93aDU2SHZxeWRuX2dYMTNWbG5SU3NrVmJwTmpCaU95b1ZFajdXWjZHRmxnTF9TY1p5bVgtMNIBc0FVX3lxTE5BR3hJeVo5Ym5YZ0VUX1lta1BhdU8tWnRUUVRLYldNR3Y4VGhGeVBabFM3RnliTEFfN1Y5ZHdHZ1BYeXFrN0J6dTBoek9lVmFRSXVENkswT0VNM1lwNGJVTGlQelgwMHhEV2tBd0FlVTJWbHc?oc=5"
   }
  ],
- "industry_updated": "2026-12-01 11:56",
+ "industry_updated": "2026-12-01 14:18",
  "industry_days": 2,
  "hmc": [
   {
    "title": "현대차증권, ESG 평가 2년 연속 업계 최고 등급 달성",
    "source": "뉴시스",
    "date": "12.01 11:49",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS0psNUFualpuRDF4aXRJbGJxNUJldG01RFJsR01qNWNtRmUtdG5YdlRvdzBzREsyLTZuM0dWNEM4WEg5RHBhOTlON0Y2clFNd3B5NmVaVTdzUVNFWUFtUtIBeEFVX3lxTE9mN1lYbUN4RFhfOFNWbFI1OEM5ekJPbTVPS09sNkxLaTg1X0dxRHZlZ1hxY2tmay1hTDVaazFfZnZQLUtaRmJlYzFPak1OM0JzVl9GbjI4TnlzTTVPR0hidUxjXzRUSnBWc09LM0FLWVBMQ0JaQld6VA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS0psNUFualpuRDF4aXRJbGJxNUJldG01RFJsR01qNWNtRmUtdG5YdlRvdzBzREsyLTZuM0dWNEM4WEg5RHBhOTlON0Y2clFNd3B5NmVaVTdzUVNFWUFtUg?oc=5"
   },
   {
    "title": "현대차증권, 지배구조 B+→A…코스피 상장 증권사 유일",
    "source": "www.ebn.co.kr",
    "date": "12.01 09:49",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50LVNvcDJ0M1FvMTFRdktoTWllQTNZbEotYU9fcDVhZ0NkRTAtLVd6SGNGNnA2LVFQU0x6YndXOElCMHVPajZGYjB5YWFTNmYwUUFuY0k2YzFuTEdiaUUyWVRfQ1I5RnAy?oc=5"
+  },
+  {
+   "title": "삼성전기, AI용 MLCC 수요 견조…밸류에이션 조정에 목표가는↓-현대차",
+   "source": "인포스탁데일리",
+   "date": "12.01 09:37",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dVdTV1Vqc01Wa1FRZjFoN1dOd2d3TjRJS0xjOElxY3FQTTd4Rmw3QkVsdXFPTVo3TGhhc1EyMWJMTEdIWDBZakozelJ4M0p2NUxkaGZTd0FHRWZpbjh1R2puOGg4bzA5V0k5WjA5Mk9XWE9fMVE?oc=5"
   },
   {
    "title": "[리포트 브리핑]티에프이, 'Memory의 Q Cycle에서 찾는 분명한 해답지' 목표가 130,000원 - 현대차증권",
@@ -467,6 +479,12 @@
    "source": "연합인포맥스",
    "date": "11.30 06:31",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CS0lpWmNDZDF1NUp4YmlLeENQYy1vR3lRQTBGVklqOVc0a0U4Tk50LTZaVHFvS1l0WlFTcVllRElMZEd2akw1VTQ4cm1MajhJbjZORjRWUjlxZVQyY1lHYTM1ZnMtYmFyM25lcFJabno?oc=5"
+  },
+  {
+   "title": "“매수 추천한 날 몰래 매도”…현대차증권 전 애널리스트, 가족 명의 주식거래 덜미",
+   "source": "뉴스로드",
+   "date": "11.29 17:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fajk1Y2xZVndDZXhxV1ZRWERGNFIzTHAwTjlHcThFbHRPT2x1RnpyU0VES0VLb3VDb2lmclhISm5VWUtKOFNSQUJuNXNHaHAwNkkyRXhKS2pKNGM0UjBORG1Lcko5STNvWVgwb9IBb0FVX3lxTFBmV3ZFZkkwVTU0dE1raTktMDN2NzVoNzFhVUJKaWUtWFZiQkdrNWhKd3J3UEFWQU9kN1FCSy1CNlhjZmp4OVcydU5Mb2VHNW84OE9MSkhpSzhLSnQwTmdKb3JXeHYyMW94NXdwamtEbw?oc=5"
   },
   {
    "title": "[포커스] 증권사 퇴직연금 적립금 감소 속 현대차·키움證 주목받는 이유",
@@ -595,12 +613,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85eThtTzJiM0swbmJFNEFMcS0xbVZNSVVVX0kwVjZkY1NHV0VOdVJZSllua09aTEE5VjhSSlFjbzhXUVZUbGtIZ1ZwbHFlTlhqNUItanliZzNKXzVqSWgwT08wVUQ2VnZwa0E?oc=5"
   },
   {
-   "title": "[CEO 직썰] 배형근 현대차증권 사장 “금융 통한 기회 확대·안정적 삶 지원하겠다”",
-   "source": "직썰",
-   "date": "11.26 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DYXNPMjA3Yl8tUFExYmMzYnN2b2FBWTNjTGdDa2Q5U1R3Vy1GNFV6Rnk0MVctcVp0Uk0tOTltRGQ4b0F1LVpYNmpIUVpZLVNiLUZpU1VrQ0d2aWJNVTBPZnllc1htRHJy0gFsQVVfeXFMUFJZQzFlMVRfRHpheTZELW41dVhQZDFxMEVyQ2x2dGFsZnlqeGR2QVZIWnQtMHY5YURDeXhWanpUNDJGVWVoZWd2dG1XbDV0azNkdzJURXJhVU1Ubmx0LVhjSG40dFg2NHFZWThG?oc=5"
-  },
-  {
    "title": "“불법사금융, 생계와 가정 위협”…배형근 현대차증권 사장 ‘사람 살리는 금융’ 동참",
    "source": "뉴스로드",
    "date": "11.26 13:59",
@@ -697,12 +709,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xamU5MmhHU0FzRUg1UXp2NFB6TmNVRWtzcG1TcnpWakNwckFhYlM2Z3RLSlE3QTBNVl9TVGdHSjhycl9vVTQ3T2hka0huOV9oOVFzMk1tb29SWHdLTndxVnUwOVBWbkgx0gFuQVVfeXFMT0kzWFJ5RHI1ZHVYT1kwQXVaQnZ6cFNKQVltTmhWalE1c3c2QjVZS1EzV3J3aDF5QkVOUzNDbzVaYjhBV3VSa1FWNllsSGRQckVEODQ1ZTJsZ0lnNUhZaWJqSWpHWExnVTBhM0syTmc?oc=5"
   },
   {
-   "title": "롯데웰푸드, 국내 수익성 회복·해외 성장 가속… 목표가 19만원",
-   "source": "S저널",
-   "date": "11.20 16:59",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Kd051SU5yMWMxaFZSTTFaNEpIeTNDM28zS1Vma1hBakZYdTU0bEJxWHNMb3BGOV8ybk43QjRCTmRoZU8xZ0xSQllQMlh4VE1EdUZwSmVQZ3dSeFdwUkQ0MGFhUXBBRDQ3a3M4YVZ3?oc=5"
-  },
-  {
    "title": "현대차증권, 달러 DLB로 133억 조달 나선다",
    "source": "한스경제",
    "date": "11.20 10:30",
@@ -739,6 +745,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15VkRfaldYejQ1aEtvajBuZ2t1TWV5dGZEWFFsdi1NVHp2M1g4WjJKMGxROE9fRWpwc21DTDVkdl95b2t4NjA0YnNMNXVnV0dKcXRHNWh5b3dOTzdK?oc=5"
   },
   {
+   "title": "[리포트 브리핑]삼성에스디에스, 'AX 수요 증가에 따른 성장 가속화 전망. 멀티플은 신사업이 결정' 목표가 300,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "11.19 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ejFLdzZaZUZyQnkycUFtdHpiV2VfdnFFb2pqLWNKR0NkQlc4a0x0TGltX2t2MWdQa3o3NmRtLWJjVncxUE56YkpvSzhXM3dodG9VM19HRE9NRmxS?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]크래프톤, '26년보다 나은 모멘텀, 확신할 수는 없는 실적' 목표가 280,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "11.19 17:00",
@@ -773,12 +785,6 @@
    "source": "뉴스핌",
    "date": "11.19 10:49",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13TjFSX2huRXBCNC01Vml6U0h3RGwyQno0dS1FNi1tNHc3ZnNaRU5TYWJqaUNsdFhsWmJtRTNYS1NZcy1zX2hKVU1Id25VWEx2MUd6akdQTU8yNzlL?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]삼성에스디에스, 'AX 수요 증가에 따른 성장 가속화 전망. 멀티플은 신사업이 결정' 목표가 300,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "11.19 10:49",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ejFLdzZaZUZyQnkycUFtdHpiV2VfdnFFb2pqLWNKR0NkQlc4a0x0TGltX2t2MWdQa3o3NmRtLWJjVncxUE56YkpvSzhXM3dodG9VM19HRE9NRmxS?oc=5"
   },
   {
    "title": "같은 모회사 출신 CEO인데…하나증권 vs 현대차증권 엇갈린 평가",
@@ -823,7 +829,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Qc0Q1bWxscUhUQUtncDZCXzN6WDhHblZibTBlVVl6SGhJellkSXdpU2RkemdmbTVzeFpZZlAtajF6dExBYU1rdXFSc0FKd3BWZ29CazNhSEFQR3M4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-01 11:56",
+ "hmc_updated": "2026-12-01 14:18",
  "hmc_days": 14,
- "updated": "2026-12-01 11:56"
+ "updated": "2026-12-01 14:18"
 }
