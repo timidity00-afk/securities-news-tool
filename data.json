@@ -1,5 +1,7 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
   {
@@ -237,6 +239,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zV1hUeEZCTEZvX1ZUZzY5RU5xdEtsQjJRVF93MC1OTndMRHZzQlAtUDE2YWVNR3JyYXZ0VzNmUTN6cElTZEJIbDVmRzN1LVRJYk0zemZmVjNQQ3N5?oc=5"
   },
   {
+   "title": "증권사 3분기 순이익 60.3% 급감…거래 위축·증시 하락 여파",
+   "source": "프라임경제",
+   "date": "12.04 13:51",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ2VXeVVqY2pDczJpcHlYVHFkckI5cFJsVFJKLW16WmdrYzljdmhGT3lBX0o5R0xCWkRpSVpWeVVPNzB4bzhzMGU3djBMb1B4UFZLQ2E0SG16MFNCbzFmSU4way1teVVVQWJTbDIxc2dKdw?oc=5"
+  },
+  {
    "title": "잘나가던 증권사, 순익 석 달 새 '3조' 증발…4분기도 거래 위축 전망",
    "source": "팝콘뉴스",
    "date": "12.04 13:26",
@@ -307,12 +315,6 @@
    "source": "녹색경제신문",
    "date": "12.04 10:29",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOERJajVvaHZTY0RVelAxcHF4aXRJYTdJUnZSWnJacXNtb2FzcVBURTM5V1RFTnZ2RDE2dERKWEs3T0wyOGVvUWhJLTJmRmtERzg2S2tqaXJXc2tucmVVbW5Ic0JaZ1N2?oc=5"
-  },
-  {
-   "title": "증권사 3분기 순이익 60% 급감…증시 하락 여파",
-   "source": "뉴스저널리즘",
-   "date": "12.04 10:27",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIbk1fQ21kM3phbVF6VDRhODg4TzByWjBrbHRyR0VzUm1MT04wVk11VFpBOW04bnl5TTkyckpWcFlOUWVvbmx6c01oSW1iR3NVbFp5eWo2Q1pPNWJRaG80QU5DQTFldTJqcEFz?oc=5"
   },
   {
    "title": "코스피 9000 뚫을 때 5조 벌었는데…증권사 순익 석 달 만에 60% 급감",
@@ -483,7 +485,7 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SWkJGQlU3bmJkVGZiQXQ2bWdPV2JDUTFCUkgwX19Rc00zdTV2OXVIalFpUDZNb0RhMlFkc1p3TEExNHoyY0wtRnpnSXNzTHBNTjJCcjFVOXpESlZkd1p5c2NfZw?oc=5"
   }
  ],
- "industry_updated": "2026-12-05 22:22",
+ "industry_updated": "2026-12-05 23:31",
  "industry_days": 2,
  "hmc": [
   {
@@ -933,5 +935,5 @@
  ],
  "hmc_updated": "2026-12-05 22:22",
  "hmc_days": 14,
- "updated": "2026-12-05 22:22"
+ "updated": "2026-12-05 23:31"
 }
