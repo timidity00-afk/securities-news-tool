@@ -45,12 +45,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbHRoQUdDcXRWRDFya0NHVWV2UUdhZGR4QWVQYXRwb1FQTzd0VlNEN1NSMlk4Ni1aVW12Z2NvUXZKeG4teF9DdHJNU29mZVkwWUFodURaeFRnRzdhMGZqQmNnaThHV2s?oc=5"
   },
   {
-   "title": "21shares 심층 분석: 암호화폐 자산을 증권사 계좌로 편입해 매출총이익률 87%의 사업을 어떻게 운영했을까?",
-   "source": "深潮TechFlow",
-   "date": "12.05 00:58",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEI3cE9fSXBDNEdWT0FYQm9wWWxyUHd6OFg4d1V5bktQNWhkNGxDbmp3T0hHODExamV1MGo2OVJmbm9iZ1g0RUZkcnctN0JVVDhiUnBMa094bHpRRXRMclhKUDVGdDY3dWs1ZXNWa0wySU01SEVXR0k1UUdUXzdJWl8tNnJieFZlV1JsWUJvWnlTdmxzcF9SZXRxcTZFWTlWd1E?oc=5"
-  },
-  {
    "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
    "source": "매일경제",
    "date": "12.04 22:12",
@@ -105,6 +99,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TWUs3WEFsRWxCTENnTXAyMzJxa1YwOHduVUVHbHVybWpzNFN0Y0pWLXViRzBXU01kZWRhMUtic0k5MG43VmN0OFRLZGpLMF9HQWdraWJTX0ticmtk?oc=5"
   },
   {
+   "title": "증권사 3분기 순익 60.3% 급감…주식·펀드 손실 파생상품이 상쇄 : 알파경제TV",
+   "source": "알파경제",
+   "date": "12.04 17:28",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GUGZCb1hWdTNwdVFDanlzWG5ZLWV6emNEbHdHclptR3gwRzB5V3lXblZOV3JGTEhWaDZsbks0Mlk1dndySkZ1RmdwanIzQzVoc2hvMUswM204UVdQNklGYjhkcDJaNnpyNnhvUVJ3?oc=5"
+  },
+  {
    "title": "금융지주 증권사에 부는 '투톱' 바람 [이슈 더보기]",
    "source": "뉴스저널리즘",
    "date": "12.04 17:15",
@@ -123,16 +123,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQXZxSUZOZHZ5OW9mR05RRFV1T01BamFPNFJBODAtRnNVdzc2LTl6WS04NHEwSUdlYVZSVy1qTzdIaXg1T0NyenBmNXhBdHpNX0FpdG9pUHA1LWg5a1FfYQ?oc=5"
   },
   {
+   "title": "H지수 급락에도 ELS 판매전략 그대로…증권사 4곳 경영유의 |",
+   "source": "연합인포맥스",
+   "date": "12.04 16:44",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90c0xCTUxKVld5VngwbUhTVEF0ZGRXQ2w1b0VMbC0wMWpVLUNMZWdja3FTZEd5R3h3MDVWamVYX2tnbllOQjZDRXdvaVJvXzlOY0tzTFRPbkVFQVh0TXNBTW9qVW5WVkF3QnluR1Fjei1MbHJv?oc=5"
+  },
+  {
    "title": "[더밸류 브리핑] 오늘의 증권사 소식...NH투자증권·삼성증권· 교보증권",
    "source": "더밸류뉴스",
    "date": "12.04 16:40",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIVldkQmp1TU9HSzFuNGJXYjRodmJiZDAxMjVzakRqQjVaMnl0WHdHYW1uN3FOb3hzRkM4ZmI0WWw5bkt4QWtWUHhzdzBfVmx6Mk1kTg?oc=5"
-  },
-  {
-   "title": "H지수 급락에도 ELS 판매전략 그대로…증권사 4곳 경영유의",
-   "source": "연합인포맥스",
-   "date": "12.04 16:37",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zTUJhS2hmSHR2c0R5Nnlxb1dfVnFTXy1pamtoZ1BhQ09BRXB4V05XLXYzWTY2OTN6YVN5TlV4TEdNdHphQlZXSHljb3lKTHlIamdidHBoaHZrTzlmV2JGUnAwaVFmYlVBZnpGYWxZazA?oc=5"
   },
   {
    "title": "“1250억원 베팅한 인도 시장”…NH투자증권, 현지 증권사 경영 참여",
@@ -237,12 +237,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZQ3BoMV9LdC1PUzFydkV3T290RWU0RllLQmFuM2phd3pzbVpSSS1wN1FDQ0QwUWlGWl9YQi1RZk5FNmN2Tm9QN0p2bUZocVdvNkdKYnZ3aFVKcFkzNExYU21VTVpnVXBIbUtOMtIBcEFVX3lxTE5VYmJCQ0FVeFN0Z3VMbndpLVoxNGNQS1c5TzhDLVFYLU13dWd3MU1PRTdkSnJJMUFYZTNMLUdHV2dCc2lWS1F4YmZQekx2OS1ILXlNQ2pEY19tNlZPUmI1WjBvVHc1SU1XaU43SmRGc0I?oc=5"
   },
   {
-   "title": "증권사 3분기 순익 60.3% 급감…주식·펀드 손실 파생상품이 상쇄 By 알파경제 alphabiz",
-   "source": "Investing.com 한국어",
-   "date": "12.04 14:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoelRERkxuSkZjcDJzemlvTEIwZGhNS2JSTFBRMU11MlNINndXMGhnSzFJT0dBTmhTaFIybm5lZjFicDhrSWljam5OV2tDeXRlYzI5Wi1RcFNDcDdTMGhiYVRva1lUUnRUNWR1WUtzOEk?oc=5"
-  },
-  {
    "title": "실적 좋은 은행장을 증권사로…진옥동號 신한금융 '자본시장 강화' 승부수",
    "source": "뉴스핌",
    "date": "12.04 14:10",
@@ -288,7 +282,7 @@
    "title": "증권사 3분기 순익 한 분기 만에 3조원 증발…거래 위축·증시 하락 '직격탄'",
    "source": "뉴스투데이",
    "date": "12.04 11:19",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIdGp5eGRCc2FBbGd5V1AzRmlTZnFEblZtbUF2bEhoa1I0dUdBOGVXODNlWVM3R2FkVVVTWTdtYUY2ZTJGSWp3YUEtVV9ONlBsZGlMajlGOUxjSmx4TFE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVVltSExoZWE4SG9jUmxSR3Q1NEo1SFc3SVNjZWhyRmZ6V0o1WWt4TjNlcGlmcHZLLTJBOXRjUTJWQTI2RXhsazJtN2VkeG12RFdtNFo4aGNMT0E?oc=5"
   },
   {
    "title": "“삼전닉스급 성과급 가능했는데”…분기순익 60% 줄었다는 이 업계",
@@ -369,6 +363,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwU1ZaQi1oX1FLYU80VElZOXpoVUhwU2dmVWlaNUlUeldfLWowZ1lWaU9VWVFEVElkaXZ2c2pubUd4UGg3T3diX2hONzd0U3JaZ1Rkc1BrTzZXd3lEc2dzaTRWQjdDUQ?oc=5"
   },
   {
+   "title": "신한금융, \"은행장이 증권사로\"… 신한의 자본시장 승부수",
+   "source": "PRESS9",
+   "date": "12.04 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1SlZ1Q29FOXlkMl9rMEE3c3pBTmY4eWxJZngxamkydDBHeVBVSE9YYlZ5cHpIbmlNVmxkMXBhS1pQU0VHejEwN3hVSmxid3dMaTk4OWY5UmlIREZ0MndUaWVEQUtnZw?oc=5"
+  },
+  {
    "title": "증권사별 예탁금 CMA 금리차 최대 0.70%P…채권북 손익도 영향",
    "source": "연합인포맥스",
    "date": "12.04 08:47",
@@ -381,28 +381,22 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXM0cFFrM0RNYmlYVS1XSG9LSnhHc1dVMGdHNkVYN2xjNl9kdF9VNVZuT3c4anlxTm1zeFdYV3NWeXVTLVBOcktsdTlsUzhacEd5dlBYWi1CRVNFTDZkV29JM2tBNF9RaE1IWHFMd0dkVXpUTkZ1ZnRXMzNaQ2s2NU1EQUZuWGZTM245VzRB?oc=5"
   },
   {
-   "title": "IPO 시장 덮친 '증시 한파'…한 달 새 4000억원 증발, 증권사도 비상",
-   "source": "금융경제신문",
-   "date": "12.04 08:15",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzMDludENnbjQ2Y2UyT2NEdURkUWlFQmlhVXdud3JTUk5VdU1FR1drU0xtQ0h5VUdUTUdLNTc4NzA2Um42QVNoeUNQZlFDUlJMZ0FZY3dUdVJKMnczTC1xZVdDVlFEZjJOLUk5QdIBb0FVX3lxTE90Q1BrRVYwTG02dVpSNEFoZkdVd1hFNnBuZWM5QnJhd0FVUy1oU2tFZXFaRTU5NFNDTk9WU2VKWmxZbXVLS2RHaGJZNUhHcFViOUxqc2tadE9kNmk4Ujk0R0RxcU5GdndCT09kSDlsYw?oc=5"
-  },
-  {
    "title": "증권사 3분기 순익 60% '뚝'…4분기 부진 속 반등 기대감도",
    "source": "글로벌이코노믹",
    "date": "12.04 08:11",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR21MRmotVHk4cnhjQ3lnN0JHU3BDcWN1b0N4OGJMMDdjbzBMQ2hHMm85dDhUZVRKbHJMYlp1YjZHTkdaRlUyR3F6bGEwZzJFS2M5TThWcWV6VDNnRDlxclVWWnNveW9GNHBUeXJsMklTTXJPVktCdEtBR2FHTEdQR2lPWnk4bnY4?oc=5"
   },
   {
+   "title": "증권사 순익, 주식 거래 40.8% 줄자 3조 증발",
+   "source": "스트레이트뉴스",
+   "date": "12.04 07:37",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80THlFS2g3VnVWVEl2RUNuTDQtbjI0M3dSZzNlSjhXUmZLLWJEUndMZW5HTUpsQWdqX1pjOGZnaUt1RjZMbHljbnhEYmotNmVKbDlXYWhEaV80RVR0ODlEYWZsNHByS0hvQWNyazVKeG5oeFphUnJj0gF3QVVfeXFMTzRMeUVLaDdWdVZUSXZFQ25MNC1uMjQzd1JnM2VKOFdSZkstYkRSd0xlbkdNSmxBZ2pfWmM4ZmdpS3VGNkxseWNueERiai02ZUpsOVdhaERpXzRFVHQ4OURhZmw0cHJLSG9BY3JrNUp4bmh4WmFScmM?oc=5"
+  },
+  {
    "title": "증시 거래대금 감소에…증권사 3분기 순익 60% ‘급감’",
    "source": "Chosunbiz",
    "date": "12.04 07:28",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUtIMmNXQUhfU2dKWHBVMjk1LW9aZ0tIRWU5emZwWkRhc0lnQ3VYRmRXTG9yQVZoQnY2S1dDRldSTTNNVWsyX1VfRk1nMUpTOWRBelFpM1NFZ0FlYUsyMnMwMU1UUk93Rm1fTlkzSll5d0ROdFhLUEVlb21TQ19XLWZhOXRDeHN10gGcAUFVX3lxTE5aRGZWSlcwdFZMdldmRGs4M0p4RmYxTUVyOW9MakQxaVJnMEJlaWREZlJMNGVMMmtwRDIyb0gzdkppSERTV0hhdXZvekVqQmwtOW5lVVpMWTJaQWlITFp4aml0empBRmlhVU9ITDdHMW5tV21xXzhjdDBBOXRFMjQxak10aWFQR3lRM05OUlZ5a0pmUEg4UERhLTBfZg?oc=5"
-  },
-  {
-   "title": "증권사 순익, 주식 거래 40.8% 줄자 3조 증발",
-   "source": "스트레이트뉴스",
-   "date": "12.04 07:15",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PRDh4cExUQ2ZDbmVEdV9vTEJ2dGRRczlMemE1VW9BbDhrcjZWYUl2OElCT0oxUjg2UU56UEhOUlhPWkxvOUdEREd5Umd5UE1ENVdYaG8yUUNkbnVvQ2tKaVlPVG9oYmVaYVp2SFFLd0hzRUHSAXdBVV95cUxPNEx5RUtoN1Z1VlRJdkVDbkw0LW4yNDN3UmczZUo4V1JmSy1iRFJ3TGVuR01KbEFnal9aYzhmZ2lLdUY2TGx5Y254RGJqLTZlSmw5V2FoRGlfNEVUdDg5RGFmbDRwcktIb0Fjcms1SnhuaHhaYVJyYw?oc=5"
   },
   {
    "title": "증시 꺾이자 증권사도 '휘청'…3분기 순이익 60% 급감",
@@ -453,10 +447,10 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MR3QwM0plb1F2OVdDcVZMbG5qUEJUTlkyOEU0M1ZyRGI1cFhON0hmRkpyeTgwU0hKRzFRdVVkU3NGUWtSUElpY3NWc0JRaTBjMFZnSQ?oc=5"
   },
   {
-   "title": "증권사 3분기 순익 60% 급감…반토막 증시에 수수료 수익 33% 줄어",
-   "source": "뉴스1",
+   "title": "3Q 증권사 순이익 2조619억원, 전분기比 60% 급감",
+   "source": "머니투데이",
    "date": "12.04 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SWkJGQlU3bmJkVGZiQXQ2bWdPV2JDUTFCUkgwX19Rc00zdTV2OXVIalFpUDZNb0RhMlFkc1p3TEExNHoyY0wtRnpnSXNzTHBNTjJCcjFVOXpESlZkd1p5c2NfZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10MkNGdE82Y0VnZnpucmNFX2VZNEY1a2dJQ2JfODJ4dWlFODJNc1RNZTBDNnJKV0dDZG9SRGtnUVZ6U2J4MVUwdFZZWnZHU1FoOEVfdzBuTDhtaVdYWjNiVUw3ekRDS0lvQXNHNzBR0gFuQVVfeXFMTXQyQ0Z0TzZjRWdmem5yY0VfZVk0RjVrZ0lDYl84Mnh1aUU4Mk1zVE1lMEM2ckpXR0Nkb1JEa2dRVnpTYngxVTB0VlladkdTUWg4RV93MG5MOG1pV1haM2JVTDd6RENLSW9Bc0c3MFE?oc=5"
   },
   {
    "title": "은행장이 증권사 대표로…금융지주 CEO 인사 파격 '시험대'",
@@ -495,7 +489,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGRGZBNUFtQUxRbG4zUWdmS3NVQVdSUkJoYjdMekg2SktQOThaWF9nOEdMemxkcXVnbjdSUG93N0Fyb3JNbzZaREhGVXZoVjNDQWlsVXN1QnRsT1pZc2hoUHZRanU0bFlo?oc=5"
   }
  ],
- "industry_updated": "2026-12-05 12:45",
+ "industry_updated": "2026-12-05 13:44",
  "industry_days": 2,
  "hmc": [
   {
@@ -955,7 +949,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EOUhTYnY5ZWpYelYzUEpjSlFkVXljbWlpaWFPNWREQVJQZ1BkMmwzZ1luRUo2WDNvTmtlb2k1UE80NlBIMlVtTHZuSUJDNzVtSElqS0ljaks0REpKVXhqMndHcEo4NWPSAWtBVV95cUxPRUJ1WWtzUEFac2NzdzdTNUhQNHd5cWZxaXA3dmFDUFpPSmUzTnFjS2FHY29DcC1ibGRrdFBCNGQwWlF4T1BjWC1MUG1uMVMxRURsdk9vSUNGSVZnNUhIRnVUeW03UXJwejZYaw?oc=5"
   }
  ],
- "hmc_updated": "2026-12-05 12:45",
+ "hmc_updated": "2026-12-05 13:44",
  "hmc_days": 14,
- "updated": "2026-12-05 12:45"
+ "updated": "2026-12-05 13:44"
 }
