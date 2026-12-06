@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "미국 주식 낮에도 거래할 수 있나? 국내 증권사 거래시간 비교하세요 > 뉴스",
+   "source": "진해신문",
+   "date": "12.07 01:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mRVVxSDdwNi1LcHhQYUQtbGdkZHZNSjJJalRjWUU1M2lHUFd4bWNBTUYzY3Z6d0czM2VzdXB0UlhYQ1hCdHR5QUF1RmR6THNOcEh0Tlhwc2xzQ3ZFVWN3R04takt0RU40cUpGdDZxaDZhMzRfV3hIUmgwZEY?oc=5"
+  },
+  {
+   "title": "나스닥 23시간 주식거래 12월 7일 시작, 한국시간 미국 주식 거래시간 확인하세요 > 뉴스",
+   "source": "진해신문",
+   "date": "12.07 00:55",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80UkFPMGtrWE9ydHE0ZGNpTkZVdF90ZFotT0dBaGVQVWFfQ2xQOEhhcWZBR3dNSldOX2NuNGh0dEVvQzFpb1VldjhlSjMyZk02cTB0S1J6My1Sd0lXNDdFb000U3J3Qmh4U0Z3am9VenVST0tvZnBVUVRpU2Y?oc=5"
+  },
+  {
    "title": "신규판매 중단·계약관리업무 이관 증권사 방카슈랑스 소극적",
    "source": "보험신보",
    "date": "12.07 00:00",
@@ -273,7 +285,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LQkdtUFUtTFkwbERqMXY3bllrR25ldzJVREsxWjMtVHdqRjRvRUFQOVV1akhSZk1CZEwyaXJIQjBKWGZ3VFBlWDFQWWNWaEo4STBFdQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-07 00:28",
+ "industry_updated": "2026-12-07 01:29",
  "industry_days": 2,
  "hmc": [
   {
@@ -373,12 +385,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFV2S2ktV1ZLcmVGaDlDcUN5TWgyYjB6aTd3aFBDQjBfLVBRVnZ1Ym5VYUVLdFhBLWRLRFp2LU1Ba3NoSEVyMEhfUmZiUmhNd0tnNnoySDYzUGlhSEVYbXVDaWV5VG11Xzg4aExjVkJreVM3TmFHOGVNZHZONFBKQw?oc=5"
   },
   {
-   "title": "현대차증권, 농심 목표주가 48만원으로 하향…매수 의견은 유지",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "12.03 09:04",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40ZGlXbEx1QVJ1TG0yUXhaZ0ZoR2dDU1B4T2RKdUdKZFhqNVNJeDBSeXJWMGRGTlp2Xzl6M3dya016X2ZTMHdQdGNkQVV5LWVhbG1N?oc=5"
-  },
-  {
    "title": "[모닝 리포트] 현대차證 \"농심, 해외 성장세 둔화…목표주가 17%↓\"",
    "source": "뉴스핌",
    "date": "12.03 08:55",
@@ -407,6 +413,12 @@
    "source": "뉴스핌",
    "date": "12.03 08:31",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xb3lpMFpmM3czRHAtclp0MkY4M2dUalo5NHg3amIwUjFidnQybXotREd2MW9HS2syLTcwVk5FRGpkak5MRC1hQkxTZzBxdFNxVlduMy0wN1hzZ2Zs?oc=5"
+  },
+  {
+   "title": "현대차증권, 농심 목표주가 48만원으로 하향…매수 의견은 유지 : 금융",
+   "source": "재경일보",
+   "date": "12.03 08:31",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tZnN2SUg4UEJ6QUNpT3cwZkxFMjNaQ1VCOUxQM0p0bXR6Y2VPM2J3dXh6aTcyenQ5b1ZsNnpRRmx5MUxTRVdmRkJVQQ?oc=5"
   },
   {
    "title": "[리포트 브리핑]아이에스동서, '아쉬움은 그만, 올라올 분양률에 주목' 목표가 19,000원 - 현대차증권",
@@ -709,16 +721,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TenUtUjZjSXNYNEV5SDNRa0FpR29fd0psVmRRWGllazc4dTUzN3Y3eENrV2s4Vmk1bXRfc19Fc1VLdGlXczVyNW11TEJtaU9kMGhwaVlLT1VuUnRaMDQyd3Q0V0g?oc=5"
   },
   {
-   "title": "[카드] 배형근 현대차증권 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
-   "source": "프라임경제",
-   "date": "11.26 10:52",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wZkJsd2JsVTRxU25sdFJlRVIzdFdGQVYzaXBrOUdvbW1oalZEMlJJbFRZVDlxUm1EWjI1T0VmY25uMVVELXRXY0NUQmZyTjZmYUY3MWVxZDg0LU5rVl80M093MFZuNk5OUmhwMHkwV3d5dw?oc=5"
-  },
-  {
    "title": "현대차증권, 금융사기 대응 역량 강화..‘사람 살리는 금융’ 동참",
    "source": "한국정경신문",
    "date": "11.26 10:47",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRHNhWVJtY2FzeVhuU0JlTE1FTWUyalFoYVVlOHJpYkxEYVFFZjZfLVdjTFJEcF9PcV90SEV3NjJndTlsbXhQWXFjUEpmVk50d2c?oc=5"
+  },
+  {
+   "title": "현대차증권, '사람 살리는 금융' 릴레이 캠페인 동참",
+   "source": "디지털투데이",
+   "date": "11.26 10:37",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83UGF3V25DeXBZVlY3ZUc2S19NY3o3eTRUaGF3eFVmZkxpQ0NjNzNoeUI2bm9GQnprcGpUZkhOQk5hb2N1UThyaTkzQ1ZpWmdMN1RmemNGWjhteDI0V2Z4Zm5hQWVPbDkyVlNfSWFISlM1UVk?oc=5"
   },
   {
    "title": "안지훈 현대차증권 연금사업실장 “퇴직연금 성패는 생애주기 맞춤형 관리” [퇴직연금 542조 대격변 6]",
@@ -775,7 +787,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EOUhTYnY5ZWpYelYzUEpjSlFkVXljbWlpaWFPNWREQVJQZ1BkMmwzZ1luRUo2WDNvTmtlb2k1UE80NlBIMlVtTHZuSUJDNzVtSElqS0ljaks0REpKVXhqMndHcEo4NWPSAWtBVV95cUxPRUJ1WWtzUEFac2NzdzdTNUhQNHd5cWZxaXA3dmFDUFpPSmUzTnFjS2FHY29DcC1ibGRrdFBCNGQwWlF4T1BjWC1MUG1uMVMxRURsdk9vSUNGSVZnNUhIRnVUeW03UXJwejZYaw?oc=5"
   }
  ],
- "hmc_updated": "2026-12-07 00:28",
+ "hmc_updated": "2026-12-07 01:29",
  "hmc_days": 14,
- "updated": "2026-12-07 00:28"
+ "updated": "2026-12-07 01:29"
 }
