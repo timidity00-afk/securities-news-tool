@@ -1,5 +1,8 @@
 {
- "notes": [],
+ "notes": [
+  "industry 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable",
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable"
+ ],
  "sample": false,
  "industry": [
   {
@@ -969,5 +972,5 @@
  ],
  "hmc_updated": "2026-12-06 08:26",
  "hmc_days": 14,
- "updated": "2026-12-06 08:26"
+ "updated": "2026-12-06 09:28"
 }
