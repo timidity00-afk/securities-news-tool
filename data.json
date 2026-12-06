@@ -1,5 +1,8 @@
 {
- "notes": [],
+ "notes": [
+  "industry 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests",
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
   {
@@ -807,5 +810,5 @@
  ],
  "hmc_updated": "2026-12-07 05:32",
  "hmc_days": 14,
- "updated": "2026-12-07 05:32"
+ "updated": "2026-12-07 06:31"
 }
