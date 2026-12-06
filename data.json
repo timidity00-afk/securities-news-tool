@@ -3,6 +3,36 @@
  "sample": false,
  "industry": [
   {
+   "title": "증권사 단기 발행어음 금리 인상…장단기 격차 축소",
+   "source": "자본시장뉴스",
+   "date": "12.07 08:04",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQzhIYl9DMklDbG5FcTZRUVFmeHhFcnBfYXZBbU5VZGdRMjF1UjNKeTFEVWVnS3RTQmxwS0tVU25wOXN2aVZCZ29heE16Mzg2OGFpa2oxLWV4bWlQOTA2bW10NnBnNm8?oc=5"
+  },
+  {
+   "title": "나스닥 23시간 거래 오늘부터, 오전 11시부터 낮에 美주식 산다…호가 차이 11배 함정",
+   "source": "경제시그널",
+   "date": "12.07 07:59",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54S3pfWVdERFJKYTcxZEs2dHhZQW9PUmVJQnJUS0pLNFJUT0hkTG8xVXplN2Vxb1FxWjdqLWlTLURxVEtSNkQ3b3lheTEzQmpZSGExU1ZHbTB1OUt6VGJWazljQlEyVk0wQmlrbDlyLTNBdHM?oc=5"
+  },
+  {
+   "title": "2027 유망 섹터 전망 총정리: 월가·증권사가 꼽은 업종과 피하라는 업종 (반도체·헬스케어·금융·조선)",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "12.07 07:58",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXBZTDZLdGdRbnFValh6N3d1MEJCY0lYdERaNnNLQnpaaDRkaUNZM1dZVFFsMW5uSkJrbmt0VUlQMVlHREpOT01KTmltbG9hUHFER3JSc1dobWhwX2FLSEFydVBpSnRuYnp5R2k3X0lNSjZTWV9NMU1aVHhTbk9hV3VwV043TWVnWHdTeGlUdlFJeUZv?oc=5"
+  },
+  {
+   "title": "에코프로비엠·현대로템…증권사 평가 최대폭 하락",
+   "source": "한국경제",
+   "date": "12.07 07:46",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hZ0Z5Q1VkcmN4UGZtN3VTYXRHaC1UeFNnOEtxNDRudjJjdVJSMTVGUUp6MWR4UUV1SFowN3dyTWQtM1NKR01WWTZqRFJfVGZ0bGpWa2RsaXo0dw?oc=5"
+  },
+  {
+   "title": "증시 살리는데 왜 은행이 돈 내나…증안펀드 ‘14%→50%’ 증권사 부담 확대 요구",
+   "source": "데일리25",
+   "date": "12.07 07:10",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZC1yS3VJSk9GbEptQ05IeVZwV0xPNUxqNnpNWjVQS3A4eDBCY2tTZ0VUdG1HbnlxRERhc0VRUXhKdWJkaGszcElCNE90cWJKZ0dnZGpEWXVmVk04WldNZWtoTWVTWVA0aUIyZA?oc=5"
+  },
+  {
    "title": "STO 시장 개막 두달 앞으로...증권사 '인프라·상품' 경쟁 시작",
    "source": "디지털투데이",
    "date": "12.07 07:07",
@@ -81,10 +111,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uajBxcEVsSmtMY0NYSlNoWVhVR0NOa2RrUHBULXU3dlNEVWRyb1FldjFkeG9GQnRha0hkYXZpNS02SzM1Mkc4VWdXaFFPV0dPX3JHcVBOdWI5ZENROEZSYzN3?oc=5"
   },
   {
-   "title": "[단독] 5대 금융지주 \"이익 본 곳이 더\"… 증권사 \"건전성 따져보고\"[증안펀드 분담 논의]",
+   "title": "[단독] 증안펀드 재편… 증권사 50% 이상 출자 추진[증안펀드 분담 논의]",
+   "source": "부산파이낸셜뉴스",
+   "date": "12.06 18:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTkg2b2lLM1RQUjdGYVRJT3EwZkNCU1N0cnRoUUhLZFhXZUxOVXlYTGZnakxFX2N1Uzh4dmlPNVBWYlBfd21rbEdrcmFxSy12a2JwLXNaYzAxeUVk?oc=5"
+  },
+  {
+   "title": "[단독] 5대 금융그룹 \"증안펀드 증권사 부담 확대하라\"...증권사 \"건전성 지표 봐야\"",
    "source": "파이낸셜뉴스",
-   "date": "12.06 18:32",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40SzZrS0ZpRFhiYjJxUHVqTHVGT29faEdfSEhXQmp6Y3RVNzJuRU5VWm1Rck9iOVlObmZZNWNWbEE3aDY3eUVzQXRQMkc4eDNBa1NKejRUVjRHZw?oc=5"
+   "date": "12.06 17:56",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RW8xWmF4U01GZG5WVmxtMDNld2c2V0JPVXM4M1VOblVMeFV1bVoxb3BmQWJWVDRBSF94RHpyUkZlVTBVU293RHRxbms5SjJCWmx2SE04Y0tGUQ?oc=5"
   },
   {
    "title": "[남기두의 눈] 현대차증권 지배구조 한 계단 상승…이제 실천으로 답할 차례",
@@ -133,12 +169,6 @@
    "source": "서울경제",
    "date": "12.06 14:01",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90bUVEMUpzNlRMNVBHVjhES0x2RlZDalRFRmJVaDNuM2xKZmhSWVo2X2VqUF82djBDVDZBNC1sanVZTXhzSi1BUGgwNU1QdnprMVHSAVNBVV95cUxQQ3FSa0pHTVFBLW1WamdZUWQ2NlpZYXFLdFhZMncyVkZTUnlhNldtTmFORjBfVHdFeXZleXM1dFJEVlNUWXZCdnVadjhOb216b2xPRQ?oc=5"
-  },
-  {
-   "title": "은행 해킹 불똥 튈라…증권사 연휴에",
-   "source": "이투데이",
-   "date": "12.06 13:41",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KMGVzOS1Gd05MUmlKbzdtTDM2MHRRSTBkNlU0dHV1Tmdzb0N4RVhBZkZENlpaVzBHRUljRXhYTW54TFowWnJha3BPci1FTUl4OTdWNGRKUzJXS1dXdEM5U1JOdEZLRzhy?oc=5"
   },
   {
    "title": "금감원, 증권사 내부통제 질타…“기본",
@@ -195,16 +225,16 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmpaVm5ZQlBUM1EyanJoakR0ZEtYa283Yzkyb0p1dWlQSVMweWVWOTAwbFhpVTg3VVR1RmhDNUVDRG14XzVqTVZSZHRnanN6Y0dNU2xjR1VmMWhOemFjOG5UTU0zb1FpLXg0NGhycGo3aTFWVFdfM01kNmJGT3lvTw?oc=5"
   },
   {
-   "title": "나스닥 23시간 거래 개시…국내 증시 수급 공백 우려와 호가 변수",
-   "source": "Dosya Haber",
-   "date": "12.06 06:54",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xSks2S1dHX3lMZXYzT3BtUG5iVUkyVk9iUFRIUmphMEV4YTBrZ3BDWFp0UGNRM21EODNKdkcxV0lFY2xJeTlFZE9UY0tVLWk2UTBDTE9vU20wbE5TQ2pVUUF3REc?oc=5"
+   "title": "70만원이라더니 130만원까지…개미들 돈 여기로 몰렸다 [종목+]",
+   "source": "TradingView",
+   "date": "12.06 07:57",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92T1ZNS1ByMVlZTG5EZkpNLTJTdW9laHN5VFdFSlZuaGZkX0FIbFBLLS1RNVg1SDFNTjMzWWFLWUpXR3pWSmM4dXBueWFnbHNvcUVNbVpsYWRGNUwwcDUxbnE0ZklrekFu?oc=5"
   },
   {
    "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
    "source": "연합뉴스",
    "date": "12.06 06:25",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TQUJqdkIxNzRsVlBRbFhpV3JvRFNodXBLeVVJRExxT2YzOWtieno3dWpvajJObklsNG9PMnhrYWxlVld2Y1hyeXFfRVhsamo1NXhtU0RNQWQ1WXJkZktqetIBYEFVX3lxTE1TQUJqdkIxNzRsVlBRbFhpV3JvRFNodXBLeVVJRExxT2YzOWtieno3dWpvajJObklsNG9PMnhrYWxlVld2Y1hyeXFfRVhsamo1NXhtU0RNQWQ1WXJkZktqeg?oc=5"
   },
   {
    "title": "미국 증시 '23시간 거래' 개막, 증권사 서학개미 겨냥 수수료 경쟁 대신 '거래 편의성'으로 승부",
@@ -267,37 +297,19 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WGRaVTJha0I3RTUxbmx2M1J4MjRXQ2tTRF9QdzlQOVdwamFreUNERzRueDU5WkhMeGsxc2JRclYxZjRzZ29YWkZwVkxvZFpMY2k2RmJn0gFbQVVfeXFMUFhCNUV1VkpNMGhxbDQ4RFc4RE12REtyV1NrSDloOHlGdXpXNU1MZF9sd0RYRlhPRGRMMXNKM2ZpUUhGNVY4NWR6MGY4RWtiRXB4bGlVRHZVYk1fZw?oc=5"
   },
   {
-   "title": "[마켓+] 증시 급락에 IPO시장도 한파···증권사 실적 '비상등'",
-   "source": "서울파이낸스",
-   "date": "12.05 09:30",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZmFqaGNhSXZsaDJ2RmRrREduZkJiNndhZ0RQZGNuUXVCZkNLeE9iZEdDVVRJTXJhUGVZRGNUWGFJWEM5dm5XOXUtWVViZGc5ZjhlVERVTFdqeWdLLTlFbnFNRmRyMVJnNnc?oc=5"
-  },
-  {
    "title": "국내증시 급락에 증권사 순익 급감… 내년 전망도 암울",
    "source": "매일신문",
    "date": "12.05 09:30",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BTldjc2VGcFg3WjFwaTFxR2RrazRaWjFwaEIzVUMxMkEzSkd6NHFVSjAxZVowalRhNTJJanp3dFRsR2IyY3FYYmRQR01lWGc5X1ZZWXZQWTFxRlRJMDh4RXJR?oc=5"
   },
   {
-   "title": "[美증시] 보안주 포티넷·아카마이 급등…양자내성암호 기대감+증권사 호평",
-   "source": "미디어펜",
-   "date": "12.05 08:19",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRdVNuQ09aQ0hHVXctbFY0M0RyZEh2d3prV2JMNi1JT1BteTRBc2x1algzN2lkby16cURjZng2R1JoM2ZJRm8tajdTeHpfcGMwbzM0Y9IBWEFVX3lxTE1ETmpGREFzT3d0NThKV0Q0ckljVkN6UHppWVQ5ZVdhNFkyYUYwdHJQVXdLTV9GdktDRGVCdm9MRFBXa2phNGFzQk51TUR3c0pKSDFCMmxNMEs?oc=5"
-  },
-  {
-   "title": "증권업계, 투자자 맞춤 서비스 재편…연금 납입 혜택∙수수료 선택∙美주식 호가 확대",
-   "source": "한국면세뉴스",
-   "date": "12.05 08:05",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kX01SRzZSTndDZklOVHlWLTh2SG96NVYzbV9JZjVVMFlkRm5nenlXSTJUY2RoeWE0TmZNRlcwUExxeUdZUXBRb01qdUlvekYyZ0pHZVU3d21KN1BiY2hEcXlCUEhueGRqWWc?oc=5"
-  },
-  {
-   "title": "증권사 3분기 순익 60% 급감…4분기도 부진 전망",
-   "source": "서울경제TV",
-   "date": "12.05 08:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TTWx1Tmw0dUV4ckJkc1NxbDlYYmJoYlpFM2dyS3Y3SzcxSkRNODd5YXc1VkJzdHN2cmRrWTVLSWtPV2N1RTByMXA3cHpkVVNELVlTbW5pNHQwQWhLQnp3VmdxWk0?oc=5"
+   "title": "[마켓+] 증시 급락에 IPO시장도 한파···증권사 실적 '비상등'",
+   "source": "서울파이낸스",
+   "date": "12.05 09:30",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZmFqaGNhSXZsaDJ2RmRrREduZkJiNndhZ0RQZGNuUXVCZkNLeE9iZEdDVVRJTXJhUGVZRGNUWGFJWEM5dm5XOXUtWVViZGc5ZjhlVERVTFdqeWdLLTlFbnFNRmRyMVJnNnc?oc=5"
   }
  ],
- "industry_updated": "2026-12-07 07:29",
+ "industry_updated": "2026-12-07 08:27",
  "industry_days": 2,
  "hmc": [
   {
@@ -751,16 +763,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TenUtUjZjSXNYNEV5SDNRa0FpR29fd0psVmRRWGllazc4dTUzN3Y3eENrV2s4Vmk1bXRfc19Fc1VLdGlXczVyNW11TEJtaU9kMGhwaVlLT1VuUnRaMDQyd3Q0V0g?oc=5"
   },
   {
-   "title": "[카드] 배형근 현대차증권 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
-   "source": "프라임경제",
-   "date": "11.26 10:52",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wZkJsd2JsVTRxU25sdFJlRVIzdFdGQVYzaXBrOUdvbW1oalZEMlJJbFRZVDlxUm1EWjI1T0VmY25uMVVELXRXY0NUQmZyTjZmYUY3MWVxZDg0LU5rVl80M093MFZuNk5OUmhwMHkwV3d5dw?oc=5"
-  },
-  {
    "title": "현대차증권, 금융사기 대응 역량 강화..‘사람 살리는 금융’ 동참",
    "source": "한국정경신문",
    "date": "11.26 10:47",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRHNhWVJtY2FzeVhuU0JlTE1FTWUyalFoYVVlOHJpYkxEYVFFZjZfLVdjTFJEcF9PcV90SEV3NjJndTlsbXhQWXFjUEpmVk50d2c?oc=5"
+  },
+  {
+   "title": "현대차증권, '사람 살리는 금융' 릴레이 캠페인 동참",
+   "source": "디지털투데이",
+   "date": "11.26 10:37",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83UGF3V25DeXBZVlY3ZUc2S19NY3o3eTRUaGF3eFVmZkxpQ0NjNzNoeUI2bm9GQnprcGpUZkhOQk5hb2N1UThyaTkzQ1ZpWmdMN1RmemNGWjhteDI0V2Z4Zm5hQWVPbDkyVlNfSWFISlM1UVk?oc=5"
   },
   {
    "title": "현대차증권, 힐스테이트와 ‘점프 챌린지’로 팬심 저격…스폰서데이 성황",
@@ -823,7 +835,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EOUhTYnY5ZWpYelYzUEpjSlFkVXljbWlpaWFPNWREQVJQZ1BkMmwzZ1luRUo2WDNvTmtlb2k1UE80NlBIMlVtTHZuSUJDNzVtSElqS0ljaks0REpKVXhqMndHcEo4NWPSAWtBVV95cUxPRUJ1WWtzUEFac2NzdzdTNUhQNHd5cWZxaXA3dmFDUFpPSmUzTnFjS2FHY29DcC1ibGRrdFBCNGQwWlF4T1BjWC1MUG1uMVMxRURsdk9vSUNGSVZnNUhIRnVUeW03UXJwejZYaw?oc=5"
   }
  ],
- "hmc_updated": "2026-12-07 07:29",
+ "hmc_updated": "2026-12-07 08:27",
  "hmc_days": 14,
- "updated": "2026-12-07 07:29"
+ "updated": "2026-12-07 08:27"
 }
