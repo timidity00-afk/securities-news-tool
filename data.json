@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "증권사 사칭 ‘가짜 주식거래 앱’ 주의보",
+   "source": "조선일보",
+   "date": "12.08 00:36",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2dxbHVOeFU4Qm9HM1ItTVpQczNaNGE3X0c5V21sZUo2WWRHR1VQd0VtOHk3VTNVaUoyUV9Pa1VNeUpaNTFYeFVzbUhNMkVWX0NKZTE0TTRiR0Q2bmhDRjFYZ3d0dUs5Y0JLTk1VelpTaGRnUzFtZEsteTY1TU1KNUdxQkNkVTd0ME1WTGZn?oc=5"
+  },
+  {
+   "title": "증권사 리딩방, 대표-직원-회원에 앱도 다 사기였다",
+   "source": "동아일보",
+   "date": "12.08 00:30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BM25TWHhwOXFkbE44dGJoUlg3T1Fmc0s0ZnZpSjlicnBWanhfNFAzN093MGNiS3M1Y3RzSHhXR2Q1QjRYUHp4ZWgxd3NuemlvVXRDSTg4NmFQSjZPTzNqaGxrUmdEZ21YMWRwZjNybkEwMnBlUkHSAWZBVV95cUxPZUVrVVlsbDRrblZNMVZzT1hmWVVCSUhXVVBXekNWalp2YWFiM1pkVzQxNVNuUzhBWVpnb21XaF82SjBFYW5rbHBPQnhCMDhiYUZ3OVRnR0hvTGJCcm45RWo5N0NzblE?oc=5"
+  },
+  {
    "title": "여의도｜증시 추락에 여의도 비명…석 달 새 순익 5.6조 줄었다",
    "source": "OBC 뉴스",
    "date": "12.07 22:37",
@@ -19,6 +31,12 @@
    "source": "KBS 뉴스",
    "date": "12.07 19:18",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CQVBUY3VQWEJaUEl3TmJrTzV4elNIcGhWTnFYLTE1VjNRTVotc1FMQmZSWkdoODN3d1ROVWxrcVZINFVmUEJQNlctaDZwRk1lbl9EZzJJRUZ6a2VUZHl0bEpjbzAzdw?oc=5"
+  },
+  {
+   "title": "[심층] '증시 구원투수' 증안펀드, 증권사 연말 곳간도 채울까",
+   "source": "오늘경제",
+   "date": "12.07 19:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hanRwRXpCeVA2MXNycU1vUnRCNldHUTA4cFE4ODdVaXc5dDVfeXVfdXpRVXROVVpDQ2ticGEtbzhJYlBqMFV3c3BqVEh4NU1UR250aXhzMmRVS2xtcEZBUmlNbnFBVmJWTU1hTGxoLThZcms?oc=5"
   },
   {
    "title": "금감원 '증권사 사칭해 투자금 빼돌리는 리딩방 사기 주의'",
@@ -87,10 +105,10 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZbEU1UW5LcWpjdndnS2NQYjZtZFNHOE0zTzU0NFdVd0g1dXd3MkxIa2FaNzFndnBuYnhyU0ZhSEdadXV4em9qd0h5WkUzYmFq0gFUQVVfeXFMTUZ2VEFJQlZZWjQ3RS1SbUJZcHppMmRLdnNneGRCWGZvbHQyN3RTYzZTZXpIaWJaTnZqVDZNMU9PQWFvY3ZOdVZKcWpEX3hSZl9idXRS?oc=5"
   },
   {
-   "title": "“나 빼고 전부 바람잡이였다”…증권사 사칭 리딩방 주의보 발령",
+   "title": "“나 빼고 전부 바람잡이였다”…증권사 사칭 리딩방 주의보",
    "source": "동아일보",
    "date": "12.07 16:40",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95c2Ntc0Y1d3ZqOU9fUjJDNksyODdERWZmejlYNm55WEZtMVpNSWZjYS1ZeHp1X3l0X3ZzbEJ4WGk0cEVsYmhvMmNYbUtNYUkycUktSHVyYUJtNUdmcHlqODNXVmxmUERFWVRMYUNVNUZodGJaNVHSAWZBVV95cUxPM0RXdGlsbmY3cTFmWG9OMWI3SzJacm0xZHlEazNSQjBUSXZvLU96ekNZbHo0YWFFWGtOcFBRUk4yZXdsLTBDRGZKLXdFTmlOSkFIZmNvTlZ4WE5JNXRZN3AtZHpKLUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zRFd0aWxuZjdxMWZYb04xYjdLMlpybTFkeURrM1JCMFRJdm8tT3p6Q1lsejRhYUVYa05wUFFSTjJld2wtMENEZkotd0VOaU5KQUhmY29OVnhYTkk1dFk3cC1kekotQdIBZkFVX3lxTE8zRFd0aWxuZjdxMWZYb04xYjdLMlpybTFkeURrM1JCMFRJdm8tT3p6Q1lsejRhYUVYa05wUFFSTjJld2wtMENEZkotd0VOaU5KQUhmY29OVnhYTkk1dFk3cC1kekotQQ?oc=5"
   },
   {
    "title": "증안펀드 출자 구조 재편…은행권 줄고 증권업계 커지나",
@@ -261,12 +279,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fUEtoUkwwRUl5WXBSdldmVl9SYUFyQm5MampfLVY3TGFBWXJfenhlT3RBY1R2eV8zeGNROF9sYkExd2lHaFpaZy1NZ2Fkeko1SmY2Z1hseFNQa0F4UW1QQU04Q0M?oc=5"
   },
   {
-   "title": "미래에셋증권, 통합 투자 플랫폼 ‘MAPS’로 국내 증권사 앱 시장 12개월 연속 1위",
-   "source": "핀테크경제신문",
-   "date": "12.07 14:04",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBncnI3SGVNRlYyV0tfam9RaGVnYXZQMGZRdTF3eTg3c0dic0piREpPdWFWbjBrT2thRGZsaXVvR2ktSmFGakVKUlkxZEtpZFJOdVBoVlFyU0hDekNPZk40bzE0blA1VFZF?oc=5"
-  },
-  {
    "title": "증권사들에 이어 자산운용사들도 3분기 순익 93.5% 급감 : 보유증권 투자손실에 10곳 중 6곳 적자",
    "source": "허프포스트코리아",
    "date": "12.07 14:03",
@@ -279,12 +291,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mYmJSbm9uSlhoQWkycndQMU9QYmJIR3pLS2EyLWhSOXBOcm12cmk2RXVadmowNjFBS3ZOVm1nQzBTbmRJaXo0UmVOdTlOY3VjU3JoRFZMUGEtUWp3LWFOZFFyZmtVV3psVHVB?oc=5"
   },
   {
-   "title": "금감원, 증권사 사칭 가짜 주식거래 앱 주의보…투자 리딩방 피해 4717억원",
-   "source": "포인트데일리",
-   "date": "12.07 13:35",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZZ2QtODJWUVZyclZVRHB1b0RRXzhKamYzZ3hHMVBXWks3cVo0UExvQ2dWRG5uSFRlUHE1V0Q2WldjYzhEQlRXVWNab3ZObHV2aHpFSTZpeGZlUUktTzN1ZkxlVTFLQ2x6WW01SlhKY1fSAXRBVV95cUxObTVqYVppM2ZsalQ5MU5PUVhMSnFvVkpSMHlxZEs5aUtKUndxdnNPOFJhcHFMcHg0RVA4R01HUGdKeU1UWjBjeWMwMU5wQWUxZ3llQzhLNUVUQUtpbmE1Y2hpRzE5MjduVmVPcDFuaGdtQW1KWQ?oc=5"
-  },
-  {
    "title": "70명 리딩방, 나빼고 69명이 바람잡이였다…6억 입금하자 연락두절",
    "source": "매일경제 마켓",
    "date": "12.07 13:33",
@@ -295,12 +301,6 @@
    "source": "매일일보",
    "date": "12.07 13:04",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kbkdvMG4wRHlQLXJoVU1hcElXZmxYd2xObkp1R1QxeGJuMWs5X0ZsNUJvMDhYMnlqam8xYTRZeXRwQlhSVHV2RjFhbEZwUWhscmRoNEFwclYwWFdad2ZzbU56anc?oc=5"
-  },
-  {
-   "title": "[2026 결산]발행어음 9사·IMA 3사 체제···증권사 조달 경쟁 '본격화'",
-   "source": "현대경제신문",
-   "date": "12.07 13:03",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MzUwd3NtZTc5OEtSTmh3bzhmcjhHRVBaTXdFSHFZbTVYdjdzVnFLTndqSk5zWmJ3N2hfbUJsYXpWTktuNkhsUmFBaTFDb291NF9HTFZTdklhbVpmWlpoQTFJeGYzV0xFY2M00gFrQVVfeXFMTXkzNTB3c21lNzk4S1JOaHdvOGZyOEdFUFpNd0VIcVltNVh2N3NWcUtOd2pKTnNaYnc3aF9tQmxhelZOS242SGxSYUFpMUNvb3U0X0dMVlN2SWFtWmZaWmhBMUl4ZjNXTEVjYzQ?oc=5"
   },
   {
    "title": "미장 23시간 거래 시작...'대목' 왔지만 당국 눈치 보는 증권사들",
@@ -357,16 +357,16 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kTUVld2JCamw1M3lIY09KbzN4ekptc2ZqOWtqck91ZkRKMW5lOGwxYzctRXhVSlVzQVU4TF9lRWl1U2NwaXBzWFVoN0tCQQ?oc=5"
   },
   {
-   "title": "가짜 증권사 앱에 6억 송금…금감원, 소비자경보 '주의'",
-   "source": "파이낸셜뉴스",
-   "date": "12.07 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UaHNKOTdQT19KTkMwZmcweUhFanRubHRRdmlVSnJJM0Vnd0JweUdzb0lKVlVqaXFydF9kNlcwbHZTM3JTSHE0dFA2MGo0VkhGdlZuUjdpQzlTZw?oc=5"
-  },
-  {
    "title": "유명 증권사 사칭 사기 갈수록 교묘해진다…5060 노후자금 노려",
    "source": "신아일보",
    "date": "12.07 12:00",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Za0JTZzVEZ2R5RVZFamdEUGZuc1BNMW9YczltNnVGTUl6eFNoNnNUMEF4RmFGX0RTTW5MNTlsUGNHcVNndm5YLUppdnplaFhWSjN4X3JkNnRnVHI1cVN5c0lqaWEwR3Z6bjRJSU5iVVE?oc=5"
+  },
+  {
+   "title": "가짜 증권사 앱에 6억 송금…금감원, 소비자경보 '주의'",
+   "source": "파이낸셜뉴스",
+   "date": "12.07 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UaHNKOTdQT19KTkMwZmcweUhFanRubHRRdmlVSnJJM0Vnd0JweUdzb0lKVlVqaXFydF9kNlcwbHZTM3JTSHE0dFA2MGo0VkhGdlZuUjdpQzlTZw?oc=5"
   },
   {
    "title": "제각각이던 증권사 차이니즈월 기준 잡는다…금감원, 표준내부통제기준 개정",
@@ -385,12 +385,6 @@
    "source": "자본시장뉴스",
    "date": "12.07 12:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoOHNTVkVzeHliLXFqOUZhSWdaRm4ybDdydFRuUHJ6TjdRTVphSVRiaVhDalBOWFhJVlJrZ1pNM0FjdU9NZzhZYlh4NTJmX0M3NnFreXBsNG03VkRzMk13dlo4V0J5d2c?oc=5"
-  },
-  {
-   "title": "“은퇴 자금 한순간에 증발”…증권사 사칭 ‘가짜 앱’ 사기 주의보",
-   "source": "www.dt.co.kr",
-   "date": "12.07 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xTUU3Yzlka3N3REx0alpsOEducXZZVGlIVThjWVJ5eE51LWowbnVnZmxValVRM3JPWnQ0Z0RFSVRwM1hWMVVlcFNJSWR0QQ?oc=5"
   },
   {
    "title": "증권업계 연말 인사, 각자대표 체제 '대세'로 확산",
@@ -459,10 +453,10 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MDRIdVZKbHFJdDM2SVJ5cVUxRXNiR3FjZWRnMGVKNllhbHpJR2h0RDJEOXl3aHZ4cEFrTTdPX2VHZkVqZFlOZWVQWEgwTXVtOUJqR2lyc3ZGbzFqY19OVXFiWGI4MzJvZXA4TkRR?oc=5"
   },
   {
-   "title": "지난주 증권사 CP·전단채 11조7천840억원 발행…금주 만기 6조2천193억 |",
+   "title": "지난주 증권사 CP·전단채 11조7천840억원 발행…금주 만기 6조2천193억",
    "source": "연합인포맥스",
-   "date": "12.07 08:32",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TR1FfVmczdTVRYUhYakRTc3JydWJmSEcxclBWbHZVQWRHNjhyZDQwbk9DbVNadGttWjNDNVRiTEZxTVZyRTVoTDlsTUw0MmYwR2J0RWxHMy1sNkN2Z2NDdzEyWlAxSHo4NHlDeU52VUEwUnNh?oc=5"
+   "date": "12.07 08:28",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oMEg1M25waWZ4Znp6dWE0WkY2M2hlZnVRSi14Sm9LaEtfR0pMTEgzWTFJUnpYTm5UQ25nS2dBU005T2xRam5JRGRkWktXclB2dXpFMnVpbm55UlQzZEVTVjJsamw4REpyZGozcXlsVGI?oc=5"
   },
   {
    "title": "연말정산 앞두고 IRP 갈아타기…은행 퇴직연금 6조원 증권사로",
@@ -499,9 +493,15 @@
    "source": "보험신보",
    "date": "12.07 00:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYk91a2hqR3RmSWx3ZnM3V2V0TzM3UjVLLXJ0a3dJV2FfX2ZLVExrQ0dxa0xEMktlVFhiMzA3WWN4NEpEdjRBZWNQbnBhbjhUazJlczd6RnFGMG9LNUNiZnY1SmhBTXRxcGZV?oc=5"
+  },
+  {
+   "title": "덩치·위상 커진 증권사…’투톱 경영’ 대세로 굳어지나",
+   "source": "연합뉴스TV",
+   "date": "12.06 10:18",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12NENaVHo2SVoyODlOWlZnVl9sRmdSSnR0eG9FZ1pIX2QyVmMzZXFEVlllbk5GT3R3MEhfR3p6QmY4VFgtZ2taLTRQa0dYRHAtMEpxbFJ3SXlWQXAwcXgtZU9IVWRPcFU?oc=5"
   }
  ],
- "industry_updated": "2026-12-08 00:23",
+ "industry_updated": "2026-12-08 01:42",
  "industry_days": 2,
  "hmc": [
   {
@@ -763,6 +763,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uYjYxdzlDZ05aWllzLUtSa1JNaEh3cHJxbV9nQWtrOTBlS1M3blFPM0RyNXF4elBFTU9zMjRBTlVRcTlTRVAxd2dQQjhrUWozakpQazk1WnpuVzVq?oc=5"
   },
   {
+   "title": "[리포트 브리핑]티엘비, 'SoCAMM2로 인한 Mix 개선은 PCB에 대한 Re-Rating의 근거' 목표가 62,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.01 19:43",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uX2Q2bW1YSFpCd1dkVlNPYmVWenVzR0VSTkQ1NEVxSjFnOEZMR1hvd1oyc0VoNHhtVHFvUTNHRnN0THRoNVU0c3RYdkMzWVJJdUJQenlmVGZCLUFR?oc=5"
+  },
+  {
    "title": "현대차증권 \"AI 투자 속도 조절론에도 성장 방향은 그대로\"",
    "source": "핀포인트뉴스",
    "date": "12.01 16:02",
@@ -784,13 +790,13 @@
    "title": "현대차증권, ESG 평가 2년 연속 업계 최고 등급 달성",
    "source": "뉴시스",
    "date": "12.01 11:49",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS0psNUFualpuRDF4aXRJbGJxNUJldG01RFJsR01qNWNtRmUtdG5YdlRvdzBzREsyLTZuM0dWNEM4WEg5RHBhOTlON0Y2clFNd3B5NmVaVTdzUVNFWUFtUg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS0psNUFualpuRDF4aXRJbGJxNUJldG01RFJsR01qNWNtRmUtdG5YdlRvdzBzREsyLTZuM0dWNEM4WEg5RHBhOTlON0Y2clFNd3B5NmVaVTdzUVNFWUFtUtIBeEFVX3lxTE9mN1lYbUN4RFhfOFNWbFI1OEM5ekJPbTVPS09sNkxLaTg1X0dxRHZlZ1hxY2tmay1hTDVaazFfZnZQLUtaRmJlYzFPak1OM0JzVl9GbjI4TnlzTTVPR0hidUxjXzRUSnBWc09LM0FLWVBMQ0JaQld6VA?oc=5"
   },
   {
-   "title": "현대차증권, 지배구조 B+→A…코스피 상장 증권사 유일",
-   "source": "www.ebn.co.kr",
-   "date": "12.01 09:49",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50LVNvcDJ0M1FvMTFRdktoTWllQTNZbEotYU9fcDVhZ0NkRTAtLVd6SGNGNnA2LVFQU0x6YndXOElCMHVPajZGYjB5YWFTNmYwUUFuY0k2YzFuTEdiaUUyWVRfQ1I5RnAy?oc=5"
+   "title": "현대차증권, 지배구조 B+→A…코스피 상장 증권사 유일 By EBN",
+   "source": "Investing.com 한국어",
+   "date": "12.01 11:05",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vSGRreUNnai16Z3k4cXJvQnFCdFZYX2ZqSnV3VTlfN1liOE1jcEc4dVVrRVFsbF8wRWxXMWpabnMxSGstN2cxV3RfQzVJNmxjalhlandtOWVCOEplUFZKeGNEaU9teHZpbXNMQ3dpVHI?oc=5"
   },
   {
    "title": "삼성전기, AI용 MLCC 수요 견조…밸류에이션 조정에 목표가는↓-현대차",
@@ -805,10 +811,10 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1Vlh1Slc4QThNeENLbHM4cTA0VGtYUFpFSmtRWWFLdlpUc0lQTDROOWJFenNGdFpJYm9uYjNjOGI3dWdaSHllckNwVGxkdFplWEhmcXBQUnV4eVFD?oc=5"
   },
   {
-   "title": "ESG 우등생 현대차증권, 2년 연속 ESG 평가 최고등급 받았다",
-   "source": "아주경제",
-   "date": "12.01 09:11",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xSl9MZWM4dmhIUWFTOTBvREc5d2Q0a3VhYXVMN1BiWUVrMEtlUy1TQWxPSGJiSWJwX0Q3bTRNOUNGQzM3THFIWUJyT3V2Y0U4MWp3cG0zYldMQdIBWEFVX3lxTE5uTnRveHVudl9SUFNMdWVNc2RPMENxQk5zZzJHelVreUIwOWs4VHZORjZPUU5Xa196ZkV0RW5obkpKNE9BOWxLVU5lTU92bmw4ZFNEZWo2SFU?oc=5"
+   "title": "현대차증권 \"통신주, 앤스로픽발 수급 충격 과도…비중 확대\"",
+   "source": "글로벌이코노믹",
+   "date": "12.01 08:51",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHh2TjdIRUZEMThPU3ZaWDh5NmRBSk9fUE1uOEtfMy0zeUhoREtVdVhDb2g1bUhYRDZJSk5jbkNQM1VxZUxJckFrdzQyTUlZYU9wdlFHN0VkTkVEUFZIYWhYWllUQndTb0gtUW1NZ0J1MUd0a3liQm1CM1hGRGM5LS05Ny05UURa?oc=5"
   },
   {
    "title": "앤트로픽發 충격에 밀린 통신주…“비중확대 기회”-현대차",
@@ -821,12 +827,6 @@
    "source": "쿠키뉴스",
    "date": "12.01 00:58",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5reWhrNWk4bzAtS0poVS1BMFBVRkM1U21Zb1d5SGlqWlBhT0w2X0xVQ2swYjluSUFyQUxMVHlab3ZiQ2d2Q3FicWE0N09XRFJmUjNnZjc0V0xzeVFidENxaU5SRQ?oc=5"
-  },
-  {
-   "title": "현대차증권, ESG 평가 2년 연속 업계 최고 등급…지배구조 A등급 획득",
-   "source": "Daily NTN",
-   "date": "11.30 18:01",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yUXFHZmEwOFVCbHBLck1Ca0VDZzMyS19GSFYtMHpBbWJ1S2NoYUxIeUZkbFFzWUxiaVpLeXVuWGRRdy1sLW4yNEdSV1BTS3gwUFUyLXZlVDliMnJKb3BmaXB6ajRNUDJkdlE?oc=5"
   },
   {
    "title": "현대차·기아, 모바일 로봇 '모베드' 첫 고객 인도…산업 현장 투입",
@@ -937,7 +937,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRHNhWVJtY2FzeVhuU0JlTE1FTWUyalFoYVVlOHJpYkxEYVFFZjZfLVdjTFJEcF9PcV90SEV3NjJndTlsbXhQWXFjUEpmVk50d2c?oc=5"
   }
  ],
- "hmc_updated": "2026-12-08 00:23",
+ "hmc_updated": "2026-12-08 01:42",
  "hmc_days": 14,
- "updated": "2026-12-08 00:23"
+ "updated": "2026-12-08 01:42"
 }
