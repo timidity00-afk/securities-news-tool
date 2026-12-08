@@ -3,6 +3,54 @@
  "sample": false,
  "industry": [
   {
+   "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출 |",
+   "source": "연합인포맥스",
+   "date": "12.08 10:40",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzFHTHJ2WGFxdnB1TjFNdzh1b0FNaERhSGNOTXYyYy1uQlB1dy1uNUE5eG5mQ2s5TFl4WFo4dWxMT09xRnNXOFRBZzJqaWVhb1NWRWVFUG5QbXJkUzJlQ2R0enJ5RU9oaC1qdTI2RTVEYUVE?oc=5"
+  },
+  {
+   "title": "NHN 'AI 브레이크다운' 증권사 발표에 강세…3.53%",
+   "source": "매일경제 마켓",
+   "date": "12.08 10:33",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0N3RjcHptNFFCeGhrYU5Eb0doLWFZemZ3WThiVy05eEJ0RXdSdF9YMlp4ZmltWlZfenpPV09UcC1wN21DM0hSeFh6RXc3Uy1pdXc?oc=5"
+  },
+  {
+   "title": "CJ, '다시 뛰는 성장판' 증권사 발표에 강세",
+   "source": "매일경제 마켓",
+   "date": "12.08 10:33",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3OGFtMFUtTnFIUktyU2Vaa1NreTd3T1Roa1pVVFBtenNxR2F0bGtHRjkzbVhEdjh6VndSSDhoV052dFJMUEQ4c2hrZEU0QVE2NUE?oc=5"
+  },
+  {
+   "title": "은행장서 증권사 대표로…정상혁, 신한 비은행 강화 '시험대'",
+   "source": "뉴스웍스",
+   "date": "12.08 10:08",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjVFNHLVBPdEdaOHIzR0M2RzZXSWgyVzBhbHhuVjd6UDhLVjNPYlRncU9qNHZLTkxYM2Znd095WnZKa1VDVGNRVUEzcVFMNnpFcjlCOGRpcXhBVVA2aUZSQTJfU3RwaHczTEpnSVh1SdIBc0FVX3lxTE43dFN3ZVdVX3BXLXMtZU1lSDJwejNqMVBNdmE4a3ZFRzB3enJqaDRhWTBudTd4ZllpNmZPS0dQbDhrV1BodzFNWFBQcE84UmZtY3A0OENrM01COEdiSEtRUkx6NTdTZjhpM0ZlTEo4dWo1eHM?oc=5"
+  },
+  {
+   "title": "[증권사 각자대표 시대②] 불분명한 책임 소재…지배구조 시험대",
+   "source": "연합인포맥스",
+   "date": "12.08 10:05",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40YmRHYWFDQUpGZF9CS1UxWm9CbFRldXNkSzBhUWdEbWdQaG0yRFBSdVZwWkgzU2ZKZG1kQkJqVmF1bU0zRTNHemVhMXJjNjA4am1jeFdYbG01WWdDTFNQYmppVjZSOXpTUmI4dE5NYjI?oc=5"
+  },
+  {
+   "title": "[증권사 각자대표 시대①] 모험자본 25% 시대의 내부 셈법",
+   "source": "연합인포맥스",
+   "date": "12.08 10:05",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMUFVSNEt4emozXzU1VnRzUWJzdllWZkp5RWdONkhjdnB1U1FDY2gyNXhRTF9aSVB4aktYR0o3Vkdrc1AyQlFGWjdEaWdWd1VoaFNJd1J1NGpRXzdvSmtxT0xza2RYeHl6ZXdJRWtZb2E?oc=5"
+  },
+  {
+   "title": "현대오토에버, 'AI 컴퓨팅이 넓히는 성장의 외연' 증권사 발표에 강세",
+   "source": "매일경제 마켓",
+   "date": "12.08 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wSXBlWjFLaU9uWFNINk9uVDY0cEhEbUZuTGR4dF81SE5QZnVvcGxBYlZNeTRQRDJ0MVkzdGM4T1g1eEJROHBjQWNtVFBXSzN0Y0E?oc=5"
+  },
+  {
+   "title": "미래에셋증권 MAPS, 증권사 앱 MAU 12개월 연속 1위",
+   "source": "핸드메이커",
+   "date": "12.08 09:16",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSkhhNFZmU1ZaVkp2QlFvZ3RkMEI2YzBucS1CeXdzZ0lnYlIyeXBNRXk5VnpvR01iRDR3QlY5ZHBpUFhXTzVNWFhJZjZKVHRnNzBtcHkwOFB1QzNCVzVQd0FrQkRRVUXSAWtBVV95cUxQTjIzSlpCODZ6TVZ4VGFCb2lLLURRVHF1SE1Ca0lBQU9jcEZFa0FYMHhTdHRVMU1DVnBRZjNGc2IwV1lnVC0yUG5TWXZjR2lXUm1FWjR4Vk9QUXEtNjlZYlBPbjhXakhzYTVIOA?oc=5"
+  },
+  {
    "title": "한국투자증권, 토큰증권 전 유형 발행 추진...증권사 시장 선점 경쟁 가속",
    "source": "디지털투데이",
    "date": "12.08 09:16",
@@ -291,18 +339,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTLXNNdkFyYVA1M3lFQWdlSzRueUpTWmZma280QUpYaEUtemVOWjMxVEN6eUZSc1pSNllYRlBhSHVKQndJa3pfQmpKaU5aRmlOODNFMU0xaXQ0LWVYSmNPRWVfVU1qZm9hcFFfb01WdWZUQQ?oc=5"
   },
   {
-   "title": "미래에셋증권 MAPS, 증권사 앱 MAU 1위…12개월 연속 선두",
-   "source": "더트래커",
-   "date": "12.07 14:28",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14aHplSEkxdlZNMXExYW9KcDNKSTU3a290a3lnOUdhOVlMaGV2YnA1WmE3bmNDbmxfOFFRS0ZUd1cwdFZnTUJmcTV2R3BodlkyRGFhQWt1a0M?oc=5"
-  },
-  {
-   "title": "미래에셋증권 MAPS, 증권사 앱 MAU 12개월 연속 1위… 이용자 362만명",
-   "source": "Korea IT Times",
-   "date": "12.07 14:28",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQZjBaMGlWWF9pODZsZjhBNHZVMUY1eVZwaWNqTFowNXRUc1N6UzQ4a29FSGtvaGFGVDI3ZGtuVWpNZjFudjZNMlh1YlBMWFNJUjNqcHQtYUhmMFlQWmJVdFhxTlhvcFREdUdTVWpNdnc?oc=5"
-  },
-  {
    "title": "[도전받는 제1금융권] ② 퇴직연금…수익률 찾아 증권사로",
    "source": "스트레이트뉴스",
    "date": "12.07 14:22",
@@ -321,22 +357,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fUEtoUkwwRUl5WXBSdldmVl9SYUFyQm5MampfLVY3TGFBWXJfenhlT3RBY1R2eV8zeGNROF9sYkExd2lHaFpaZy1NZ2Fkeko1SmY2Z1hseFNQa0F4UW1QQU04Q0M?oc=5"
   },
   {
-   "title": "미래에셋증권, 통합 투자 플랫폼 ‘MAPS’로 국내 증권사 앱 시장 12개월 연속 1위",
-   "source": "핀테크경제신문",
-   "date": "12.07 14:04",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBncnI3SGVNRlYyV0tfam9RaGVnYXZQMGZRdTF3eTg3c0dic0piREpPdWFWbjBrT2thRGZsaXVvR2ktSmFGakVKUlkxZEtpZFJOdVBoVlFyU0hDekNPZk40bzE0blA1VFZF?oc=5"
-  },
-  {
    "title": "미래에셋증권, 증권사 앱MAU 12개월째 1위…삼성생명, AI로 보험 자동가입 설계 [금융오늘]",
    "source": "시사오늘",
    "date": "12.07 13:45",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mYmJSbm9uSlhoQWkycndQMU9QYmJIR3pLS2EyLWhSOXBOcm12cmk2RXVadmowNjFBS3ZOVm1nQzBTbmRJaXo0UmVOdTlOY3VjU3JoRFZMUGEtUWp3LWFOZFFyZmtVV3psVHVB?oc=5"
   },
   {
-   "title": "70명 리딩방, 나빼고 69명이 바람잡이였다…6억 입금하자 연락두절",
-   "source": "매일경제 마켓",
-   "date": "12.07 13:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Jb1prMXdfQ2U5UFBEbkd2ZXhJeUpVcjNXYVJsUk1XZDVkdEhjQTVsWjZVNFZMV19SRmJkWW1iQWxyQVV2cHJjUExYN2FuTVk2MlE?oc=5"
+   "title": "미래에셋증권 MAPS, 증권사 앱 이용자 수 12개월 연속 1위…11월 362만명",
+   "source": "알파경제",
+   "date": "12.07 13:34",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yazZ6dXVYUzFDNzFXVGxwRzhPRDlKZzdKQlY0c0V1U3dQbUtwTHRkVGFYQktVbVdRcElkUWpPWVFBMzZSMmtBMEU5QmRlbWVxdWZBZ3V1eVlrUVNZekhuLUExS1RHZUdaZ3dqMUVn?oc=5"
   },
   {
    "title": "미래에셋증권 MAPS, 12개월 연속 증권사 앱 MAU 1위…11월 362만명",
@@ -367,12 +397,6 @@
    "source": "산경투데이",
    "date": "12.07 12:43",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlODY3RXNTalkxbkZGZUZFcnFVZFRUWm1jcWJJLVlXU0diaktCSUE1OG80Wkc1SnZzWm1CMVFxUEZCM3RDR3FDbU1QYXhvVkNISmppa0d1ZWtZREpNWVdGOGdKOXVPc2VPdkc4TUNwNW3SAXRBVV95cUxNZ3VKbi04OVBoUlhXLUZ1d2tkVFBPWDZkMWR1UXh2SlpSZjBJUTZfSzZaV3hIWlJ1X3hSVmNfenc1RVB0SElCWjlEQVR1SDJBZnF6b0VCUnR2bXRXek1VYnFMQmFOazJkdXo5NlFOdF9PSm1LbA?oc=5"
-  },
-  {
-   "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 노후자금 6억 다 털렸다",
-   "source": "조선일보",
-   "date": "12.07 12:13",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXMtMFpxMEN6bUpIVEwzOXNvblczX1pCU09JSFVkM3Z5RlB0VXRvSnB2a0VmZmlwX09tTVZrdWpubjZIMkNkbG11emV4cWVtVHRHT3ZUOXdQZFg5MzNmVi1wSk9yVnVnMEptQ3VRNzlCWk9LV0tZY2xpeTRfN1VXMVBtRTFPdFdxc1JoQzBB?oc=5"
   },
   {
    "title": "증권사 발행어음·IMA 시대…'차이니즈 월' 높이는 당국",
@@ -417,12 +441,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yQWdQdFBHX1NrbllXQ2ZoeGxzTGVsOVFiY3VySUZOdVJCUzNVaUhYZFBrNTlCVk5kTGlQbVVjUEhnY1lqOXhXNG1LUTIwSktrWWNaSV9UclZINUdOLVJDaQ?oc=5"
   },
   {
-   "title": "\"유명 증권사 앱인 줄 알고 깔았는데 가짜?\"…금감원, 소비자경보 발령",
-   "source": "뉴시스",
-   "date": "12.07 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYYkVHbV94NEdvYU4tTzVJQ3lMMG9Ed3VfczJ0R0pPMnh5OU5zQVBPWVhDVlBvdGtwS2lSM2J1Vkh3eUxpMjEwRVBiVDU3WmtuV1pabGs0VFRGQUdnVTh2X9IBeEFVX3lxTFBPNUVLYnZrZXB1dTBBT05YdzdRUU5ubkFsYnpDeFlELXIxRWdDUVhiN1RmMFpqeWhKSUpzSGhKSDQydlZMZnV1aHduNGt6WDhFS2VqRVBXelRBeGFYc25DbV9FLWdwRWVMM0YxQzR0V2NPdHRGWExDNQ?oc=5"
-  },
-  {
    "title": "증권업계 연말 인사, 각자대표 체제 '대세'로 확산",
    "source": "미디어펜",
    "date": "12.07 11:51",
@@ -445,12 +463,6 @@
    "source": "디지털데일리",
    "date": "12.07 10:54",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02Q0NQeElZTVp0bG54cWdzTDZmWURXQ3RtdDZwMUJDR3FwZ0hiRmZXci1mZnpvTmtlT3QwUVJGVE9CdFdIRzNpb01BS3RMVXg5WjZkSVJLaEtMdUNuck5IVmxn?oc=5"
-  },
-  {
-   "title": "미래에셋증권 MAPS, 증권사 앱 이용자수 12개월 연속 1위",
-   "source": "머니투데이",
-   "date": "12.07 10:22",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUTNjZUtTVjBmQno4ZzdKSHk3a1NyeDNheWJuQkxoTlA0anBYVGFqU0JKbWw5cExhSUJibUVWNEc3WThQT29EWTZseDVPMlZyU09tQlhIT2lINlRFVE5pQ0M2OW9CdDkx0gFuQVVfeXFMTjZzdWhvR1hUdkdWcHhEMWJrM0dSbEl4bDJFay1HQjBYS1VLNUpNdnRydWV3NjlyV1p0NHhZcXhXR05aZk1XcFlrTFB6aDFMOUJuVnc0MmZDaGtPaVZWdGQ2MlZ4VkFZdkRFOTBaOWc?oc=5"
   },
   {
    "title": "미래에셋증권, 월 이용자 362만명…증권사 앱 12개월 연속 1위",
@@ -507,25 +519,19 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYk91a2hqR3RmSWx3ZnM3V2V0TzM3UjVLLXJ0a3dJV2FfX2ZLVExrQ0dxa0xEMktlVFhiMzA3WWN4NEpEdjRBZWNQbnBhbjhUazJlczd6RnFGMG9LNUNiZnY1SmhBTXRxcGZV?oc=5"
   },
   {
+   "title": "[분석] 증권사 CEO 한 명으론 부족했나…신한·하나도 '투톱'이 뜬다",
+   "source": "오늘경제",
+   "date": "12.06 15:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wS1V4RjNzbWxDd3I4WjAtdkYzTnZ0Zi1fZWJzMGR4bmhVc0tPVkYySXZNbEZMc0tLSGx1aUE4SjhCZ29HdlNmakpnbFdnX2VpZndGbXFxSHpKaG1uQUpfUDB5TWxVR3l4RTBNcGZkQkdNRFU?oc=5"
+  },
+  {
    "title": "부자들 금융자산 증권사에 맡긴다",
    "source": "서울경제",
    "date": "12.06 14:01",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90bUVEMUpzNlRMNVBHVjhES0x2RlZDalRFRmJVaDNuM2xKZmhSWVo2X2VqUF82djBDVDZBNC1sanVZTXhzSi1BUGgwNU1QdnprMVHSAVNBVV95cUxQQ3FSa0pHTVFBLW1WamdZUWQ2NlpZYXFLdFhZMncyVkZTUnlhNldtTmFORjBfVHdFeXZleXM1dFJEVlNUWXZCdnVadjhOb216b2xPRQ?oc=5"
-  },
-  {
-   "title": "덩치·위상 커진 증권사…’투톱 경영’ 대세로 굳어지나",
-   "source": "연합뉴스TV",
-   "date": "12.06 10:30",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12NENaVHo2SVoyODlOWlZnVl9sRmdSSnR0eG9FZ1pIX2QyVmMzZXFEVlllbk5GT3R3MEhfR3p6QmY4VFgtZ2taLTRQa0dYRHAtMEpxbFJ3SXlWQXAwcXgtZU9IVWRPcFU?oc=5"
-  },
-  {
-   "title": "[기획] “낮에도 미국 주식 거래”...국내 증권사, 미국 주간거래 경쟁 가속",
-   "source": "매일일보",
-   "date": "12.06 10:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU2JMblZ2Yl9yV3I1MXNKZ3dVNkJxbEQtRFV0ZHY4eVczN1RnQ3pHZFJPYm5Sei0yZXM3ZVFCV1l5MjdURV93RXVXN2VlY2V5LUNLYWJULXBCek5zcGRZcldnVHA?oc=5"
   }
  ],
- "industry_updated": "2026-12-08 09:37",
+ "industry_updated": "2026-12-08 11:05",
  "industry_days": 2,
  "hmc": [
   {
@@ -763,6 +769,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zenZiNlNFTF9rdDdWSU9UZ2RaSUszZUF3bUY2MTAxZE5TX240SkpvRmpGa3M0eVNtVmp6M0NOM1RtWTljemxhRVE2eUhzR1lGblVkVjZUWUNGUHFN?oc=5"
   },
   {
+   "title": "[리포트 브리핑]삼성전기, 'AI향 리드타임 장기화가 설명해주는 업황' 목표가 1,650,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.01 19:43",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2VU1vUTRMQ19VZXhFcTFydHpxSWlDS3JaWlE1SEUyQUtLV1ZtRFY5eVBNNW0zNzdxMGk4M1Fxel9HRE1EdktYQlRGTkRRTThVZFFLUDB6Q0NobElD?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]인텍플러스, '27년 역대급 실적은 터닝 포인트의 기점' 목표가 78,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.01 19:43",
@@ -781,16 +793,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uX2Q2bW1YSFpCd1dkVlNPYmVWenVzR0VSTkQ1NEVxSjFnOEZMR1hvd1oyc0VoNHhtVHFvUTNHRnN0THRoNVU0c3RYdkMzWVJJdUJQenlmVGZCLUFR?oc=5"
   },
   {
+   "title": "현대차증권, ESG평가서 지배구조 A등급…상장 증권사 중 유일",
+   "source": "Chosunbiz",
+   "date": "12.01 17:53",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZQnJOb2F0SjJUNjRBYmJndFFNUG5IZHJNTmlGREJYSXRieExXaE1VeVNtODFxSmNldlNQdVRUekdxYXlrME5nT3dLSHA0OUFUaHdCWFNtczNvVWsxWl9FZU9TZVdySllHdmdrb2dCdElIWWNXYTB5TjJsR1VxQ3FqSjlXRXJz0gGcAUFVX3lxTE9mMXYzZEhXbnpKUkJBYVdOQUhJNDNxWUMtTFFJX2Zfbi1lV1A3VzhKLWU2VWFUS1EzSktySy1ZRE9UaUZPX1JVNTFDQ2ZQT0hydUpMRkE5MUo5UUdlMFI0cklIcFVMQkFGUHNXREhTUWoza2VXV2lvdTQ0dWdBbENZNXRHMGFjMHdodnZtNVRKQkRkbEJuQ1BpMDJTYg?oc=5"
+  },
+  {
    "title": "현대차증권 \"AI 투자 속도 조절론에도 성장 방향은 그대로\"",
    "source": "핀포인트뉴스",
    "date": "12.01 16:02",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwVjdLaHJyWkxodGlYSjI5cUx5Tk9pU2hmQmN3V2dRYi1xSlRveXYyTkh1MXNGYmMyVHJEM2RUa0I0QjBxSkpySGRiak1iWG5kdDFxbVlNeXM4RkRBWnhYZjlKUmd0UGtjUDZIa0RVbEJxTUE?oc=5"
-  },
-  {
-   "title": "현대차證 지배구조 A등급…상장 증권사 중 유일",
-   "source": "서울경제",
-   "date": "12.01 15:43",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3dU1mWlZWR0kwNUxzUThyOWJMeXJrdDlDYlhHT2hyUnRqQ3NKdFVsTEpCN3JBWVJGeXBMTTlBOGltelN4cjN6dk1zTXRRVE03M3fSAVNBVV95cUxQRzAxdnRvX09iRUd2RmpEczR0Q0VRM0xqWDU2WW5lSE1TRmRWaTQySzBYaGdSbDVKdnlYNW5mS1JPUFI4dy1lemNXa0VHbmtjMHNXYw?oc=5"
   },
   {
    "title": "현대차증권, 경영진 견제 강화 통했다···대형사 제치고 지배구조 'A'",
@@ -809,6 +821,12 @@
    "source": "Investing.com 한국어",
    "date": "12.01 11:05",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vSGRreUNnai16Z3k4cXJvQnFCdFZYX2ZqSnV3VTlfN1liOE1jcEc4dVVrRVFsbF8wRWxXMWpabnMxSGstN2cxV3RfQzVJNmxjalhlandtOWVCOEplUFZKeGNEaU9teHZpbXNMQ3dpVHI?oc=5"
+  },
+  {
+   "title": "현대차증권, 지배구조 평가 'A'…상장 증권사 중 유일",
+   "source": "MTN 머니투데이방송",
+   "date": "12.01 10:32",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OQTFZbUMtbzFEdGdtX2hfQlNydy1kT29HOVJWZmhUaUpmU2ZZWE5zc1pJTWtLZVFYeHBHNEUtZldlZnpFVzhfSnRmWWtFeUdsUHl6dTd2NzVTRzkwMENZ?oc=5"
   },
   {
    "title": "삼성전기, AI용 MLCC 수요 견조…밸류에이션 조정에 목표가는↓-현대차",
@@ -877,12 +895,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mOHRzdDRUTWJOWEs1TEMteXo1MDlMLWtTUGJvLTBCeE16Y0lkanNzajdNdzlkalR3SDZwaktEcC13RDBOeVlrSEctN2NCREszeldyS2JJaGRqd3pVaTNDSF9ZWF9aaHlGWWpN?oc=5"
   },
   {
-   "title": "현대차증권, 본사에서 대학생 서포터즈 3기 해단식 진행",
-   "source": "뉴스핌",
-   "date": "11.27 11:09",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uV1lnZy1CcklzVkY5UGw2dGxnZzRJeHRNZXBVbXdQUUhZbElsZHVvakRhc3Z1Z0FZM1hBNjFKbUF4Ty1ZZ3BGZmFWZV9pZUIyeDdZdzl1WXhnd1pq?oc=5"
-  },
-  {
    "title": "현대차證 \"로보티즈, 내년 생산능력 120만~130만 대…목표가 9.2%↑\"",
    "source": "뉴스1",
    "date": "11.27 10:03",
@@ -949,7 +961,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRHNhWVJtY2FzeVhuU0JlTE1FTWUyalFoYVVlOHJpYkxEYVFFZjZfLVdjTFJEcF9PcV90SEV3NjJndTlsbXhQWXFjUEpmVk50d2c?oc=5"
   }
  ],
- "hmc_updated": "2026-12-08 09:37",
+ "hmc_updated": "2026-12-08 11:05",
  "hmc_days": 14,
- "updated": "2026-12-08 09:37"
+ "updated": "2026-12-08 11:05"
 }
