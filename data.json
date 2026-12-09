@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "미국, 퇴직연금 투자 기준 확정…증권사 가상자산 수탁 확대 추진",
+   "source": "블루밍비트",
+   "date": "12.10 03:02",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wbUtSOTZBdDBieTBlNXRwRWtXOVFCdUlZOWVwdkRKNENqVzhkOTVpT0lyTGR5RFJHYlB0OVVXaUpJVTY1NVlTN3VfOHZHb256?oc=5"
+  },
+  {
    "title": "퇴직연금 수익률 담합의혹… 공정위, 6개 증권사 조사",
    "source": "동아일보",
    "date": "12.10 00:30",
@@ -49,12 +55,6 @@
    "source": "녹색경제신문",
    "date": "12.09 17:29",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yYXRUc2p1TXdEUDBPYnZ2Y2t3WG1VOVNTTURqbTkybzdXNGRLckpIWEE0QXNaVkp6RWN6Rks0TE80S3FPakt0LWxEU2haekRzOWZsVHAwUkdjZGVnYWJLNm5xUnBJblFS?oc=5"
-  },
-  {
-   "title": "금감원 \"사모펀드 겸영 증권사 내부통제 허술\"…설명자료 배포",
-   "source": "주간한국",
-   "date": "12.09 17:21",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MR013Zms0WGw2OUphaDdGVVFuMFNkYjhVbDBrYmtNR0NBZEptdE56SkN5ZnY2UEsyU2R6U0hybEwwbDdrRXNxNGZHUmo3MkNhV2QtRnltM0NvckVsYkxvd0VJM1MzSTBZZEtYSUJHT2c?oc=5"
   },
   {
    "title": "공정위, 대형 증권사 6곳 현장조사…퇴직연금 수익률 담합 정황 포착",
@@ -243,12 +243,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80aUE0eEgzZzVkV0VETzUtYlNyV0xrUU5sNmhXY0xBU3NGMmo4Y3dIWGRhb1pQLTN2TVk1QzNTQ1M3WG9TQld1ZG1XWnZQV3pRUHJaQllGaEJnNWVrdnFWaHlPbDU?oc=5"
   },
   {
-   "title": "[단독]한투, 현대차 퇴직연금 따냈다…증권사, 500조 시장 영역확대",
-   "source": "파이낸셜뉴스",
-   "date": "12.09 14:14",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45b3p5c0pEam1nejMxcy1HeVQ3LWlHRGJ4RlJ3bkhfRDhWQ1N3ejZoTTZ2bjNpdmNMNEJKam9pQ3RVTjJlRFpQRE80RVM0ZTJVTkhEdEtEYm5kQQ?oc=5"
-  },
-  {
    "title": "개인폰 정보공유에 사후승인까지…금감원, 사모펀드 증권사 내부통제 손본다",
    "source": "브릿지경제",
    "date": "12.09 14:03",
@@ -393,7 +387,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMUFVSNEt4emozXzU1VnRzUWJzdllWZkp5RWdONkhjdnB1U1FDY2gyNXhRTF9aSVB4aktYR0o3Vkdrc1AyQlFGWjdEaWdWd1VoaFNJd1J1NGpRXzdvSmtxT0xza2RYeHl6ZXdJRWtZb2E?oc=5"
   }
  ],
- "industry_updated": "2026-12-10 01:55",
+ "industry_updated": "2026-12-10 03:30",
  "industry_days": 2,
  "hmc": [
   {
@@ -619,16 +613,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xb3lpMFpmM3czRHAtclp0MkY4M2dUalo5NHg3amIwUjFidnQybXotREd2MW9HS2syLTcwVk5FRGpkak5MRC1hQkxTZzBxdFNxVlduMy0wN1hzZ2Zs?oc=5"
   },
   {
-   "title": "[리포트 브리핑]아이에스동서, '아쉬움은 그만, 올라올 분양률에 주목' 목표가 19,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.03 08:31",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FUDY4TlpLWGs5eWhnUk90T1RZOV84WjBsTGF4UWRMUFdFemhBak9uelpJeVNrOUhhc3pLdlRHYTgwMWs5Y3VCZl9La1hIeUpJQmd5R3Q4bmllcHdw?oc=5"
-  },
-  {
    "title": "현대차증권, 농심 목표주가 48만원으로 하향…매수 의견은 유지 : 금융",
    "source": "재경일보",
    "date": "12.03 08:31",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tZnN2SUg4UEJ6QUNpT3cwZkxFMjNaQ1VCOUxQM0p0bXR6Y2VPM2J3dXh6aTcyenQ5b1ZsNnpRRmx5MUxTRVdmRkJVQQ?oc=5"
+  },
+  {
+   "title": "[리포트 브리핑]아이에스동서, '아쉬움은 그만, 올라올 분양률에 주목' 목표가 19,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.03 08:31",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FUDY4TlpLWGs5eWhnUk90T1RZOV84WjBsTGF4UWRMUFdFemhBak9uelpJeVNrOUhhc3pLdlRHYTgwMWs5Y3VCZl9La1hIeUpJQmd5R3Q4bmllcHdw?oc=5"
   },
   {
    "title": "[모닝 리포트] 현대차證 \"바이오시밀러 시장 5배 성장…셀트리온, 목표가 30만원\"",
@@ -799,7 +793,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRHNhWVJtY2FzeVhuU0JlTE1FTWUyalFoYVVlOHJpYkxEYVFFZjZfLVdjTFJEcF9PcV90SEV3NjJndTlsbXhQWXFjUEpmVk50d2c?oc=5"
   }
  ],
- "hmc_updated": "2026-12-10 01:55",
+ "hmc_updated": "2026-12-10 03:30",
  "hmc_days": 14,
- "updated": "2026-12-10 01:55"
+ "updated": "2026-12-10 03:30"
 }
