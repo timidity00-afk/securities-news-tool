@@ -3,16 +3,46 @@
  "sample": false,
  "industry": [
   {
-   "title": "공정위, 대형 증권사 6곳 퇴직연금 담합 의혹 현장조사…4곳은 이달 1년물 ELB 연 4.35%",
-   "source": "뉴스워커",
-   "date": "12.10 11:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmTG1NdzE2WnlQTFcxenlRdWNrdUNlajhQUHk4VUNiRWFjNW5IVVlzNnNRY3VaWW9hcDVmREJGb0tLNndUNnlUUVZ0cW9yUWJ4NWx5b3p1NmFRaTdJMUs1WURYd19xZ0k0UjZsZjB5SjHSAXRBVV95cUxPMDdBX2dDekVyaGFyR3BYWXlkNWFPZFo2c2dMUmRXSF9Tbm93b1BYM3o0bGlHdGh1RWtuRzBMZ0hwTTZ0OXZtSjdKbWM1aXNQS3FuZWpicnViVzAwRzdYaWsxaWRvc3N5VjNKX2dMbXo2eVgtOA?oc=5"
+   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 의혹",
+   "source": "PRESS9",
+   "date": "12.10 13:18",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xVjBMUTdQaVE2Q0FKZUcybF9IMjNGejdZb0ZYNUo2VGpYQmcybEdjXzBEWnR0aXVPZFVNOGthd3VMbUNVU3VpTzF3VzU5aEFQRC10ZnJHSlAwenhVT3dud1RGRVc?oc=5"
+  },
+  {
+   "title": "'남의 고객 모셔라'…증권사 연말 연금·ISA 유치전",
+   "source": "비즈워치",
+   "date": "12.10 13:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdnpzdDVOUUc5TXpPUDA3bkhrOExLMVVPN3JMZFYyNFYwSjY5X1U2dnNiVnh4SG10U0ZUNzk1dVJLTlJIek95elZhdWV4NzZzcFc3QXBOR1o0eDUtTDkxcXpZcXN6Z0hvWEE?oc=5"
+  },
+  {
+   "title": "이찬진 금감원장, 사모운용 겸영 증권사에 내부통제 10개 항목 제시",
+   "source": "CEO저널",
+   "date": "12.10 12:10",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14bTNySHpvSTNlWnJtSGdKWHZEdncyTHN1SGNOTWxobXRNZHBuZzNNTVVkd3Vkalhna3cyelRaanNYNFFKaXJJRUp3QWd5enpLSG1fUDN2UHQzejRmOE43NEJfTE9XdEXSAWtBVV95cUxOaDdXR0hiUjJaUmdidVVYaWtteXhPaEpYQ0RZU0JPbkhfaEtVUkNnVjE4enR0dHRxNVA3WFU0VlBvZGJtSXJQQko1Rm1helAxQ2RxYi15UXFwMXNMOE1wRE9GcFExWlZUOGMtWQ?oc=5"
+  },
+  {
+   "title": "리테일 고객자산 47% 급증한 578조 ‘자산관리 명가’[증권사 자산관리 대전]",
+   "source": "문화일보",
+   "date": "12.10 11:46",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jWE9CLUhoTDh4d085dWkyNDdZVGlGb05QZVdWR2N2VlhXNng4ZzN2TlF3VU5landRR0hQSUFicnp0enFYZlRnZ2xSTktNaUhQ?oc=5"
+  },
+  {
+   "title": "공정위, 6대 증권사 퇴직연금 담합 현장조사…국고채 이어 또",
+   "source": "CEO저널",
+   "date": "12.10 11:35",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GZUlhS0lvbi1vT1hseTd5T3QxcVU0VjZHUGR5dk1QcGZZdnNHN0hRd3lReXNIV2piVzBrb2xsVTNSdTZPT2g5UDNmU0NBSkgxblN2SHBJMlRxXy04SUtleU9YUzZkcTjSAWtBVV95cUxPZFN5dmV3NlUwaDJENmlyZUtod1lPTG5PX0szVGExVFdzTVhjQWgwVlJJVzdzeTVPTzVCb3RNSXZidk1ZS190MW05bmJIZDcxNDBrNVNOalFCUnVoaDZlcXNHQnp3amEza2ozZw?oc=5"
   },
   {
    "title": "[증권사 경영 리포트] 'BK·WM 편중' 신한증권···IB·S&T 수익 고도화 과제",
    "source": "뉴스프리존",
-   "date": "12.10 11:09",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mNjVnYkZEVDVaZ3FRQXZiaFI5eGcxWE82RlMwZ1J5MHlhUTRJMTdCc0F6YzJ2a3plTjZZLS1IN2wzUGtFa2J1UHN6NG1JOXlVejZkN2E2VDRmWTFxQzdTRHVQdGhTVkxlSlA5NmxPek5XSGfSAXdBVV95cUxNeElhZG0teVlDR0dYQUJ3eWJSdi1sYmIxRUE1Y1h1ZXV5WEFzZm1qQlM2NzFRZG50aExrd01kc0FtTkZKclhnUFFVZEVLLW9razdXTnRaZm9wSnZBWXBlcEZHYnc4NC1lcGdLVk5ob2JxR0Nsa19zNA?oc=5"
+   "date": "12.10 11:18",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14SWFkbS15WUNHR1hBQnd5YlJ2LWxiYjFFQTVjWHVldXlYQXNmbWpCUzY3MVFkbnRoTGt3TWRzQW1ORkpyWGdQUVVkRUstb2trN1dOdFpmb3BKdkFZcGVwRkdidzg0LWVwZ0tWTmhvYnFHQ2xrX3M00gF3QVVfeXFMTXhJYWRtLXlZQ0dHWEFCd3liUnYtbGJiMUVBNWNYdWV1eVhBc2ZtakJTNjcxUWRudGhMa3dNZHNBbU5GSnJYZ1BRVWRFSy1va2s3V050WmZvcEp2QVlwZXBGR2J3ODQtZXBnS1ZOaG9icUdDbGtfczQ?oc=5"
+  },
+  {
+   "title": "공정위, 대형 증권사 6곳 퇴직연금 담합 의혹 현장조사…4곳은 이달 1년물 ELB 연 4.35%",
+   "source": "뉴스워커",
+   "date": "12.10 11:14",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wN0FfZ0N6RXJoYXJHcFhZeWQ1YU9kWjZzZ0xSZFdIX1Nub3dvUFgzejRsaUd0aHVFa25HMExnSHBNNnQ5dm1KN0ptYzVpc1BLcW5lamJydWJXMDBHN1hpazFpZG9zc3lWM0pfZ0xtejZ5WC040gF0QVVfeXFMTzA3QV9nQ3pFcmhhckdwWFl5ZDVhT2RaNnNnTFJkV0hfU25vd29QWDN6NGxpR3RodUVrbkcwTGdIcE02dDl2bUo3Sm1jNWlzUEtxbmVqYnJ1YlcwMEc3WGlrMWlkb3NzeVYzSl9nTG16NnlYLTg?oc=5"
   },
   {
    "title": "한준호 증권사 경력 논란에 “기자 니즈 맞추다 보니…” [현장영상]",
@@ -120,7 +150,7 @@
    "title": "트럼프 미디어, 성장 추진 위해 언론사·개인투자자 대상 증권사·AI 에이전트 공략 계획",
    "source": "TradingView",
    "date": "12.10 02:24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zejRrMkJJYjlMY1ZNYncycGJRTHJQZ3VQZllYWG5fc0hoeHV1OXl4VzhXRnd2WFBrZEdvazVBUk5YS1FvNGl2SFc2RnoyWDRSR1hTVUVaM3ozTGdkcFJZWURIM0pENlV6ZVNFSzFId1VkaDdSbjJv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12OUxlYVRmYllTZEJaS3VmSndDcWM5d1hxMzlPYkQtNGhxS25udmgySTJTdFljRHdudWdSRTlYZ1BLdUg1RllmelM1VjdUamc4WV80bUcxTUtkYkJaUl91VkVHcXNqMmsyZmR5d0Q4QXB5bWdDYldN?oc=5"
   },
   {
    "title": "국내 증권사는 코스피 9200까지 보는데 월가는 ‘최악 4000’…개미들 누구 말 믿어야 하나",
@@ -135,22 +165,22 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJU3NWMHpuVVRDV0Y5d0JtWC1vTFlmNzhSa0UzT2loSjd6aEV6alR6NkdxcXMyOE9pYkJqcURxMUN0TjhTeTJWREFrTTR4VHhMUFFCUzRRdXJNcXlIcjhleQ?oc=5"
   },
   {
-   "title": "트럼프 미디어, 성장 추진을 위해 언론사·소매 증권사·AI 에이전트를 공략 중이라고 CEO가 밝혔다",
-   "source": "TradingView",
-   "date": "12.09 20:02",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TRWJTa2ZMNjFhc00wa2dtUGd5b0J4NlVHSnpLa1U1cmM1bnM3djhwdE9BOEIyc1Fwb3BJUWVrMi1ab25HM1pSd3lqN09Ec1BtSmtzUklFcDhlTDJZZmF6VUtDU2ZKQjM5VnNWTjVYM1hRbGlWOWNB?oc=5"
+   "title": "공정위, 증권사 6곳 퇴직연금 담합 조사",
+   "source": "세이프머니",
+   "date": "12.09 19:01",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWZEhpSmdQczh4Y3RWRFM3TDNQRnBtdHl6d3k4dEYwTmFCZXZ6c0Q2djVrTEN4UGtkY1NGWHlfSmo1SUw1WURkMzJWV3FhUnczYi03Nnc4eGphbWtjejA1QV9QY25KcmNuZ3FXNF93?oc=5"
+  },
+  {
+   "title": "증권사 6곳 퇴직연금 수익률 담합 의혹",
+   "source": "국제신문",
+   "date": "12.09 18:52",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODFEVjlzMXdNb3JPSXFvVmo0SlZWNVhRY0RFMTNudlBHbjFfNjllb0I2bUxBY0dMdVdESDZkLXIxVndhcGt2X2pNVm1zdXNXUGZ6YUtSMktHeXhYdFNqWUdtNUY0T3B4U1B0NlZua1FXSjBvM2I3aW12cFBleGZ6c2NmTzJDYVlqVEpfSnVpVG9BVXc?oc=5"
   },
   {
    "title": "[자막뉴스] 퇴직연금 맡겼더니 다 3.**%대…공정위 '증권사 담합' 의혹 조사",
    "source": "SBS 뉴스",
    "date": "12.09 17:46",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWk2OWdlcE5LQmJOa29ybmtLOWFKZlh6cEV3ZUZCYmZaR2dRdF9sSF9TZWFyMEM4ZDBUODJXMms5THJaYU9rUW9aV1pDTk01VlA2UTJsaGlCN0lrVnowSi1BMDhyMVJIWVdLT2ppN3NHaUw3VkU3Z2ZjX2FWM1dZaTlMRm5iUEtoTGFBMXVza9IBZkFVX3lxTE9sUS1oWFpQQlR6ZFp4N1ZGQXVBRDJTMUR6WG91VV9wenl4U3o2QzhFZm12YkkwS3JCQk9ZTTVNSzJ5eGpDa3hNNHdiVXVheXRFN1Z5SEh1V0xlbTh2ckYySkxjcnRtZw?oc=5"
-  },
-  {
-   "title": "공정위 \"증권사 퇴직연금 수익률 담합 조사\"",
-   "source": "TradingView",
-   "date": "12.09 17:43",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50WGJHcHpXaHFlQ0JkMnJPaW9iYXMxbDR0bmIwUEI5R2lZNnQzWjRRVFczb3REYUVrdHlpMUlGNnkzRjR5SUNnMWlYYWVPaWpQTEJkcGZOa2JyeXR3a0ktcnZWN0NHTU1Y?oc=5"
   },
   {
    "title": "금감원, 사모펀드 겸영 증권사에 \"내부통제 개선\"",
@@ -165,12 +195,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yYXRUc2p1TXdEUDBPYnZ2Y2t3WG1VOVNTTURqbTkybzdXNGRLckpIWEE0QXNaVkp6RWN6Rks0TE80S3FPakt0LWxEU2haekRzOWZsVHAwUkdjZGVnYWJLNm5xUnBJblFS?oc=5"
   },
   {
-   "title": "금감원, 사모펀드 운용 증권사 내부통제 취약점 지적…투자자 이익 저해 우려",
-   "source": "파이낸셜신문",
-   "date": "12.09 17:16",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxd00xd1A3TWNWU28zYWZnaFVzRmlDYXI0NVNTQXhiT0g2bVE0TWZ1U1FZSE96UGxpel9SUFdCVlBzS3I4eU1WbU1XOTY2MTVoTmdYZDlBamhLbmJEWmZ3aWdrZEk5Zw?oc=5"
-  },
-  {
    "title": "퇴직연금 수익률 담합 의혹…공정위, 대형 증권사 6곳 현장 조사",
    "source": "KBS 뉴스",
    "date": "12.09 17:14",
@@ -181,12 +205,6 @@
    "source": "IT조선",
    "date": "12.09 17:10",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00Wjk0RmpNRk9Zd3lxTWFhY2FseVlaaWphbnNnc3NTblU2MFZESzBfeWpYWmZib3k3TGVxX3M4UWk5UzJfbGRIa3NrOVBFNHdjZVFWVGtKZ2UzTU14YWRZbXFhQjVUUGpfSjl0SEpnaEfSAXRBVV95cUxPbkdKSlhYTFhMVjlmaWpSajZNQjVEdjlMT3JrRmdnRXpkejhBRUd3SG0zOURiVVFILUxHbjhlS3FZRzNJbnNELWdJeEczcExvMk5TdG1rZGhXdTNWNTlETWdUOTdqYlRMWFZ1RFpGRFJnYzNiTg?oc=5"
-  },
-  {
-   "title": "[현장] 내년 증권업 수익성 ‘경고등’…발행어음·IMA 확대에 유동성 부담 가중",
-   "source": "CEO스코어데일리",
-   "date": "12.09 17:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUlpkQzBTRXhlbjM3YXR1OFBNclVCb3FXVUQ2VDZGZ09BQ0NUU0VzWXhYRGZIbHVQWlJkVkxVY3JHcmR1V0ozbVp6X2sxUlNadkJ3UTRhcW9Cakk5emlaalhUUVRuTkNEZzVR?oc=5"
   },
   {
    "title": "대형 증권사 퇴직연금 수익률 담합 의혹에 공정위 조사 착수…\"경위 파악 중\"",
@@ -213,12 +231,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyM280SkVnelVMWnBSQ3dNYnZ2RmpDWmdheUtGd1VuRHlFWGJURy1RWWlzT2lDWDJlLVlkRlNKU2I0a3M5bmo0aEZFTG81bTd6elU3UUN0cndPN3dMcEp5cDBlYTNYZmZQSnUtdkQ5Yw?oc=5"
   },
   {
-   "title": "공정위, 증권사 6곳 조사…퇴직연금 수익률 담합 의혹",
-   "source": "한겨레",
-   "date": "12.09 16:33",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9za1N0RENWMzgzalp1ODZVbWI0aVdvLVdiWE5Sc3NFWVMzZXpZMXdTcFlCcFpKSGJJWE5LaktVZENWWlhfOWJRbjU5ZEMxMHdqRndGaUxhUUpiNHEwU040VWdvU2ZUMzNOMjBKcGN0WE9hZw?oc=5"
-  },
-  {
    "title": "퇴직연금 금리 담합했나…공정위, 증권사 6곳 조사",
    "source": "시사저널",
    "date": "12.09 16:28",
@@ -237,28 +249,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44S2ZwWG1iM2lIVnNpa1dZM0dPTGVtcHlSMVJaWkVSd0NKeklWUlJWOFNwQjRwZmNmYk4tSFQ3b2s4SFNwNXJrNW5aUWNMRkh6R1EwaG92akFicTMxVF9nZWNKSlZDM2duODliUjdlU0E?oc=5"
   },
   {
-   "title": "[현장] 주식시장 변동성 확대에도…“증권사들, 적정한 자본력 유지 예상”",
-   "source": "더리브스",
-   "date": "12.09 16:20",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JUkFGQlNudDh5dWxtVjhtWjQtSHQzdXRFd2pxOWs0TUJPNF9ZYUpYdWVBOW1WaUFwQnJIZTRKajZlVzh4Y3FEbTNzYUNqdk1CM0o1ZkgtUEV1VEpjRDJyZUpTNXhfVGJOVE1j?oc=5"
+   "title": "원리금 보장형 퇴직연금 수익률 ‘짬짜미’ 의혹⋯공정위, 대형 증권사 6곳 조사",
+   "source": "이투데이",
+   "date": "12.09 16:24",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qTTVaNk9lNzVYMW9lbVIyeVdZY0dEWVNPMnNhcVpzTnp6Tl80WXF3QVhHMlRLVW1FQmhWQnIwc0w3UlR2a3AwTkVwd2tmTUFReXZrZQ?oc=5"
   },
   {
    "title": "은행장을 증권사로 보낸 신한금융··· 진옥동, 자본시장 경쟁력 강화 승부수",
    "source": "그린포스트코리아",
    "date": "12.09 16:13",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVWM2d2YxRG1wcVFlSDNkanlaM2hyZkJlaTNmVWFvTHBaUHoxMDdCMzd5VWxWaVdxRW9qUFJFZFlCZmlRb1FSQW43TmxjQ3BveU1GUk83Nko5VkRPTng2bkJpZmVWaFlOX2hIQlpxS0cybV84b2fSAXpBVV95cUxOekZVWi1IVE5PUE1qZWVwOVlla1Z1U0hrOUwwUkNiZmFKc3pZalp2bERrM243Q0tQWTFmVXNZQ0s2STByLWJEQ3UxMG9vSk1oV0puck5LQlhfbWNmZ0RYbk9KVzhqbDNaVmdIZi01VGhTM0tDN1FReXNkZw?oc=5"
-  },
-  {
-   "title": "증권사 주식 중개 판도 흔들…한투·메리츠 약진",
-   "source": "MTN 머니투데이방송",
-   "date": "12.09 16:12",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOOEZKUnpaaGkzNktDWTRUWlNhWU1saGNIZ3VQMzY5SzBybk5hM0kxMnJULTZMbjdtb0NJMkxpSlVVa3BQYUlsQUQzMl9BRlVjTE1fREdyVE9JZ093?oc=5"
-  },
-  {
-   "title": "공정위, 증권사 6곳 퇴직연금 담합 조사…금리 경쟁 제한했나",
-   "source": "더트래커",
-   "date": "12.09 16:00",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IQVg4UVhtTU9fLWdFUUZ1bmJmV2Fka2s0S053RW04M21uaFFVMWdscGs2NEJFVmZoUXY5bC01bldMRTBQM1R0UkdRdFUtUFBBZW1OUzdlaFA?oc=5"
   },
   {
    "title": "공정위, 한국투자·미래에셋 등 증권사 6곳 현장조사…퇴직연금 수익률 담합 혐의",
@@ -279,10 +279,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vemprbld4NTNWSnVETHBXSDR0cHg2ME84b2paTkRrMzVRRFctdnNTWWpDbVQ0N3g4SHF5SHY2OFJ4R2RDYU5MSGZaRWZTcWtTWXJrWEs0Q05wZw?oc=5"
   },
   {
-   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 혐의",
-   "source": "연합인포맥스",
-   "date": "12.09 15:23",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tc281R1FnODlJQUtLWHRWTWxHSnFGaElhOVp3a3ZIVjk5eHVuYV93SGhkVHF6WDBQYk9IanVxakpmZUgxTUpLbFlnMjRhVnpTVi11dWR6aVpRNjVLTlp2NWdkckpqRDdQaUtZNUgxb1M?oc=5"
+   "title": "증권사 사모펀드 운용 손질…투자자 간 손실 전가 방지",
+   "source": "비즈니스플러스",
+   "date": "12.09 15:44",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IUEFzLTlwRTd2eTlGNHViQ0ZXMnF5NTFsUWlFSU11TUNjX3doR0pFZ2Q3dVdBUTdOaWpXMHFBa2FURmJPdmZHakZDR19WOWNWVFRoanh4WWxqeU1Eb2xDQlBiR3o2RndNLUFRTG9nMA?oc=5"
+  },
+  {
+   "title": "금감원, 사모펀드 운용 증권사 '내부통제 허점' 개선 주문",
+   "source": "SBS 뉴스",
+   "date": "12.09 15:29",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2dDV2QUR4blFxR1VObmlDb0ZPbEpSLXlUX05MNTloX0dWMTBZVzZNOUdUdkpYbExpQlA5V0N3N0w2WERXX0l5SlRwYXRLbC1FOU1lTWFDZ1FOMTZpbk1RTFFUemFleW84aVE?oc=5"
   },
   {
    "title": "'공짜 수수료' 시대 저무나…증권사들 '맞춤형 과금' 전환",
@@ -295,12 +301,6 @@
    "source": "신아일보",
    "date": "12.09 15:09",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVmJHY3YxMnJmLTN2cEVsdmhiRHNOSFk5NGhMOWJkRlN0OXZqaWZCSmZDb3NmX085T2NiaWpybzd0Z1d2bjVYSmZpYy04azNPZE5vNVVtMVJxbmFwOHJNaWF1S3Z2Z2w5MGgtY1pDQkY?oc=5"
-  },
-  {
-   "title": "사모펀드·랩·신탁 운용정보 차단 허점...금감원, 증권사 이해상충 관리 개선 주문",
-   "source": "녹색경제신문",
-   "date": "12.09 14:57",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90V2hnRFc0bUJhNklUOWRJUm9zVElhYUo3SlJCNkVLWWxhRDlRN0k1cGt0ODd3OVFtYldEcWt2TXgwbFVyQUF1WDBrLVdlRUlFTmtSYVVTUGRycDFIYVVYcnd4TkVkMXNW?oc=5"
   },
   {
    "title": "“꿈꾸던 평단이 되었나요?“…증권사 패러디에 개미들 ’분통’",
@@ -321,12 +321,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94UGlnUFVpeE5nalEycFRpN01kc1hVektFYlpQcFBNd2o1VGswdERNODYwTmJUSlUtMHRIc1VtVjRIa1g0U0NuV01GeEpjeEJSQ25MNlFKeVl5NVZtNFpoMDVYYlNQNnJfRUE?oc=5"
   },
   {
-   "title": "증권사, 고금리 환경 부메랑 맞나?…건전성 관리 등 발등의 불",
-   "source": "시사오늘",
-   "date": "12.09 14:02",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUdTBDZGhrUmFjTXhkMWEzMzh0cmttTG1za0xCVTZhNFNQOXdtUTN6eGYxV2dsUktXRWRiNkpMOExTWGo0TG1TS0NtSmtLYkRLZW5fVXJNRlQtQ0V6Q09sbGp5c25SeTdFVE1N?oc=5"
-  },
-  {
    "title": "손보업계, 퇴직연금 잡아라…만기·증권사 이동에 '이탈 방어' 총력",
    "source": "전자신문",
    "date": "12.09 14:00",
@@ -345,18 +339,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05OWptaG9CTXBhSVpZNmZMQ0k5RVB6WXlMUlFvcHJlZlh2aXYwRTNSVXhvbVhVLWwxbEpKZ2RQSFh1WFhkUTR2VHZ4aFF1T05CeW1QMmktZWtIMUliYkVkX2I5NTVMdzJRVG9LRUt1R0pCR2Jo?oc=5"
   },
   {
-   "title": "랩·신탁 손실 전가 막는다…금감원, 겸영 증권사 통제 강화",
-   "source": "글로벌이코노믹",
-   "date": "12.09 13:32",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXVIaUh1SHNWbWtBbWg2TWlSWjFPbjZ5cm84NmZTeVJqZ1dzbXd6VWgxV0hzb2RrbXJTNHVLdW1zRy0zZEtiOHJNUEJtUDBrcHdzb1B4V05UVnhZTWFhNjgySnQ2Z21TVGJuTnBHSm9TaHZxaFFYdnhaYXFheTNJR1BXeWM?oc=5"
-  },
-  {
-   "title": "금감원, 사모펀드 겸영 증권사 내부통제 강화…‘이해상충 차단’ 표준안 배포",
-   "source": "Chosunbiz",
-   "date": "12.09 13:03",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZElHRnBSc296NGpFcFZOR3BWYXVZOFJhdXBoejgwaGEtV21sRE5Ud1NDdm0zVUtTRE1sZkZlNDVVQ0pWUk94SlZwMmtaUndRdERoSUUxd3hLbDdMTzlFVloxSWVRcExIVzlqOUtkbE1QRDk0STh1NzhvMHdRSnY3aHkydnZ0NUQ50gGcAUFVX3lxTE1UZTFxb1lCekIzWHJrbUwtaWJoM2ExMHRRVlRidzNYRDU3UmdraFVuVzgxZzVKeEZKdnl1T3NFa3VHMnZ6OER0a2otYUUzeVpRZnExUTRXR3k3TC1HY2FlbURjVnd1Si1ELVd5VF9TU000MlZVX25uZVNkYkJ0a1gteTBSYVpsd0wxR202U3ZRd1dnUy1rRWd4R3lkNQ?oc=5"
-  },
-  {
    "title": "금감원, 겸영증권사에 “이해상충 장치 마련해야”",
    "source": "한겨레",
    "date": "12.09 12:45",
@@ -369,22 +351,22 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoN1Y0QzVHSlFVYm5rVGI0RnREQk44Q0ZVTHZ4TnFoTF9WT0dpYTNUM0o5ZU9rU2JqalptTlRwUUFjU3NfQXNtTldCU3lTOG9IT2x2SVl0VEhSNzZXa1BaN1N4R0xLUXRyX1hhMUg3TjVjQ0Vx?oc=5"
   },
   {
+   "title": "자율 규제 5년, 증권사 사모펀드 내부통제 제각각…금감원, 이해상충 차단 기준 마련",
+   "source": "매일신문",
+   "date": "12.09 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40YXlxR0FuSDI3VTlLSlI0ZXlzMzhNZzdJN3dLUGVrdFlYa0J1QzhDNkRpX1VVZG50S1RyZVkxblBLRHJ0MmNkWHdqeEZEc1FnVWpIaVl0UGZiYXFkMVVYeUp3?oc=5"
+  },
+  {
    "title": "운용정보 공유·결제자금 늑장 대응…금감원, 사모펀드 운용 증권사에 내부통제 개선 주문",
    "source": "전자신문",
    "date": "12.09 12:00",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OYVYxVFJWcE9oY3dtbmpqd1Jqbk5QQk55Vi1qTVFMVFYzdWprejZla0tZYS1MTkU2c3paSGM2Vk9uQ3ExTDJTUXZqY1hYdw?oc=5"
   },
   {
-   "title": "금감원, 사모펀드 운용 증권사 내부통제 점검…\"정보교류 차단·이해상충 관리 미흡\"",
-   "source": "뉴스핌",
-   "date": "12.09 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pQk84bWx0ODRVLVVhTC1jUnctRmIzZFBBdkxCYzhWM0ZWZUs4NGVLajdtUVp6b0lLT1YtUmxPY005bEVxTlFNendsUWR0UWtYV3J2V0pZQjVvdXJo?oc=5"
-  },
-  {
-   "title": "자율 규제 5년, 증권사 사모펀드 내부통제 제각각…금감원, 이해상충 차단 기준 마련",
-   "source": "매일신문",
-   "date": "12.09 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40YXlxR0FuSDI3VTlLSlI0ZXlzMzhNZzdJN3dLUGVrdFlYa0J1QzhDNkRpX1VVZG50S1RyZVkxblBLRHJ0MmNkWHdqeEZEc1FnVWpIaVl0UGZiYXFkMVVYeUp3?oc=5"
+   "title": "‘ESG채권 대표주관’ 2021년부터 1위 자리 지켜[증권사 자산관리 대전]",
+   "source": "문화일보",
+   "date": "12.09 11:42",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tMjJ1azVNTzRPRjR5THZNY1hGNHFSVWhTMnpkNHQwLU9nOWJrNXhHeHpMeVJ0MG44Wi1idDVWdnVkMFNMZl9RdHpyelhjdHdv?oc=5"
   },
   {
    "title": "신평사 \"증권업, 고금리 재진입에 수익성·유동성 경고등\"",
@@ -399,12 +381,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TVkQyQVhydDRnbE1IaWx6QzcxdFhFSm93SEVTZ2twd0hET1RlZHM4UjYyVXVTTk5YalVFSnhqamhmdmdycEd2QkVqdzB3dGtpbDZDcVo5ZElZUEF3dlgyV0RXSFplOXR6clcteUNKRdIBc0FVX3lxTE9fWTRJOFkyM2NsZ01QWjZDeXd3OXVVRHk0cXRGRF9UOHpzaFVtNlRZYXY4NjVxSEFvSGE0emhGeUQyMmxSa3JGeWNNb08xRk16QjlVY1VuaFRRY0xqMFZEeVRDTERyczVadGhwcVFEazM3UzA?oc=5"
   },
   {
-   "title": "증권사 이어 한국예탁결제원도... 배당금·상속 조회 창구 타깃",
-   "source": "보안뉴스",
-   "date": "12.08 18:49",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05VTlOUmVRUDdyYThKQ0RsUmJTbl9EVHI2RzJmRGN5cWNXMjhCam9WVXEtdlhGVVJxM2RrN05jV2k3OS1VSmhTYWJZSU5NUWZmeFVtLVppVHlEZkJ4SDk0UmJWY2dXWG1ndUU4?oc=5"
-  },
-  {
    "title": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
    "source": "한국경제",
    "date": "12.08 16:38",
@@ -417,7 +393,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpOGREdnBVTnJ1b1cydHZkRTh6Y09qZ21kc19YS3RKNEZiVDctbDdUUDlIMTFkS0VJdEkzVEdJMVlRemd1NVFBdFdLelUyZkYxcHJOSENZVWdDbzJXVlNsV2l3eUtreWtz0gFuQVVfeXFMTmJiZDBUSElYemZETU9wX0gzMXFFb3duWE8yem1naVA1SUY1YVp4QUF3OVlIZVItSEdXNm9OYVhfZnpGMy1zeDU3NFFRbTVyVUgtTkZaRi01alhxU2V2dGloODlPeXpoY3M0UGVpUXc?oc=5"
   }
  ],
- "industry_updated": "2026-12-10 11:35",
+ "industry_updated": "2026-12-10 13:26",
  "industry_days": 2,
  "hmc": [
   {
@@ -679,12 +655,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUIzel9SWUx0TjJUTHotekhyTnk4Q1Y4bW1iQ0UxajdIZ3ptSkxwbS1oNmhZYTlGOFlpcmFqckVrNmhnSUdLM29JczVEWXFxQVl6WTFqWjZTV1hJTnNQRHpyRllzRXA2TGVYLWtYNHR6Y1RaQWlmTXh0N0tVUkpKSFJmTmtqNHJX?oc=5"
   },
   {
-   "title": "[모닝 리포트] 현대차證 \"농심, 해외 성장세 둔화…목표주가 17%↓\"",
-   "source": "뉴스핌",
-   "date": "12.03 08:55",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tM0ZlbU9yclRDMEZDTEFhTTRYMnMwVktBUnFzdEktNTZHb0dnZkRoQWotMEpTa3l2dHNSV2x4WG1aTXpPS1Z4R2lSOGpKRF9NSHFMTFM3UzhJRW9N?oc=5"
-  },
-  {
    "title": "현대차증권 “셀트리온, 옴리클로 앞세워 바이오시밀러 매출 5조1630억”",
    "source": "매일경제",
    "date": "12.03 08:46",
@@ -695,18 +665,6 @@
    "source": "머니투데이",
    "date": "12.03 08:36",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoV3V3RUJXUnFwWkVzalM1QlYwMzM3Rm5rX0h5YTVxazJrdnBUaUNrU3FLY3hkQmRPck80cEJsamJLYmhxZXhsbjU3b2doWF90ZVREMll5bXZHWjB2TWtIUHZveDM2dWZE0gFuQVVfeXFMUG00V0xBNjlpelpPLXh1M2dCSkEzZ0ZqYldPSkJLNnp6a2pUWDY0Y2dKWHdyTFZpN2owUmtGOGxrVWFKWEFXQkxaSWlNeEFqZ3pQQk5MMFJvUlVWb3dqV2dsMTRDNnFzMXBWZFRpMFE?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]농심, '성장 방향성은 유효, 속도는 조절' 목표가 480,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.03 08:31",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xb3lpMFpmM3czRHAtclp0MkY4M2dUalo5NHg3amIwUjFidnQybXotREd2MW9HS2syLTcwVk5FRGpkak5MRC1hQkxTZzBxdFNxVlduMy0wN1hzZ2Zs?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]아이에스동서, '아쉬움은 그만, 올라올 분양률에 주목' 목표가 19,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.03 08:31",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FUDY4TlpLWGs5eWhnUk90T1RZOV84WjBsTGF4UWRMUFdFemhBak9uelpJeVNrOUhhc3pLdlRHYTgwMWs5Y3VCZl9La1hIeUpJQmd5R3Q4bmllcHdw?oc=5"
   },
   {
    "title": "현대차증권, 농심 목표주가 48만원으로 하향…매수 의견은 유지",
@@ -847,7 +805,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBES2RXOHV5MWVJeHEtM1Q5eDhfV2syclZCM2dnYVhxR3h2c0NOclotc2xoMmNCRHA2a1dvM2hrNnlJRU1kSXo0UmlQVWl1VnJFeVlRRFJHa2Vua2NhN3FfQm9aaWE3S3JWQm1r?oc=5"
   }
  ],
- "hmc_updated": "2026-12-10 11:35",
+ "hmc_updated": "2026-12-10 13:26",
  "hmc_days": 14,
- "updated": "2026-12-10 11:35"
+ "updated": "2026-12-10 13:26"
 }
