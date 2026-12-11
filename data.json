@@ -3,6 +3,36 @@
  "sample": false,
  "industry": [
   {
+   "title": "2026.12.11.(금) 증권사리포트 \"코리아에프티 - 100억원 받고, 50억원 더\"",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "12.11 12:33",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMERxM0VHN3BzOGJtbk12by1vNDJrcmNQcW1LYTIzaGowZHBDdHhuUG5Ic2VxSGNySV81b0RqV29sUTVIV3lIb3dMa3pMc2Q5T3k5SjUxS1dxTGNfdG05VW1qdi1BYlFtSDB1bFhiNjZySmVkem9fRTlRelJqUzZFYk9n?oc=5"
+  },
+  {
+   "title": "한국기업평가 \"내년 증권업계 전반 실적 저하 예상\"",
+   "source": "중기이코노미",
+   "date": "12.11 12:24",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFUFQ2SnZPQnQ5Wk5XZTdfOGNZLVdtRC1QeHV4Q2lRbHZOeDBPY2h3YlNja09kYTR0SEpSNGduZXgtTVJ2T3ZpUmxmTE1oT3VsSEFKSnJKUnAwWFFnbHZQUUhVR1NUaGpYelE?oc=5"
+  },
+  {
+   "title": "미래에셋증권, 올해 'ETF' 관심도 10대 증권사 중 1위...\"투자 환경 좋아져\" 호평\"",
+   "source": "빅데이터뉴스",
+   "date": "12.11 12:14",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11bXNDTDUtLUFDMUM3bjJaa0d3U0JPSFk5VnZtYzFnQi1JdkRiZHg5ZjhpeUlhQWNER0lMTXBNbk9xTVZfSVB6S2QtcUR6NGh2LUt1TktzZXJHX2F1bkNubXBfMGNSLU9FTEZhb0hHS09FdUExQ2lQNU5jREw?oc=5"
+  },
+  {
+   "title": "넥스트레이드 외국인 비율 18.1%…씨티·JP모간 합류",
+   "source": "자본시장뉴스",
+   "date": "12.11 11:58",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSXNVQlI5NjRLeklHQ1VyN185MUYxSXBJX0RFQ3FObVA0NlZkSUpwQUVMSWc2UTROYWZlTlVRTDhCa20tZWhyYm4wRTlaUUJ6c1VFYmJSUFpiWVdxVDhkY2hLYnFTdG8?oc=5"
+  },
+  {
+   "title": "증권업 최초 전환금융 실행한 NH투자증권···육상풍력 개발기업에 대출",
+   "source": "여성경제신문",
+   "date": "12.11 11:13",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42b2NDYlNkUFYzdUdEdmFseU9qYlAxRGMxMWNHWjZtYnpSc2RrUXNsWUVUU3pFTVpQaEhfd25UMEExMDhmSUxLNGpQb05oSms0YUZjczhLZ2lZd29HYjZSWkowMVRLZ2RyVUxTSl9hMXRiNEXSAXdBVV95cUxPZ2V5ZjdFYnVCdm9TdXdfalpVeHJSQjFvVXJoeldob0wtNVFxZ3liRTVOUkIzdENRY2dENGt4WVRsTklob2JEbUJvN0FkWHJNczVscnhzWV85T3lMTndtZTg2dHE5aHB5OEZWaGM2QnRWWERHMXZQWQ?oc=5"
+  },
+  {
    "title": "증권업계, 1월 오프라인 투자자 교육 실시·육상풍력 발전단지 개발 플랫폼 기업에 운전자금 대출",
    "source": "여성소비자신문",
    "date": "12.11 10:33",
@@ -153,12 +183,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZYzRrV2pkWV9MWVNURjJUZGdERGR0c3MtYTl1clZrR1FmSVpGSkdSSXlZVlNPZlNmWm9sSmQ5NDlNQ3VyQ0o2RHVhUGlMTGVZYmxLWlBpY0xoQQ?oc=5"
   },
   {
-   "title": "반대매매 완화 한 달···증권사별 '빚투' 관리 온도차",
-   "source": "뉴스웨이",
-   "date": "12.10 17:25",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OLV9XUlBEOUF2eXg1NWxINGkxNmM5VDU0UWlvUWppakstMnFkNHNYQnllUUJDSmlfWGJuYTh4bjJzbUxlTHppRVZBbnlKNHhSaktZX2xSem5Ca0Z0c1I0RDNPVTdOeFIxcVE?oc=5"
-  },
-  {
    "title": "NH투자증권, 증권업계 첫 전환금융 실행…육상풍력 기업에 대출",
    "source": "FETV",
    "date": "12.10 17:20",
@@ -210,7 +234,7 @@
    "title": "NH투자증권, 저탄소 전환지원 본격화 \"증권사 최초 전환금융 실행\"",
    "source": "미디어펜",
    "date": "12.10 16:18",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLUp3U3VzbEd0U1pOdVNBelRxMFpObTdGekp1Mm5Ed2I5VW53RWVMLTNSRmFHNndJZUQwT1pCbmtiTFhkbkhMQ1hvdnZLWlZJR3U5a3MyRGnSAVhBVV95cUxObC1Kd1N1c2xHdFNaTnVTQXpUcTBaTm03RnpKdTJuRHdiOVVud0VlTC0zUkZhRzZ3SWVEME9aQm5rYkxYZG5ITENYb3Z2S1pWSUd1OWtzMkRp?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zV3VFZUNSN1hmcUplSHVMMlZ5RHM5YmJzVXRRM3dnbFlaa09RQnEwYldPRkhxTzdCcmo2WUpBZ1dibVNENjgtRkN2Q3hlYUw0Q2gzZNIBWEFVX3lxTE5sLUp3U3VzbEd0U1pOdVNBelRxMFpObTdGekp1Mm5Ed2I5VW53RWVMLTNSRmFHNndJZUQwT1pCbmtiTFhkbkhMQ1hvdnZLWlZJR3U5a3MyRGk?oc=5"
   },
   {
    "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
@@ -229,12 +253,6 @@
    "source": "연합인포맥스",
    "date": "12.10 15:37",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SR2ZQUjNtMlQxamtJNlJJUU12dktMcGdIZ0x0MTBZbVZrdjU3T1dIaEJ0YmJKdkxBMzBjQmVDdkhzWHp4cERtNXJRd0hxQjBhSk1nMFpXQzhwX2RQOTN3ODM5anpOZ0Q4cFNSbDVEWHNENWg4?oc=5"
-  },
-  {
-   "title": "NH투자증권, 증권업계 최초 '전환금융' 실행",
-   "source": "인사이트코리아",
-   "date": "12.10 15:30",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYdXZGZVZOQ2JEcHlSZVd4YXFIUnE3Rmx4UDBhZWJDaUt0QXZfTnp0c1daSG9JM2hWMkpSM0xjWjI4c2MzOGdlZXh2dGFqWnJnVzJNYlZXaHo2Zkg2eU9ZQkVGS1YtNUl2MzByUHRfTlFEaW1JMWg00gF3QVVfeXFMUFh1dkZlVk5DYkRweVJlV3hhcUhScTdGbHhQMGFlYkNpS3RBdl9OenRzV1pIb0kzaFYySlIzTGNaMjhzYzM4Z2VleHZ0YWpacmdXMk1iVldoejZmSDZ5T1lCRUZLVi01SXYzMHJQdF9OUURpbUkxaDQ?oc=5"
   },
   {
    "title": "30조 퇴직연금 ELB 담합 조사…증권사 연말 자금조달 '빨간불'",
@@ -261,6 +279,12 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFdGw5SkZGLWZkOWtpWGh1MEJEdlJneVVGdWJFdGR2VVJGYnBEd3Y2QkRwbVRleFBrYzlfeFBidGNrT2NuRE45WnZQVDdTVEtsRGZ3RVh2NFU2akw1MkdVYg?oc=5"
   },
   {
+   "title": "NH투자증권, 증권업계 최초 '전환금융' 실행",
+   "source": "인사이트코리아",
+   "date": "12.10 15:07",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcUxNMGh2dUdpUlE1UTNkeTNHM0FIVDh1Z3hHLVItS1p1YnEtbnVNQ3dteUVfdHd0clF5d3dtelZxX3Y2OFJEcGV5X3JQSWlkMFlWdHJvaHQ1bURISTYxcXZjemtqc2dKSXlzUENNQUozd0nSAXdBVV95cUxQWHV2RmVWTkNiRHB5UmVXeGFxSFJxN0ZseFAwYWViQ2lLdEF2X056dHNXWkhvSTNoVjJKUjNMY1oyOHNjMzhnZWV4dnRhalpyZ1cyTWJWV2h6NmZINnlPWUJFRktWLTVJdjMwclB0X05RRGltSTFoNA?oc=5"
+  },
+  {
    "title": "국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
    "source": "인베스트조선",
    "date": "12.10 14:57",
@@ -285,22 +309,10 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtSeE5jNUtXTlRjOHJhSDFnR0otMFdhVnlhVDdXR2UwR1JvQXp6R29vcVl1bGdweEN0YWtreGZNckhYeGZfX201YzF1bUd4bWp6VjlsVGdnVXJUYlFOdXpqQTVnTTkzTE41aTE2WmFrbnJhMWFmTmtLV01CdGdpcWJ0NG8?oc=5"
   },
   {
-   "title": "LG씨엔에스 '증가하는 AI 해킹, 외양간 고쳐드립니다' 증권사 발표에 강세…3.15%",
-   "source": "매일경제 마켓",
-   "date": "12.10 13:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTjJSWWpmN0tBY2xqRUFzM1dYMzNiYjg0c24yak5QWEVZUXNGU2tfX2RrX1RGbFRGVHVLZnRodDBEZk5Eajk4WE5wMHV4REVMUGc?oc=5"
-  },
-  {
    "title": "'남의 고객 모셔라'…증권사 연말 연금·ISA 유치전",
    "source": "비즈워치",
    "date": "12.10 13:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdnpzdDVOUUc5TXpPUDA3bkhrOExLMVVPN3JMZFYyNFYwSjY5X1U2dnNiVnh4SG10U0ZUNzk1dVJLTlJIek95elZhdWV4NzZzcFc3QXBOR1o0eDUtTDkxcXpZcXN6Z0hvWEE?oc=5"
-  },
-  {
-   "title": "이찬진 금감원장, 사모운용 겸영 증권사에 내부통제 10개 항목 제시",
-   "source": "CEO저널",
-   "date": "12.10 12:10",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14bTNySHpvSTNlWnJtSGdKWHZEdncyTHN1SGNOTWxobXRNZHBuZzNNTVVkd3Vkalhna3cyelRaanNYNFFKaXJJRUp3QWd5enpLSG1fUDN2UHQzejRmOE43NEJfTE9XdEXSAWtBVV95cUxOaDdXR0hiUjJaUmdidVVYaWtteXhPaEpYQ0RZU0JPbkhfaEtVUkNnVjE4enR0dHRxNVA3WFU0VlBvZGJtSXJQQko1Rm1helAxQ2RxYi15UXFwMXNMOE1wRE9GcFExWlZUOGMtWQ?oc=5"
   },
   {
    "title": "리테일 고객자산 47% 급증한 578조 ‘자산관리 명가’[증권사 자산관리 대전]",
@@ -313,6 +325,12 @@
    "source": "에너지신문",
    "date": "12.10 10:57",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HNXZ6ek5DdjliRG5PWjJCUUY1eGR0RXdRUi13bEwtYklhVnJsVjBVa0IwUXgtbVVPOUhfeEt5UkZnX3hpOVlOZVdkOWRSNUh5VF9GeDBVM1J5ZW9YSlVYSHQwOUNxS3VxbVN1SmhVdDFSUQ?oc=5"
+  },
+  {
+   "title": "미래에셋증권, 12월 증권사 브랜드평판 1위…한국투자증권·삼성증권 뒤이어",
+   "source": "팝콘뉴스",
+   "date": "12.10 09:50",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01bjFjdTRkemlsdk5Gcko1VnpoZElDclVrQ3U1QUZnNk82aFFfSjNiaExyV1ZiWnBwcG4zV0VBT1RwRnY2VzNvOXZlVjhmQ1FLU0tPR0VpTjkyX2dqZXRIT1V4NDh4c2t2eEJkQ0VIONIBckFVX3lxTE92b0F4OUttVHhHeTA2Q3JHNHFBbGY5MU8wd2FTUG5FV2gyZ3dkRm90VWw3dGdlRWtFNkNGeDFMcWpOV3RiSktmWWFpcEZrZHdsWFh4WWNLT1pac2dvX1BDZkM1aEVuU01oMmpTdWxOSUNQQQ?oc=5"
   },
   {
    "title": "두 달 앞으로 다가온 토큰증권 시장…증권사 ‘기관 머니’ 선점 경쟁 불붙어",
@@ -333,10 +351,22 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sSTJmejhwbXJ3QTBGaENxcjVXbnd2cjEweVhqeFRTVTUzM05yc28tcDAtNEtVR04tcVBCd0ZVb2RSNGliTU9TOURyUnVIUi1GaTlYM0VpbE02ZlRvWDJLaTUtelQybkU?oc=5"
   },
   {
+   "title": "트럼프 미디어, 성장 추진 위해 언론사·개인투자자 대상 증권사·AI 에이전트 공략 계획",
+   "source": "TradingView",
+   "date": "12.10 02:24",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Hb0FybFMzM1luNzdCdDd5dkFMWGlxaWZGbVJuWFZFZmdTZjJqc1lEYXhLbWpBbzJpQWNrYkZ6X3ZYZVhtX0JXejVPQjFGT0gyc0FLYWd0UzJQMUVwUW5ZakN4aU9vUFM3ZklJV1pTeGdZNWtKdm44?oc=5"
+  },
+  {
    "title": "직장인 노후자금 수익률 짰나…공정위 '퇴직연금 담합' 증권사 6곳 조사",
    "source": "KBC광주방송",
    "date": "12.09 20:14",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJU3NWMHpuVVRDV0Y5d0JtWC1vTFlmNzhSa0UzT2loSjd6aEV6alR6NkdxcXMyOE9pYkJqcURxMUN0TjhTeTJWREFrTTR4VHhMUFFCUzRRdXJNcXlIcjhleQ?oc=5"
+  },
+  {
+   "title": "트럼프 미디어, 성장 추진을 위해 언론사·소매 증권사·AI 에이전트를 공략 중이라고 CEO가 밝혔다",
+   "source": "TradingView",
+   "date": "12.09 20:02",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TRWJTa2ZMNjFhc00wa2dtUGd5b0J4NlVHSnpLa1U1cmM1bnM3djhwdE9BOEIyc1Fwb3BJUWVrMi1ab25HM1pSd3lqN09Ec1BtSmtzUklFcDhlTDJZZmF6VUtDU2ZKQjM5VnNWTjVYM1hRbGlWOWNB?oc=5"
   },
   {
    "title": "증권사 6곳 퇴직연금 수익률 담합 의혹",
@@ -405,51 +435,57 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1BDZHk1YmhOQlo4SDJYOEJaTzFKT1dBUkJJbHpGYTB5cnA1Mk5Ta0Y1WlpGSXMxa3VmVk9NcVlnLTZRUVFHSFZkSUpUVlFmLUgwa3ZMYjlxNmNkVjZycE1RMm9ybjBKcFdmMDFldUZFcTRVVUl4RUhEOXdfbng1Q0I3X24?oc=5"
   },
   {
-   "title": "손보업계, 퇴직연금 잡아라…만기·증권사 이동에 '이탈 방어' 총력",
-   "source": "전자신문",
-   "date": "12.09 14:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oeE5UWThuMXN2bElBOHNGMjRiWEJwRF9OZkRmN29wXzRVanhNUnRxcHAteDZ3YV9nOHVBYW05T1hsNFBTaGEzVDh5Vk1zUQ?oc=5"
-  },
-  {
    "title": "국민연금 거래증권사 리서치 평가 깐깐해진다…특화 세미나 신설 |",
    "source": "연합인포맥스",
    "date": "12.09 13:33",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05OWptaG9CTXBhSVpZNmZMQ0k5RVB6WXlMUlFvcHJlZlh2aXYwRTNSVXhvbVhVLWwxbEpKZ2RQSFh1WFhkUTR2VHZ4aFF1T05CeW1QMmktZWtIMUliYkVkX2I5NTVMdzJRVG9LRUt1R0pCR2Jo?oc=5"
   },
   {
-   "title": "금감원, 겸영증권사에 “이해상충 장치 마련해야”",
-   "source": "한겨레",
-   "date": "12.09 12:45",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTHVyZE9zYkE3Ym84ei1CTndRQWtfbURfTmI1bmt0ekR4LWRuMjh6a3NXZWVVVVotd3lSUkhFTDBPbXZvWEFGR0tOMi0zekdOWXpYTU1mWUxsVkQ3SDlia3UzcE8xeWs?oc=5"
-  },
-  {
-   "title": "금감원, 사모펀드 겸영 증권사 내부통제 점검…미흡 사례 다수 확인 |",
-   "source": "연합인포맥스",
-   "date": "12.09 12:06",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoN1Y0QzVHSlFVYm5rVGI0RnREQk44Q0ZVTHZ4TnFoTF9WT0dpYTNUM0o5ZU9rU2JqalptTlRwUUFjU3NfQXNtTldCU3lTOG9IT2x2SVl0VEhSNzZXa1BaN1N4R0xLUXRyX1hhMUg3TjVjQ0Vx?oc=5"
-  },
-  {
-   "title": "사모펀드 운용 증권사 내부통제 허점…금감원, 개선 주문",
-   "source": "연합뉴스",
-   "date": "12.09 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBMFRpdmk2aWc0QWVMamlkMGthZ1hTMmZMeVp5UTU3MFNhM2FYR0xmaUdvUURScVdkV29keEE3SFVlMlpJVU50OU1PRDF0RzhQM05Dc191ZXBucknSAWBBVV95cUxNUGdEeGRhMG0zVUZvajc0MzhFYXNoMFZ1UVVpNWxIR1ZZbExYV1ZQUkdvaW80NmF1YUVBUnVSakZaRzVlbnVTQ0ZOemJPdUF3RmQ4VUJKRlAzUHhmNXhPR0s?oc=5"
-  },
-  {
-   "title": "운용정보 공유·결제자금 늑장 대응…금감원, 사모펀드 운용 증권사에 내부통제 개선 주문",
-   "source": "전자신문",
-   "date": "12.09 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OYVYxVFJWcE9oY3dtbmpqd1Jqbk5QQk55Vi1qTVFMVFYzdWprejZla0tZYS1MTkU2c3paSGM2Vk9uQ3ExTDJTUXZqY1hYdw?oc=5"
-  },
-  {
-   "title": "‘ESG채권 대표주관’ 2021년부터 1위 자리 지켜[증권사 자산관리 대전]",
-   "source": "문화일보",
-   "date": "12.09 11:42",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tMjJ1azVNTzRPRjR5THZNY1hGNHFSVWhTMnpkNHQwLU9nOWJrNXhHeHpMeVJ0MG44Wi1idDVWdnVkMFNMZl9RdHpyelhjdHdv?oc=5"
+   "title": "랩·신탁 손실 전가 막는다…금감원, 겸영 증권사 통제 강화",
+   "source": "글로벌이코노믹",
+   "date": "12.09 13:32",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXVIaUh1SHNWbWtBbWg2TWlSWjFPbjZ5cm84NmZTeVJqZ1dzbXd6VWgxV0hzb2RrbXJTNHVLdW1zRy0zZEtiOHJNUEJtUDBrcHdzb1B4V05UVnhZTWFhNjgySnQ2Z21TVGJuTnBHSm9TaHZxaFFYdnhaYXFheTNJR1BXeWM?oc=5"
   }
  ],
- "industry_updated": "2026-12-11 11:30",
+ "industry_updated": "2026-12-11 13:20",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동 실시 | 뉴스 | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "date": "12.11 13:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5"
+  },
+  {
+   "title": "“직접 구운 빵으로 이웃 응원”…현대차증권, 행복나눔 베이커리로 온기 전했다",
+   "source": "뉴스로드",
+   "date": "12.11 12:52",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uM0owbHc0d0Y2cmRlWHQwc2JlNjJlbUY4OTR5ai1PZkdjN0ZCWjhQLXpJOENDYU1zdWp5Z1M3MjlnQVpLeGdiSk12SUVOWjcwSTlWQm91cmNPSWJmZ05xRE1ndGQ4V2RReHRz0gFvQVVfeXFMTmE3TlVPb2NIWVhLRUVERWNrTjgyYzVFUVpZV1pRaVJEN2NlMy13eDJsaG5ZanFxQ1ZTQTc5QXFwQlIyMWxXSVJVc3ZvQzlWeUh0WVZURHF5R1lnN0ZUSVc3LVRxdjMyTEhuX2htT3kw?oc=5"
+  },
+  {
+   "title": "현대차증권, 행복나눔 베이커리 봉사 진행…취약계층 40세대에 빵 전달",
+   "source": "더트래커",
+   "date": "12.11 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UN2tDVmFBWWNlTXJqWGdYUm5UWUxRVjZHc3dGc0ltVjFMbXVCbUtTUzFOcGJ3RmkwM2NDWUp3ZHpIZzZhTkZxdjhLQ1NjWVFubkhIR3BveF8?oc=5"
+  },
+  {
+   "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동…취약계층에 직접 만든 빵 전달",
+   "source": "이코노미사이언스",
+   "date": "12.11 11:56",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpQjRibmJOWFVpdnVvSDFnSVUtQ0RjSTRka05taTNBQjVSSkY4Qnh0cThzb1RkbmJNNHRXMlVSUTVfb2dMSThuRnVPM2s5d2VmQTdpMjlhdmd6ZFl6X09mSmhFczFVZTdlXzJpUmZYdw?oc=5"
+  },
+  {
+   "title": "\"한국금융지주 목표가 하향…중장기 성장 기반은 견조\" -현대차증권",
+   "source": "비즈트리뷴",
+   "date": "12.11 11:37",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5"
+  },
+  {
+   "title": "“3분기 순익 72% 급감”…현대차證, 한국금융지주 목표가 17.6% 하향",
+   "source": "디지털데일리",
+   "date": "12.11 11:32",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96bEpaWG45dVdxdThSSTg4NVFrYkZVckN5NGNKcHNEZUk5ckF4dHZmX1VCb0lVeTRvVENBU3p4bl8xSi1wdlUyVXRGQlZHd2NOMlJGNjFONkR5bHBPYlp5Q2NWdmU?oc=5"
+  },
   {
    "title": "현대차그룹, 2030년까지 8조5000억 상생 프로그램…\"협력사 미래차·AI 전환 지원\"",
    "source": "뉴스핌",
@@ -457,10 +493,10 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZHp1Z083akNQZHZSdmNnZ0FYT043TmJ3Nk1UdFI5WmgzOUJpbG5fdGVTMUVnbE9kc3V3SjNiS0ZDTTBrX3JyQjNONTF3UE1RYnZreGI4X3p0MHN2?oc=5"
   },
   {
-   "title": "현대차증권, 임직원 20명 손수 빵 구워…구로구 40세대에 전달",
-   "source": "중앙이코노미뉴스",
-   "date": "12.11 10:59",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94M3U3ei13OUJFRlZ0ajJwQzJUZmt6UVRibHBwZmt4eHVoS1BVMjV0YmVLa09mbDRMS0ZSMFFlQmhuS2JlRW5Sd01oeVYycENMMlFtaVBIMEdmRmJvRUZSZHVIVjFVUV9KV25HZFRVclY5Zw?oc=5"
+   "title": "정부, 현대차와 전기차·로봇 경쟁력 끌어올린다…5년간 8.5조 '상생협력'",
+   "source": "뉴스핌",
+   "date": "12.11 11:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yc2ViTk5sZlpGNlZSVlhwSWxaMk1HOEc2R1RRU3VFc0ZpVVZ4S3QzdzFNbm1xSnhabUN5cEdUekM0cEFKcWJDUW80SW85dEdPbUU1QVJqeDdPendz?oc=5"
   },
   {
    "title": "대웅제약, 4분기 영업익 30%대 감소 전망…나보타·펙수클루 회복이 관건",
@@ -871,12 +907,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJV2lVeFRBSzN2aDhYcUdsdUR5R25seml0SHZRcG03a2lVOHN1OThnSzAyazZ6cHhySHFNNzFzY3pMeUpLMFpkYk1HcXdRbldkTWc?oc=5"
   },
   {
-   "title": "농심, 원부자재 비용 부담·해외 매출 둔화…목표가↓-현대차",
-   "source": "머니투데이",
-   "date": "12.03 08:36",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoV3V3RUJXUnFwWkVzalM1QlYwMzM3Rm5rX0h5YTVxazJrdnBUaUNrU3FLY3hkQmRPck80cEJsamJLYmhxZXhsbjU3b2doWF90ZVREMll5bXZHWjB2TWtIUHZveDM2dWZE0gFuQVVfeXFMUG00V0xBNjlpelpPLXh1M2dCSkEzZ0ZqYldPSkJLNnp6a2pUWDY0Y2dKWHdyTFZpN2owUmtGOGxrVWFKWEFXQkxaSWlNeEFqZ3pQQk5MMFJvUlVWb3dqV2dsMTRDNnFzMXBWZFRpMFE?oc=5"
-  },
-  {
    "title": "현대차증권, 농심 목표가↓…\"해외 매출 성장 둔화 고려\"",
    "source": "연합뉴스",
    "date": "12.03 08:21",
@@ -911,6 +941,12 @@
    "source": "인포스탁데일리",
    "date": "12.01 09:37",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dVdTV1Vqc01Wa1FRZjFoN1dOd2d3TjRJS0xjOElxY3FQTTd4Rmw3QkVsdXFPTVo3TGhhc1EyMWJMTEdIWDBZakozelJ4M0p2NUxkaGZTd0FHRWZpbjh1R2puOGg4bzA5V0k5WjA5Mk9XWE9fMVE?oc=5"
+  },
+  {
+   "title": "\"63% 더 오른다\"더니 그날 팔았다…애널리스트의 두 얼굴",
+   "source": "연합인포맥스",
+   "date": "11.30 17:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CS0lpWmNDZDF1NUp4YmlLeENQYy1vR3lRQTBGVklqOVc0a0U4Tk50LTZaVHFvS1l0WlFTcVllRElMZEd2akw1VTQ4cm1MajhJbjZORjRWUjlxZVQyY1lHYTM1ZnMtYmFyM25lcFJabno?oc=5"
   },
   {
    "title": "'주가조작 패가망신' 엄단 국면에…현대차證 애널 차명거래 적발",
@@ -979,7 +1015,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uV0hMZEVraFlRME9xb2lnWkdOU1pZRVpiTkFJNjFhSWZhVnNCRjBGRTVDUTJSTThsYUtRNVJuaVBkamJZdjhKc1EwX0RKSGVOb2hQYUNodVRuZ1FLVHZtbDJpOVFkMEtjdWpn0gFvQVVfeXFMTmI2UG4wZzBCTGR5R2s5NDVLVU5sNWs5elc5M1pnTHQxOGdqMm9yT3dEVkc5YXhienF4UzFSekRSOUxoQ1dvUndhZjY2UU5zQzRZZHM1Wkx1N2FnVTc1X2M3MVJHNlBJMmpSWWU5dFJJ?oc=5"
   }
  ],
- "hmc_updated": "2026-12-11 11:30",
+ "hmc_updated": "2026-12-11 13:20",
  "hmc_days": 14,
- "updated": "2026-12-11 11:30"
+ "updated": "2026-12-11 13:20"
 }
