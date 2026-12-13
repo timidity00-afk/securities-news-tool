@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "美 SEC, 공매도 보고 규제 완화 추진…월가 헤지펀드 환영",
+   "source": "글로벌이코노믹",
+   "date": "12.14 03:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN1YwdkFUWkY1VUxudHlYaW80ajktWS02ZE5ELTB1UzdLNjBFdFl1Nmt1dlJKWXU0cWtZbXZCN081R2tzamRYaC0xRVVQdUw5NHEwdzdDYW4tR0tDLWNGM2phMFZTNnBQaFBxMEZVTzNXV2hVMDNPOTBEdng5STVGRnJn?oc=5"
+  },
+  {
    "title": "\"왜 맨날 뒷북칠까\"…전직 애널리스트가 밝힌 증권사 리포트의 현실",
    "source": "뉴시스",
    "date": "12.14 01:30",
@@ -79,12 +85,6 @@
    "source": "글로벌이코노믹",
    "date": "12.13 12:00",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaUE4TFB6SlhPaEx0REdNc2tXRmRRV0swelduNWlGN3JIZUdXVVhuUTFaNEptWkxsSDdxZzZzbkFpZU5WazBEQXpOUTJYZVR2XzlrZXRWcDBpaEJEYUpja1ZDSTY0VkNIZmpMaUV4NVU0WmlwLXlNRzhiZ3N4VWk5VFRpZ1E?oc=5"
-  },
-  {
-   "title": "정부, 해외 투자자 원화계좌 없는 결제 실거래 점검…야간 외환거래 인센티브 검토",
-   "source": "아주경제",
-   "date": "12.13 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aWGZqVnVKekxHa2dvNTZrVERzVGZtMkM4eUZaQWlSbkxWWmJXUGRBSC1jSTBaVWtlNmw5VVJHMlVJeVZLT3k5QzlxT3ZBV1R0bERjYlNNQmtzd9IBWEFVX3lxTE1QeDJPWmFmX1RMMW9FekNUM19BUnZQczVidG9RUTdaOUx5bFlRNHhLdmVKR3pMMVo5Vi1NTXF3ZXIxSVVhNlhoZExlc1llT0NLbzNjSzhqYk8?oc=5"
   },
   {
    "title": "증권사 토큰증권 제휴 잇따라…조각투자 발행은 급감",
@@ -225,12 +225,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RcE5tSHVjTDlKOUZEUTdleVdWamNxMy1Xei1wWHFHcl9QaGtuelJWX1N0cG52UWtoOWxMNU9pVGstLUlBSWVldlJKcGxKaVFGNlZWdExOWjFxaTVJcDVUT1JSWHYyZWNuV3Fqd0JuNWFBY25XT1HSAXZBVV95cUxPUXBObUh1Y0w5SjlGRFE3ZXlXVmpjcTMtV3otcFhxR3JfUGhrbnpSVl9TdHBudlFraDlsTDVPaVRrLS1JQUllZXZSSnBsSmlRRjZWVnRMTloxcWk1SXA1VE9SUlh2MmVjbldxandCbjVhQWNuV09R?oc=5"
   },
   {
-   "title": "\"장기렌터카 증세는 서민 증세\"...지역 영세업체 줄폐업 경고",
-   "source": "뉴스핌",
-   "date": "12.12 07:02",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94MTYtWklvbzlETjg1VVpUWlp5bFZMQm93OURzaDM1TDNDXzdOMDJhaHBYOWh1V1pkd25meWpreEgwVF9qSEJpdnVVX3lKeTNYNnFGSDJJWVBYSVMw?oc=5"
-  },
-  {
    "title": "증권사 STO 상품 발굴·동맹 구축 속도···수익성 확보는 과제",
    "source": "서울파이낸스",
    "date": "12.12 07:00",
@@ -261,7 +255,7 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YUXdmWkRlS3EtNFIydzFXMTJTSlJicVBRRVBESkVZd0VIcGFMYUhsRm9tRjBXVWVhUDgtWEd2NkpDWjBiT3RJUWJRU1NqV2tOOVNsZWZldlltMVlxM0t1VHlNNA?oc=5"
   }
  ],
- "industry_updated": "2026-12-14 02:43",
+ "industry_updated": "2026-12-14 03:41",
  "industry_days": 2,
  "hmc": [
   {
@@ -409,12 +403,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZHp1Z083akNQZHZSdmNnZ0FYT043TmJ3Nk1UdFI5WmgzOUJpbG5fdGVTMUVnbE9kc3V3SjNiS0ZDTTBrX3JyQjNONTF3UE1RYnZreGI4X3p0MHN2?oc=5"
   },
   {
-   "title": "정부, 현대차와 전기차·로봇 경쟁력 끌어올린다…5년간 8.5조 '상생협력'",
-   "source": "뉴스핌",
-   "date": "12.11 11:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yc2ViTk5sZlpGNlZSVlhwSWxaMk1HOEc2R1RRU3VFc0ZpVVZ4S3QzdzFNbm1xSnhabUN5cEdUekM0cEFKcWJDUW80SW85dEdPbUU1QVJqeDdPendz?oc=5"
-  },
-  {
    "title": "현대차증권 임직원들, 구로구 취약계층 위해 직접 빵 구워",
    "source": "파이낸셜포스트",
    "date": "12.11 10:45",
@@ -541,6 +529,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wdE1aUnRnR201MnlFaFBacC10RktyeWFDdWtMY2FENk1QdldGeTludF9qWnplY1FuUHFIMng5dXItZXJuczRKRWRyT2p5aGJkNlFkS2FJamdycnhTdjJVLTN3Yy1RWHc?oc=5"
   },
   {
+   "title": "현대차·기아, 동커볼케 디자인 전시 내년 1월 29일까지 연장",
+   "source": "뉴스핌",
+   "date": "12.10 09:57",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBESEZHMHliNHlwclRNdjJSbGw3Nzd5MzdHV2ZXOVl3UG1hMlh4cl9kOC1vTERXejNQMmdIWUJqalY5eWhycDNrWDZnaW4xNnYyU2w0a1lfMlh4NFBU?oc=5"
+  },
+  {
    "title": "현대차증권 \"CJ제일제당, 내년 영업이익 16% 증가\"…목표주가 24만원 유지",
    "source": "파이낸셜뉴스",
    "date": "12.10 09:03",
@@ -607,6 +601,12 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRkpCbGVGdktnSzkwTUlKeURNXzh4ZHQzaDdCZFJYb1dnVEFmTDFYUDJCNnIyNUlpQkd5MGdJWml3OGRiV2xPRWxMUU5lRksx?oc=5"
   },
   {
+   "title": "[단독]한투, 현대차 퇴직연금 따냈다…증권사, 500조 시장 영역확대",
+   "source": "파이낸셜뉴스",
+   "date": "12.09 14:14",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45b3p5c0pEam1nejMxcy1HeVQ3LWlHRGJ4RlJ3bkhfRDhWQ1N3ejZoTTZ2bjNpdmNMNEJKam9pQ3RVTjJlRFpQRE80RVM0ZTJVTkhEdEtEYm5kQQ?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]KT, '해저케이블 사업 점검: 기회와 과제가 공존' Not Rated - 현대차증권",
    "source": "뉴스핌",
    "date": "12.09 08:47",
@@ -635,12 +635,6 @@
    "source": "머니투데이",
    "date": "12.08 16:12",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycjNOejlySnNsLVRyY3hGZUlzTVgydzlqMEdhV19ZX1dMcV9FSlZhV0tfdW5TVWlyTE9tX1Etd24yU3FMM05NaG5GME9aR1g5VUZZenhYLS1CcUlYSFNLZnBBYVc2SHV50gFuQVVfeXFMT1ZyaXNydVpMblM3Y0lxbkU0NmYzUU9KeUdMRjZtejFSUUlQZ3k1Q2NDM3NQa1BpU3NDNjFiN2xKQUE3X3d6TDF2YjF4T3FRYktxMjBjRHpwZkZNdHhRZW15ZUd0SlIwWU9RQUJVZXc?oc=5"
-  },
-  {
-   "title": "현대차그룹, 수소·에너지 전환 시민참여 성과 인정…공공브랜드 대상",
-   "source": "뉴스핌",
-   "date": "12.07 10:36",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVGRhZThROTB1VU1TZHR0RWhVSkkyd25RNlNqTVlGYzFXZEhJQk9naVE3bGNnNE90UTNOQzdTVFVSSHhBcXhhclZvQUNVeG9kb0dOTFZSVUpRRmRs?oc=5"
   },
   {
    "title": "[낙인점검-현대차증권] ③저비용 지배력...자리는 그룹이, 자금은 주주가",
@@ -733,6 +727,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fQjR6R2luOGNoc1NZVUFRc3BXRUxmWHhVaVI2Q3RNUVhidktkdjhqS0cwSXYzV1BsYVJvTFAzVHFta0g0OUF4Q3BfV21rMFpYdVdKeVYxVHV5MEJxUGtjSjVscWtwdw?oc=5"
   },
   {
+   "title": "현대차증권, ESG평가서 지배구조 A등급…상장 증권사 중 유일",
+   "source": "Chosunbiz",
+   "date": "12.01 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZQnJOb2F0SjJUNjRBYmJndFFNUG5IZHJNTmlGREJYSXRieExXaE1VeVNtODFxSmNldlNQdVRUekdxYXlrME5nT3dLSHA0OUFUaHdCWFNtczNvVWsxWl9FZU9TZVdySllHdmdrb2dCdElIWWNXYTB5TjJsR1VxQ3FqSjlXRXJz?oc=5"
+  },
+  {
    "title": "현대차증권, ESG 평가 2년 연속 업계 최고 등급 달성",
    "source": "뉴시스",
    "date": "12.01 17:00",
@@ -743,12 +743,6 @@
    "source": "핀포인트뉴스",
    "date": "12.01 17:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwVjdLaHJyWkxodGlYSjI5cUx5Tk9pU2hmQmN3V2dRYi1xSlRveXYyTkh1MXNGYmMyVHJEM2RUa0I0QjBxSkpySGRiak1iWG5kdDFxbVlNeXM4RkRBWnhYZjlKUmd0UGtjUDZIa0RVbEJxTUE?oc=5"
-  },
-  {
-   "title": "현대차증권, ESG평가서 지배구조 A등급…상장 증권사 중 유일",
-   "source": "Chosunbiz",
-   "date": "12.01 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZQnJOb2F0SjJUNjRBYmJndFFNUG5IZHJNTmlGREJYSXRieExXaE1VeVNtODFxSmNldlNQdVRUekdxYXlrME5nT3dLSHA0OUFUaHdCWFNtczNvVWsxWl9FZU9TZVdySllHdmdrb2dCdElIWWNXYTB5TjJsR1VxQ3FqSjlXRXJz0gGcAUFVX3lxTE9mMXYzZEhXbnpKUkJBYVdOQUhJNDNxWUMtTFFJX2Zfbi1lV1A3VzhKLWU2VWFUS1EzSktySy1ZRE9UaUZPX1JVNTFDQ2ZQT0hydUpMRkE5MUo5UUdlMFI0cklIcFVMQkFGUHNXREhTUWoza2VXV2lvdTQ0dWdBbENZNXRHMGFjMHdodnZtNVRKQkRkbEJuQ1BpMDJTYg?oc=5"
   },
   {
    "title": "\"63% 더 오른다\"더니 그날 팔았다…애널리스트의 두 얼굴",
@@ -781,7 +775,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdW9tY0xhXzA4MEt0VnBZNlRsNnFTS20zc0ZHbHFiZ3Y3SkV5RXBiNXFGUHJOWWcxQTlFM2RiZnJjSWZucDlVX0ZRdWEzSWZxck5zMGVzOURUbWNLcndvYmNlQU9mZG5Eb0lkUXhFSGRTM0xjY0E?oc=5"
   }
  ],
- "hmc_updated": "2026-12-14 02:43",
+ "hmc_updated": "2026-12-14 03:41",
  "hmc_days": 14,
- "updated": "2026-12-14 02:43"
+ "updated": "2026-12-14 03:41"
 }
