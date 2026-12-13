@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "[IMA 출시 1년①] 증권사에 모인 4조원…혁신기업 성장 마중물 될까",
+   "source": "뉴스투데이",
+   "date": "12.14 04:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05UUVQQ0RDM0JBTzJ4WE54enY5VDhaN19QVmdqRHNHVzlUNGUyVy1XYVdLeHhRVGZyTmo1MTYwb1h5b3UzZ0s3TDlPdC1rU1lkRDl6c3N3X3F5Tm5aVUE?oc=5"
+  },
+  {
    "title": "美 SEC, 공매도 보고 규제 완화 추진…월가 헤지펀드 환영",
    "source": "글로벌이코노믹",
    "date": "12.14 03:00",
@@ -25,6 +31,12 @@
    "source": "한국금융신문",
    "date": "12.14 00:00",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93YUNxZnBzLU9ja2tNZDN5Wm9xbTd6SnR5YUNnVHp2RUZaRXNHeUF5cVNjanJ5SDhBeVdnaFRLQ1JzVk1JTThESDlOVmt1Wm9pbTBadm45QmN4TDUzVmdBZG1SZEhRemE2WHIxOV8yNHJOTXZkSEdMMXl6VkU?oc=5"
+  },
+  {
+   "title": "\"증권업 자본 규모 커졌지만, 기업금융·모험자본 공급 불충분\"",
+   "source": "중기이코노미",
+   "date": "12.13 23:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92T3BfYnpQeGZHRTRiZC1DQ245ZDhfSnJRYzRQaWgxcXh0OE5UWGhQM3RBV3VsWmdOcWZ4a1JqY2pZYkwza1cweWx0aXJ3NFVqWk50Rm1aMlBsMk5zZ1Y4dS1BaXJBUWxVTWc?oc=5"
   },
   {
    "title": "[증권] NH투자증권 양평·함양군에 장학금 3000만원…미래에셋증권 MAPS 11월 활성 이용자 362만명",
@@ -165,12 +177,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTU5GSTJIcDhZUzdqV1dvd1N4UVRqRnZFb2dYT1RFN3JlN19DMGI4VVNuUFZJOFRyanVGMXJCVVExTC1aMzNEMUNmRmZ6cDJFUTgxc1NZWFBEa2dRTFpaNk9RS3JGZi1Qd28tVV9XRkU0VGZkS0lNTVRmSDE?oc=5"
   },
   {
-   "title": "[돋보기] 유진그룹 M&A 이력…다올투자증권 인수 논란",
-   "source": "자본시장뉴스",
-   "date": "12.12 16:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZGYybDB3QVltT2h1VEhFeV9pREdOOVRrUi1FSmIxMms2eGpUWUp0WndaWEdydmNlSmx5b0xjOHhJY1h0YVBUUDRUZEktdGNOYnZNdG5VejlFUWZ6RHdYM2tjUnZXU1U?oc=5"
-  },
-  {
    "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
    "source": "연합뉴스",
    "date": "12.12 13:00",
@@ -255,7 +261,7 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YUXdmWkRlS3EtNFIydzFXMTJTSlJicVBRRVBESkVZd0VIcGFMYUhsRm9tRjBXVWVhUDgtWEd2NkpDWjBiT3RJUWJRU1NqV2tOOVNsZWZldlltMVlxM0t1VHlNNA?oc=5"
   }
  ],
- "industry_updated": "2026-12-14 03:41",
+ "industry_updated": "2026-12-14 04:59",
  "industry_days": 2,
  "hmc": [
   {
@@ -311,12 +317,6 @@
    "source": "연합인포맥스",
    "date": "12.11 17:05",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKa005ZHRXV200bnZXbWlMb1did0FySmtpcnA4Y0MtS0s0eFJIZmZUU2FDejBTcGcwUlBFQ2ZUNDNkMnRSUkZkaVA0R19McV9PbFhZMlN5QjVrOE55dnpvQ1RLMFdidGlZdjhnRVh1Tkg?oc=5"
-  },
-  {
-   "title": "[더밸류 브리핑] 오늘의 증권사 소식...한국투자증권·키움증권· 현대차증권",
-   "source": "더밸류뉴스",
-   "date": "12.11 17:01",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0eGFLMnZhM1NpRzQtOFV0ZXl3SG8wckdnX0poaC1HT1RyZVNsZ0ZRMy1icXJlTU5IRXl4VUI5TzRMSVhHRUV6R2Zhc2ZZYWVYX01VSw?oc=5"
   },
   {
    "title": "현대차증권, 체질개선 속도…내년 IB로 ROE 8% 정조준",
@@ -487,7 +487,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15OHdTREx0MzJvY080NG9VNkF5UEpsU051S01LblhyRnJHeS1FN1pFUDEtbUdBUjR6dFVFbEZUXzNQMERiTDJkbGhXSUlpS0xDMVHSAVNBVV95cUxPWnVfSk02UTgybVlwNHljYm1FYjFQV25GMFZJeC05U09MUDNpUEFyaTR6djVVaUhMODhMY0RVbXItOGJUdmVTaGtqSVVuX3FhbWs0Yw?oc=5"
   },
   {
-   "title": "컴투스, 템빨·이클립스 흥행실패…목표가↓-현대차",
+   "title": "컴투스, 밸류에이션 반영 시점 내년으로 변경…목표가↓-현대차",
    "source": "머니투데이",
    "date": "12.11 08:46",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jWTdYOEZWRHNKazJhTHlXUkRGaVp4a2pFQ0VxWXEtaDNnTlZoZXFHTTBhMzlGMnpMQmRGSm1UYlE5dTF4cE5vS05vWXBScG1Gdkw0Tmg3X0VUd2xLWGdkLWY3WU9iMDY20gFuQVVfeXFMTzhQV0xvMk9RUlFtTVBRQjk0bTdlQmV0eTRtRHFtdS1ZUDU5aEtrdndVZTlPanVxN2xoZ0RWbU5Wb243MWtOQWZnX3I1azFsSTNsWEpoV3U4VU9uQVFWWTJFN2pBMEF2VF95cTIzekE?oc=5"
@@ -539,6 +539,12 @@
    "source": "파이낸셜뉴스",
    "date": "12.10 09:03",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ham1SYWI4VE9UVUN4anVJLWtnYTBJNTZiT19YcEszdlJka0ZHdzdQTDdRaHNWX09yZ2ZQUGNzVEI1bm8yUWRPY1hfNjNKNzNmWmYteG5vYW9rUQ?oc=5"
+  },
+  {
+   "title": "[모닝 리포트] \"한올바이오파마, 신약 경쟁력 입증에 '최선호주'…목표가 상향\"",
+   "source": "뉴스핌",
+   "date": "12.10 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVTDVyOE13bGZGZ3pLaWRzby1JU1dEMDh4cmsxU2E1RDdyVkZhb0lURlV4U1ZLdTBXQTI2NEplb3BQanZrMXZqOVBjSEp3cS1hNm1PT1ZIUmFCblZh?oc=5"
   },
   {
    "title": "[모닝 리포트] \"포스코스틸리온, 中 컬러강판 수입 규제 수혜…'매수' 유지\"",
@@ -775,7 +781,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdW9tY0xhXzA4MEt0VnBZNlRsNnFTS20zc0ZHbHFiZ3Y3SkV5RXBiNXFGUHJOWWcxQTlFM2RiZnJjSWZucDlVX0ZRdWEzSWZxck5zMGVzOURUbWNLcndvYmNlQU9mZG5Eb0lkUXhFSGRTM0xjY0E?oc=5"
   }
  ],
- "hmc_updated": "2026-12-14 03:41",
+ "hmc_updated": "2026-12-14 04:59",
  "hmc_days": 14,
- "updated": "2026-12-14 03:41"
+ "updated": "2026-12-14 04:59"
 }
