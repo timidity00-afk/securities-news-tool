@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "KB는 '원톱' 하나·신한은 '투톱'…금융지주 증권사 리더십 실험",
+   "source": "글로벌이코노믹",
+   "date": "12.13 12:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaUE4TFB6SlhPaEx0REdNc2tXRmRRV0swelduNWlGN3JIZUdXVVhuUTFaNEptWkxsSDdxZzZzbkFpZU5WazBEQXpOUTJYZVR2XzlrZXRWcDBpaEJEYUpja1ZDSTY0VkNIZmpMaUV4NVU0WmlwLXlNRzhiZ3N4VWk5VFRpZ1E?oc=5"
+  },
+  {
    "title": "증권사 토큰증권 제휴 잇따라…조각투자 발행은 급감",
    "source": "자본시장뉴스",
    "date": "12.13 11:30",
@@ -16,9 +22,9 @@
   },
   {
    "title": "“주식을 감으로 하냐? 리포트 좀 봐”…6할은 볼 리포트가 없습니다",
-   "source": "매일경제",
+   "source": "매일경제 마켓",
    "date": "12.13 06:09",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IV3hPQ1Y2R0ZKMDFBNnF4alNkN1BOM3l1SlhCOUN0aUVSOTl1YXc4alVpTEdWVVZZUVd2ckNTUk5zRjdJUWc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53bi1KcXVSb2xNY09NeFdwcURyWF9rYkxPXzIxSHBMdkNCOVRkVUFDVGJSNWVsSTBYczZyVVZKVDg0Tmc2MEFoWUNPQjh5UklKUXc?oc=5"
   },
   {
    "title": "증시 한파 속 증권사 연말 실적도 '먹구름', 내년 승부처는 '기업금융'",
@@ -249,6 +255,12 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81dzYzZmVseDhPbUwxLThERFhzVll3R0tXYzlyRWllV3NfMkZZb3B6VkxKbFBRMXJsaUZyX3N0eHRQNnBiQkZtMjM2SWFVTmFsT29Cb3ZpODlHVVlOTHdOZjVIeVM5ZHoxZEJR0gFvQVVfeXFMTWxGTmVCU1lkb0J0Qm42eERieWwtUjdtc3hrcjJqeEhfSUc1dWFpaEZWZThTRHFrcFVwbjlGUnZLTTdKdDdvN1QxYmlvVGdKZjZLdWVlektDMXVMM3JhNi1iNjJMcGdsX0FnT3k4Wnp3?oc=5"
   },
   {
+   "title": "대형사 선점한 퇴직연금 시장···중소형 증권사 생존법은",
+   "source": "뉴스웨이",
+   "date": "12.11 15:01",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdndFV1BxYzI0b094RWpHNF94ZWdyWVBkZEl2QmlhbVpVSW1Tel95YmRwd3hMcm9DZEVGVU5vWDJRMWUtQ050NTF2dXVmMmlyajMtTjhFWFJRNTRaZl9wUW5HNXdFdUFGanc?oc=5"
+  },
+  {
    "title": "NH투자증권, 증권업계 첫 전환금융 실행…육상풍력 개발기업에 자금 지원",
    "source": "폴리뉴스 Polinews",
    "date": "12.11 14:54",
@@ -295,52 +307,16 @@
    "source": "뉴시스",
    "date": "12.11 14:12",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5NDZ6THZYTUk5bHNMM1BmbjRXSmpUMHp0RTUzXzlBUE1sVGlPdC1qTmhqSkV1NldrYXNWZWNHc3RMR0NIRElzUU9iWnZhV3JvN3VFX1l6VlBlOEg4LWhINdIBeEFVX3lxTE1QZnZEeHpBTGRvdkZCSjU3WU5zYkNrclkzREduc2xaR185SGNuekZwdFRNSjIyTzVaVnNhWUhQQ3U1TXRKVldXcE9MaGdhdXFPRkh0bUVmeWJwdkF1cXZYN0VVRTA4ZVVfMzZvYnV2eWp0b3pHM0wwSw?oc=5"
-  },
-  {
-   "title": "씨티그룹·JP모건, NXT 합류…외국계 증권사 7곳으로 확대",
-   "source": "뉴시스",
-   "date": "12.11 14:02",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Kdk5vTGRHSUxVei0wX0RJUTlpcW9zN0loSlBWcmgzajk1QkI2SXNzUnBYRGd3LVRPdnE5a1lvcHh1WTVvLXBoWHFyRVh6andrV21sRUxFS1hCZmd5ZWMtZNIBeEFVX3lxTE1aSjhnM2loWjY0QXF5c1JnaVRDczlRVC1iZzFwWUYtRVZoOGdYTW0zLTRDeFYtcTU0VUJFOXZUTkhuLTBKc1VBT3U4Q2FyRmRfZ0h2UldpZEkwWTBZT0JBOEt2c0diOFRrdGxDOWJycnpxUUNobHVjTw?oc=5"
-  },
-  {
-   "title": "\"증권사처럼 거래\" NH농협은행, 퇴직연금 ETF 당일매매 서비스 도입",
-   "source": "https://www.catchnews.kr/",
-   "date": "12.11 13:57",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NOXB6Y2NqdXpieWdxaVRhRThFVFo4RTZ0U2RTTENkanlVNHhjME10WmpJalcydElRYnhzS1QyX0RJaGpjYVVMdXJLS0c1T0VZZVRzWjhWQ25uLWpSck41TlZ6b0t0cnJ4MUZF?oc=5"
-  },
-  {
-   "title": "[이슈&논란] 6대 증권사 퇴직연금 담합 의혹 사흘째…133조 적립금 '과징금 시험대'",
-   "source": "뉴스스페이스",
-   "date": "12.11 13:19",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mQ1l1VEtNR3drQm9wNEtwR3dWcUpRYjVrZWhuaUVEN08zbllpOVNqM0FGODVJR3k0ZFhlQU12dkIxY3luV2VOSjFxdGhraXEyTHVSNU15d0pWejRrS1d0bw?oc=5"
-  },
-  {
-   "title": "2026.12.11.(금) 증권사리포트 \"코리아에프티 - 100억원 받고, 50억원 더\"",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "12.11 12:33",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMERxM0VHN3BzOGJtbk12by1vNDJrcmNQcW1LYTIzaGowZHBDdHhuUG5Ic2VxSGNySV81b0RqV29sUTVIV3lIb3dMa3pMc2Q5T3k5SjUxS1dxTGNfdG05VW1qdi1BYlFtSDB1bFhiNjZySmVkem9fRTlRelJqUzZFYk9n?oc=5"
-  },
-  {
-   "title": "한국기업평가 \"내년 증권업계 전반 실적 저하 예상\"",
-   "source": "중기이코노미",
-   "date": "12.11 12:24",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFUFQ2SnZPQnQ5Wk5XZTdfOGNZLVdtRC1QeHV4Q2lRbHZOeDBPY2h3YlNja09kYTR0SEpSNGduZXgtTVJ2T3ZpUmxmTE1oT3VsSEFKSnJKUnAwWFFnbHZQUUhVR1NUaGpYelE?oc=5"
-  },
-  {
-   "title": "미래에셋증권, 올해 'ETF' 관심도 10대 증권사 중 1위...\"투자 환경 좋아져\" 호평\"",
-   "source": "빅데이터뉴스",
-   "date": "12.11 12:14",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11bXNDTDUtLUFDMUM3bjJaa0d3U0JPSFk5VnZtYzFnQi1JdkRiZHg5ZjhpeUlhQWNER0lMTXBNbk9xTVZfSVB6S2QtcUR6NGh2LUt1TktzZXJHX2F1bkNubXBfMGNSLU9FTEZhb0hHS09FdUExQ2lQNU5jREw?oc=5"
   }
  ],
- "industry_updated": "2026-12-13 12:00",
+ "industry_updated": "2026-12-13 14:08",
  "industry_days": 2,
  "hmc": [
   {
    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사…연말 따뜻한 나눔 실천",
    "source": "더퍼블릭",
-   "date": "12.13 09:04",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbFh3WXRkZWpUTGZiX3J4S0V6UjBuZU1KYnRfeGliMWh4QTVlVWIzQ2FsbFA3WVVoWXNjUGpjQ0JIeUUzbTBGaHc0RDJHQXdfaTJwaVQ5TDVQUklwazA1aFQ3dlQwOEU2NHAw0gFvQVVfeXFMUFE0cHpzMmlnRUc1dXp6M2lxenJzeUtGWTdZRy1zMFI4TzZNa09ybDZyYlFTeHdrOG1rWkwweGlybW5obUozdS15TkFxdENpc1RpNFVFVjZQdjVSdTdlaHdXdzVwRDdNZlR3YzNNOUpF?oc=5"
+   "date": "12.13 10:30",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRNHB6czJpZ0VHNXV6ejNpcXpyc3lLRlk3WUctczBSOE82TWtPcmw2cmJRU3h3azhta1pMMHhpcm1uaG1KM3UteU5BcXRDaXNUaTRVRVY2UHY1UnU3ZWh3V3c1cEQ3TWZUd2MzTTlKRdIBb0FVX3lxTFBRNHB6czJpZ0VHNXV6ejNpcXpyc3lLRlk3WUctczBSOE82TWtPcmw2cmJRU3h3azhta1pMMHhpcm1uaG1KM3UteU5BcXRDaXNUaTRVRVY2UHY1UnU3ZWh3V3c1cEQ3TWZUd2MzTTlKRQ?oc=5"
   },
   {
    "title": "현대차증권, 임직원 직접 만든 빵 취약계층 40가구에 전달",
@@ -463,22 +439,22 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UN2tDVmFBWWNlTXJqWGdYUm5UWUxRVjZHc3dGc0ltVjFMbXVCbUtTUzFOcGJ3RmkwM2NDWUp3ZHpIZzZhTkZxdjhLQ1NjWVFubkhIR3BveF8?oc=5"
   },
   {
+   "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동…취약계층에 직접 만든 빵 전달",
+   "source": "이코노미사이언스",
+   "date": "12.11 11:56",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpQjRibmJOWFVpdnVvSDFnSVUtQ0RjSTRka05taTNBQjVSSkY4Qnh0cThzb1RkbmJNNHRXMlVSUTVfb2dMSThuRnVPM2s5d2VmQTdpMjlhdmd6ZFl6X09mSmhFczFVZTdlXzJpUmZYdw?oc=5"
+  },
+  {
    "title": "“3분기 순익 72% 급감”…현대차證, 한국금융지주 목표가 17.6% 하향",
    "source": "디지털데일리",
    "date": "12.11 11:32",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96bEpaWG45dVdxdThSSTg4NVFrYkZVckN5NGNKcHNEZUk5ckF4dHZmX1VCb0lVeTRvVENBU3p4bl8xSi1wdlUyVXRGQlZHd2NOMlJGNjFONkR5bHBPYlp5Q2NWdmU?oc=5"
   },
   {
-   "title": "현대차그룹, 2030년까지 8조5000억 상생 프로그램…\"협력사 미래차·AI 전환 지원\"",
-   "source": "뉴스핌",
-   "date": "12.11 11:02",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZHp1Z083akNQZHZSdmNnZ0FYT043TmJ3Nk1UdFI5WmgzOUJpbG5fdGVTMUVnbE9kc3V3SjNiS0ZDTTBrX3JyQjNONTF3UE1RYnZreGI4X3p0MHN2?oc=5"
-  },
-  {
-   "title": "정부, 현대차와 전기차·로봇 경쟁력 끌어올린다…5년간 8.5조 '상생협력'",
-   "source": "뉴스핌",
-   "date": "12.11 11:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yc2ViTk5sZlpGNlZSVlhwSWxaMk1HOEc2R1RRU3VFc0ZpVVZ4S3QzdzFNbm1xSnhabUN5cEdUekM0cEFKcWJDUW80SW85dEdPbUU1QVJqeDdPendz?oc=5"
+   "title": "현대차증권, 임직원 20명 손수 빵 구워…구로구 40세대에 전달",
+   "source": "중앙이코노미뉴스",
+   "date": "12.11 10:59",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94M3U3ei13OUJFRlZ0ajJwQzJUZmt6UVRibHBwZmt4eHVoS1BVMjV0YmVLa09mbDRMS0ZSMFFlQmhuS2JlRW5Sd01oeVYycENMMlFtaVBIMEdmRmJvRUZSZHVIVjFVUV9KV25HZFRVclY5Zw?oc=5"
   },
   {
    "title": "현대차증권 임직원들, 구로구 취약계층 위해 직접 빵 구워",
@@ -679,6 +655,12 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRkpCbGVGdktnSzkwTUlKeURNXzh4ZHQzaDdCZFJYb1dnVEFmTDFYUDJCNnIyNUlpQkd5MGdJWml3OGRiV2xPRWxMUU5lRksx?oc=5"
   },
   {
+   "title": "[단독]한투, 현대차 퇴직연금 따냈다…증권사, 500조 시장 영역확대",
+   "source": "파이낸셜뉴스",
+   "date": "12.09 14:14",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45b3p5c0pEam1nejMxcy1HeVQ3LWlHRGJ4RlJ3bkhfRDhWQ1N3ejZoTTZ2bjNpdmNMNEJKam9pQ3RVTjJlRFpQRE80RVM0ZTJVTkhEdEtEYm5kQQ?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]KT, '해저케이블 사업 점검: 기회와 과제가 공존' Not Rated - 현대차증권",
    "source": "뉴스핌",
    "date": "12.09 08:47",
@@ -707,18 +689,6 @@
    "source": "머니투데이",
    "date": "12.08 16:12",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycjNOejlySnNsLVRyY3hGZUlzTVgydzlqMEdhV19ZX1dMcV9FSlZhV0tfdW5TVWlyTE9tX1Etd24yU3FMM05NaG5GME9aR1g5VUZZenhYLS1CcUlYSFNLZnBBYVc2SHV50gFuQVVfeXFMT1ZyaXNydVpMblM3Y0lxbkU0NmYzUU9KeUdMRjZtejFSUUlQZ3k1Q2NDM3NQa1BpU3NDNjFiN2xKQUE3X3d6TDF2YjF4T3FRYktxMjBjRHpwZkZNdHhRZW15ZUd0SlIwWU9RQUJVZXc?oc=5"
-  },
-  {
-   "title": "中, 전기차 넘어 하이브리드까지 진출···현대차·기아 '최후 방어선' 정조준",
-   "source": "뉴스핌",
-   "date": "12.07 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wMlVSOVZPQkdla2xkOG1TSVpJV0dKWUxES2lHXzM1SDdUeDFxZXN6bmNURC1McVMzNjBCRUhnWkhHbDZ6OS1xbUlSSFpONndLQ0t4VWZKY2I5ZUpf?oc=5"
-  },
-  {
-   "title": "현대차그룹, 수소·에너지 전환 시민참여 성과 인정…공공브랜드 대상",
-   "source": "뉴스핌",
-   "date": "12.07 10:36",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVGRhZThROTB1VU1TZHR0RWhVSkkyd25RNlNqTVlGYzFXZEhJQk9naVE3bGNnNE90UTNOQzdTVFVSSHhBcXhhclZvQUNVeG9kb0dOTFZSVUpRRmRs?oc=5"
   },
   {
    "title": "[낙인점검-현대차증권] ③저비용 지배력...자리는 그룹이, 자금은 주주가",
@@ -841,6 +811,12 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMFdHUmZCMUV4c0hFTWk0MWowamRLUHZNem5oZTNrakYwek1JeU9fRUhYUGh4ZVYxa294QjBYdDg4LXNDMVJ4MlJzTzJHLVJtQTVhZFl4bnhWb0Y4N290bGhyNU95SFp0dDJRT2JR?oc=5"
   },
   {
+   "title": "대한조선, 견조한 수익성·고선가 수주 지속…목표가 56%↓-현대차",
+   "source": "인포스탁데일리",
+   "date": "11.30 13:10",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdW9tY0xhXzA4MEt0VnBZNlRsNnFTS20zc0ZHbHFiZ3Y3SkV5RXBiNXFGUHJOWWcxQTlFM2RiZnJjSWZucDlVX0ZRdWEzSWZxck5zMGVzOURUbWNLcndvYmNlQU9mZG5Eb0lkUXhFSGRTM0xjY0E?oc=5"
+  },
+  {
    "title": "현대차증권, 대학생 서포터즈 3기 활동 마무리…12명 3개월 참여",
    "source": "비즈월드",
    "date": "11.29 23:11",
@@ -853,7 +829,7 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOFAtLTc1QTBGRHdKSS01TkFENTBqaVZMVXJ1NG5wM2ljTzd6eTFDSnZhekJDOThhNnJiallmMjl5MzRPcXJhYXptVV9yd3lUN2JjcFRHVVYtMnB3Q00wWTBzTkVrcTBPYlE2UmNWZURNYms?oc=5"
   }
  ],
- "hmc_updated": "2026-12-13 12:00",
+ "hmc_updated": "2026-12-13 14:08",
  "hmc_days": 14,
- "updated": "2026-12-13 12:00"
+ "updated": "2026-12-13 14:08"
 }
