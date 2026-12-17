@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "소비자보호 외친 증권사…보상·교육 3년간 ‘양호’ 0곳",
+   "source": "서울경제TV",
+   "date": "12.17 19:07",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NRnUxVWR2MjREeXhFM215Q3ljXzZ4TzJyeU5qMnRCRkQ4OVNPUUxUV0k3TUNjUTB2RDB2ZG95VlZrLWZpdExXc0p2bFJJdGlWeEZxNWN1cWxZN0xsZktoUGpqX28?oc=5"
+  },
+  {
    "title": "증권사 유동성 규제 49곳으로 확대…위기 때 현금 동원 능력 따진다",
    "source": "뉴스퀘스트",
    "date": "12.17 17:46",
@@ -91,12 +97,6 @@
    "source": "내외경제TV",
    "date": "12.17 14:57",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5seWlTZk40Mms1Q2RBSEg1M2ZLM0JWeklFOVB6alZQTWQ5NkhFR1dsSUxUWGRNSTZLekVGNXJrRWF6ZENFZkxrdU5XVnIycTVSb1gtRUZ5MW1ycXRobW42MXRMdk9CU2QtZGlN?oc=5"
-  },
-  {
-   "title": "WM 실적 두 배인데…KB증권, 왜 강진두 단독대표 택했나 [인사돋보기]",
-   "source": "시사오늘",
-   "date": "12.17 14:40",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GWGhkaTZRZWdHNWlSUURsQ21IMVFUekgyRnZUMmNMb2FnMV8xOFpnZFFuUURHdXZ4VEIteXdXVk5IcXNFN3l4T2FBU0R1SUlocW9wNjZOVFRobnVwVVdBY2VVajl5Nm1PR2xv?oc=5"
   },
   {
    "title": "한투증권, 12월 ELB 발행 중단… 공정위 증권사 담합 조사 여파",
@@ -193,12 +193,6 @@
    "source": "세이프머니",
    "date": "12.17 10:38",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FR1Ywb1J3UWNPLUUySU5mRVItTWE1Rzd1dDlBcmp1b3llM0ktaHFheVBsTlpsRFplUTNOMnd1c3RENnRPOWQydFBpLU1udF9CbHNOOHlXaV9aOVJNbWpZcDJfN3N6NERiOGVQNktR?oc=5"
-  },
-  {
-   "title": "14조 PRS 시장…수익은 한투·잔액은 메리츠 1위",
-   "source": "뉴스저널리즘",
-   "date": "12.17 10:37",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vLUc5YVNMdVUtUGJiaERqYkhZUkNIUzRRX25uQ09OVGhScm54MThJaDE4eDBpdERmNVhkV0pZY0xCOGFsY3RLbkVSNGpVTTFjeUV0NDh1eUR4MFJMcXZfTU81TGlPQzdaZ2xF?oc=5"
   },
   {
    "title": "HD현대일렉트릭, '때마침 발표된 증설' 증권사 발표에 강세",
@@ -507,6 +501,12 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOWEwTmstZHdkRVRGLU9QQmozZXhVZjBKQ0F0YW0tYTZ0MlZfWFN6aXp4QXJDNzhMNHc4RUtLMUlYWWlKcnYyNXNlVmd1dmY3RDQ1bURRZEJWT25fN3NqTmdldVBORzhUcnJMUy0yMGUwNk9hQW9xcEs3MjZ3U2JfZldoc0k?oc=5"
   },
   {
+   "title": "없어서 못팔던 국민성장펀드, 넉 달 만에 증권사에 ‘밀어내기‘",
+   "source": "TradingView",
+   "date": "12.16 07:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyTnBsN213d2VtdWZ5dzE3WjFQWnpGdS0xOThaVHdMWEJvV21EYk5OaUp5bXdsbWNNWUExY2UzUjlBMEtsczJ2LU02NHA2VTMzS2JyU0Vfc2xtMmdSdmlNa3M3aGJCWnAz?oc=5"
+  },
+  {
    "title": "회사채 시장 회복 기대에도…증권사 DCM은 영구채·구조화 영업 재편",
    "source": "인베스트조선",
    "date": "12.16 07:01",
@@ -525,9 +525,15 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdy13Y016TUotR3MyNWFBeDB3Z2FpS3FNZkhpN3BQd2E0aVc3X18yeVFfakJxVTlIUS0tUEJ3WVFWZWR3WUdibGtWVWF2Q2U5by1FRDNpR3I3UGkyODJ0d0F3azVJMDdoRmZ0Z0NUQVdvQTVhWTVSaHdIWWJaYzV1Qk9KaUlMcjRWYXVfeGhB?oc=5"
   }
  ],
- "industry_updated": "2026-12-17 18:58",
+ "industry_updated": "2026-12-17 19:55",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "SK텔레콤, 순차입금 감소…목표가 상향-현대차",
+   "source": "머니투데이",
+   "date": "12.17 17:53",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5"
+  },
   {
    "title": "현대차증권, PF 의존도 낮추기 속도···수익구조 재편에도 신뢰도는 ‘흔들’",
    "source": "스마트비즈",
@@ -551,12 +557,6 @@
    "source": "인포스탁데일리",
    "date": "12.17 10:54",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTEtjMFZLQmRSTXdHNDNSZ3ZHVExFNVNxX21uck1iYk11TmhYUHdwT3RMeFNDODREeXlRMGFuNjBTNlZfa2JKZ2hoV0RNclluYk5JTmhQdV9KSm1mYWpZdmdTbGY1OV9NWmYzaTM3WUJwek9hT0E?oc=5"
-  },
-  {
-   "title": "SK텔레콤, 순차입금 감소…목표가 상향-현대차",
-   "source": "머니투데이",
-   "date": "12.17 09:50",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5"
   },
   {
    "title": "\"하이트진로, 비용 축소로 수익성 개선…목표가 2.2만원으로↑\"",
@@ -745,12 +745,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoc2UxazV6WktVd0hMMFRodjVfMHVJNnktODZzQkJlSmUwbHBIZHd2Q1Z2bUxoVUZQSlpOcGNweVVnUjQwRWVlVmQ4Z1dZTmpxeTFqcjJZWXhFUWNKVm1uZHl3d3U0NEJLWmtMOTAyTQ?oc=5"
   },
   {
-   "title": "리포트 내고 차명계좌로 주식 매도…현대차證, 과징금·과태료 17억",
-   "source": "뉴시스",
-   "date": "12.14 11:47",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HTzhhMl9SeUh3d2NKTzZFck5DSC02bUVxNEs2YW5HTlg2T0htQjFjb0hCcEdnV1JscjkycGZUSTlnZGpXWVlvVzJ4U0JVVk5FZU5UUmp2Q2ZPLU9kWGYtOWlBb0EybmkzT0hFMVROOTlsSDFibTZyTdIBeEFVX3lxTE9HTzhhMl9SeUh3d2NKTzZFck5DSC02bUVxNEs2YW5HTlg2T0htQjFjb0hCcEdnV1JscjkycGZUSTlnZGpXWVlvVzJ4U0JVVk5FZU5UUmp2Q2ZPLU9kWGYtOWlBb0EybmkzT0hFMVROOTlsSDFibTZyTQ?oc=5"
-  },
-  {
    "title": "[게시판] 현대차증권, 소비자중심경영(CCM) 사업자 재지정",
    "source": "연합뉴스",
    "date": "12.14 11:25",
@@ -817,12 +811,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QnAzNUpJdldybUhwemJkdjJGRHp0TFJhZ05ORGhsSVpjclZaa2IyWVhwYUFHM3pLZ3hfYWtBRkRRdDdTdWR1Yk1fRkhLZHZpZUxGSXZOeFhDS1pxVy1YcDJkWWd3MVdO0gFuQVVfeXFMUHdOWFpxZlMzY2FWZ1FfVGlwTzVWWng2bTk1SHJwUTBJTDBuY3NwX1JvTDRVdERQbERjNjZZdEZVdHo5RUVGZlpjcUZYSjI3T0MzUHpaSHlGVzBlMVZTUE9sT1NmQWtiRWo5aHNqS1E?oc=5"
   },
   {
-   "title": "현대차증권, 임직원 601명에 자사주 29만7750주 지급",
-   "source": "비건뉴스",
-   "date": "12.14 07:20",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNWk8tZEtRdjVlWk4zQnVCYmlEWEhydUEzRVBQWHpheTRYYWhXWVVVSkpuUVJ0NWtCVVZCWVdCakNHdV9nUndoV01jcko1S1VTaGVYSzYybFhDQUlXRHRUZGdzSmI5Zw?oc=5"
-  },
-  {
    "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
    "source": "매일경제 마켓",
    "date": "12.13 17:27",
@@ -845,6 +833,12 @@
    "source": "매일일보",
    "date": "12.12 23:01",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaEJWR1kzNzFHNTR0R2Fld2FQQUZEMElwd2VwWTlEYkM3UlJLNWtxUkVUZllNN21UWmpueU8yV2Zpa2pzOXpQUHhQRkZHM2NfNnRLOURkSTRxdlFMd0VwZGZQMTg?oc=5"
+  },
+  {
+   "title": "현대차증권, 임직원 참여형 봉사활동...지역사회 나눔 실천",
+   "source": "핀포인트뉴스",
+   "date": "12.11 20:46",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FVm55VXlwTzB3enlBOGFSRmNPRDlQWWhKQ1Q2ZTktOERSb2NlR0NiWTRLVzBsS3NSMWY2dk5lMlJfbkJPR2tvbEFEQmFJbWpsRUw1TFFvTDhRc0xXYWs5ZWpKYy1hOGo5LTZielJBZ2ZZMEnSAXdBVV95cUxOUEVxeWo4ZDZ0bUdaNFJKRjZsLVNaZGh5S29lYUJsd1JsTFJjLVYxaE90eWZ6WVRDSDRhcUhqdHJHSk01bGJTeXYzSTJsa29YS1hoOE03dmFEUVlnaFMyOGpEcVB3Q3p4cGl2bFprUll2d1BzcXdZRQ?oc=5"
   },
   {
    "title": "현대차증권, 취약계층 위한 '행복나눔 베이커리' 봉사활동 실시",
@@ -1005,7 +999,7 @@
   {
    "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
    "source": "한스경제",
-   "date": "12.07 09:30",
+   "date": "12.07 17:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   },
   {
@@ -1013,6 +1007,12 @@
    "source": "뷰어스",
    "date": "12.07 07:01",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQlYxdGxqUks1MnZHS0pVcTlXck5Gb3p5aTBrX0pMT1JndndVRGJWU3RLUFJMb1ZFMTJ3bEdRYVVhUmxIS3lwLWFBcjdBNzVaeHBsTVlleWI?oc=5"
+  },
+  {
+   "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
+   "source": "뉴스투데이",
+   "date": "12.06 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   },
   {
    "title": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가는 하향",
@@ -1033,7 +1033,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mb3JGVDE2ZXpJc2dCMU1DdnNHeEFpQ0lhaWZpdmlKMHV1aFRud2RULXdRTURuc1pCa29Vb3ctejFnTUpyN2p5WGFRTjB1U3gtNW80Z19sam9VeERVODg3TUl4d1Z5bk5a?oc=5"
   }
  ],
- "hmc_updated": "2026-12-17 18:58",
+ "hmc_updated": "2026-12-17 19:55",
  "hmc_days": 14,
- "updated": "2026-12-17 18:58"
+ "updated": "2026-12-17 19:55"
 }
