@@ -1,7 +1,33 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
+  {
+   "title": "중소형 증권사 26곳도 유동성 규제…2031년까지 100% 맞춰야",
+   "source": "디지털데일리",
+   "date": "12.17 10:52",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ld3hUOEE1NmZlVW5NVnZ1QW5qa3BETGxUVnQ0WjNXbXNjYlpYeEkzMmxBNDIxdlVWWjZQYlhYYUk4aVJuMkhrQ3B1UWVoMU00djNsX3JMSUtLeU00RndxbFpWbDY?oc=5"
+  },
+  {
+   "title": "증권사 소비자보호 '미흡' 1년···규정 바꿨지만 민원은 더 늘었다",
+   "source": "뉴스웨이",
+   "date": "12.17 10:43",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oSXlCRVNyd3Faa2lYZnJEWUdySWtSWHRaSlVEZk1FY0ZIazRQZ2JEWGx6YXU2dnRuN2lnbjczYXN3Uy1BN2pPTFFqOVUyUnc0MVNlUG5iNkFBNzRlSmgyZEpqellzV0Y2Q3c?oc=5"
+  },
+  {
+   "title": "금융위, 자산 위험·우발채무 반영한 신조정유동성비율 내년 도입",
+   "source": "세이프머니",
+   "date": "12.17 10:38",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FR1Ywb1J3UWNPLUUySU5mRVItTWE1Rzd1dDlBcmp1b3llM0ktaHFheVBsTlpsRFplUTNOMnd1c3RENnRPOWQydFBpLU1udF9CbHNOOHlXaV9aOVJNbWpZcDJfN3N6NERiOGVQNktR?oc=5"
+  },
+  {
+   "title": "HD현대일렉트릭, '때마침 발표된 증설' 증권사 발표에 강세",
+   "source": "매일경제 마켓",
+   "date": "12.17 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YbXoxeEdlWjBhdHQ4OHRoRkExdVJYUXpLRjNlSTZOUFhEU0g5UnV6Rk9feFh5SktoZU15cDJ5Q1IyUnByaWtibHpobDJUOTRKM3c?oc=5"
+  },
   {
    "title": "[국민성장펀드 리뷰] 출자 넘어 운용 뛰어든 증권사…새 IB 기회 잡을까",
    "source": "연합인포맥스",
@@ -156,7 +182,7 @@
    "title": "신한투자증권, 원리금보장상품 수익률 성과 증권업권 최상위 선정",
    "source": "퍼블릭뉴스통신",
    "date": "12.16 19:58",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMd05tMkdjVFJxN21VSkFXdGJ6V0luRnd3dmVUNUpteGpZbHVXWEVRVE1sMlNXc21paHJ6ZlgyQU8xT3c2cmVOZ0VfbUtSczI3Z2pTZ3UzZWI0VFE3VEY3WE9MT0l5TTZCVUF3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LYV9LUEcwaFBzSUZWZlo0c3JLQWpJNnE4M0xON1FONGZidkxndS1CdUlSU3JZcmF1QVdQQ2Z4d3hvRkZoU2hkNzhBRXF5ekNrcEpYRjNtOFVWMklENlRSdnhCb0NTaGI3Z3c?oc=5"
   },
   {
    "title": "가상자산 PBS 시장 열린다…거래소·증권사·수탁사, 기관투자자 선점 경쟁",
@@ -216,7 +242,7 @@
    "title": "내년부터 증권사 49곳 유동성 규제…2029년 종투사 100% 적용",
    "source": "팝콘뉴스",
    "date": "12.16 17:52",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NWjhsNkRqR0hhZ2Foa19CTDAwY1BHdWMzR0M2VGZuS2VRVHpiYWllTlN3dmY1T2M0cGNuMm9sbHNHZjFnbXpMZEdYbkkwNW1mZHlNem1jUTZHLVZsSkdhYXFCbVR6RERyaVJWQm05NNIBckFVX3lxTFAxQkFKWGJRYi1ITDIyc0d0MW41Zk9xZTdmMDRJdGdrOGM3SE03dXRpaXRPTDI2YW1hemd3SXJCUnRyaVlPcng4bFM1clZaa1FrNnJ4QVExRXp0N1BYMVJqc0ZnNEp0cTRjWHptZkFMM1JvZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSmFjOWJPQUFBUjFCYTBWbVM0X3BhY3dRRlVYMEZrWVVBTUVVOGVxUlFMR1pnR2k3WnNyT3FFS2FXdFNadFhwUDZkTDdHMDdUR0V3Zi1CcHAtdTllYm1veENrTG05Qm9qZWhBMS130gFyQVVfeXFMUDFCQUpYYlFiLUhMMjJzR3QxbjVmT3FlN2YwNEl0Z2s4YzdITTd1dGlpdE9MMjZhbWF6Z3dJckJSdHJpWU9yeDhsUzVyVlprUWs2cnhBUTFFenQ3UFgxUmpzRmc0SnRxNGNYem1mQUwzUm9n?oc=5"
   },
   {
    "title": "전 증권사 `위기 유동성` 의무 관리 시대…2027년부터 조정유동성비율 적용",
@@ -247,12 +273,6 @@
    "source": "뉴데일리 경제",
    "date": "12.16 17:30",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yRWhidGp5M202ZFdCQV91NklFVFM4ZC1zVlVGMTlHbnhCWTVGTW5QNlZKVEVPeW82UWQtZ2o0TS1GWFFyMHpoakpwcTFKUGV3M1JfUDVraFY2blNNM0h2MU1vaGIya2x1LWxOZGdoUVdiTUxqSk5KZzBkY9IBgAFBVV95cUxOemdhaGk1RzlzYUI3QkdIdHVtTVU5WWQ3am5qeHo3SndjM3RYWWVRbTdSR0RkWS04WEdtS3JmZm1XY01JSC1wR29MUkJqYUxVTWJkaXdMZmJXeUJkMHcwcC01cU1zS1ZENHdpVEZpLVBLRDdpMktZY0UzQk5Bak8xdw?oc=5"
-  },
-  {
-   "title": "안전벨트 조이는 금융당국…내년부터 모든 증권사 유동성 규제",
-   "source": "데일리안",
-   "date": "12.16 17:25",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNXzZpeEJFalhuSEMxV2VlYkRTQXJETFVjU0RvTlhLRXlqS0gwUGRpZEEyLVljeUJYRVBLa2NJSl9iYXhHOVNOa1pfX0ZGd21TSUY2LTM0TVltU2lnQTd5QzIzX1lUcGItQ2tCZVRieHJlZmc2cXVpaFhHQXR2eUk0Z1M3aDV0eGFTejdZRS1ZY1Rpb3JuWUhIdkJFek1ENm1GTkZNVmtUQ09XS0xtdi04dmxEYzMxd2dWNW5GNjZET3B5ZHhfekkxV1hmVGRrRGtaQkhwd096WUl2bDF2QjFtNUt3UzBIVGNPb1FoU2s3bzdUa2xKMWJPZHFGWUxueGlIOG43cElFTVBZTjBvbmF6X1poY1R2b2kwY2prNFBtRzJRajg?oc=5"
   },
   {
    "title": "내년부터 모든 증권사 유동성 규제…100%까지 단계적 상향",
@@ -381,12 +401,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sci1iZEY4NU01UU42dmdnYkRkOVRwUVNCb2VfNXF5TW9uMGx1Vl9vU3dFMkR5Uy1fM0s1ZkhYcVlmOVRLWXhSQXZ5SS15NDJoRFE?oc=5"
   },
   {
-   "title": "증권업계, 토큰화 자산 전용 마켓플레이스 ‘RWA Arena’ 출시...유동화수익증권 5,390억원 규모 발행",
-   "source": "여성소비자신문",
-   "date": "12.16 13:39",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81OFMwNUZzNVdseEx4NnRRREF5ZDhHWjVnUXlhWGZtckg2UkVIQUZpLWNhWmJRYXJfRVRLQy1DeUtLMHJXWlRmUV8xMGZQQzhnYXp0ckVUMDF0NXlpWlQ4UlRLV3FLek0?oc=5"
-  },
-  {
    "title": "조각투자 넘어 주식까지…증권사 STO 영토 확장",
    "source": "PRESS9",
    "date": "12.16 11:06",
@@ -457,9 +471,15 @@
    "source": "공공뉴스",
    "date": "12.15 12:02",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96dUdGaURGZTZuX2dXUVdoZk1pR1RLaEdxZWNEVmtRMW51SlRmRGVCNk1yRGdpc1BGRzVWbmwzTm1mSnB2RnZmZE11XzhkeVY4TzU2OC1ndmYxQWk0RG5JZ1MwN1lmdTVsM0HSAW5BVV95cUxQTl9HQTZOXzNGNHNEWExHQmNEZjQ0Z0RGS0dqMDdzZnl5eDkwUjlWakFDMzlDbHg1UGoxbXYyZ0dDU3hCRUtJelR2NWI0bTB6U1hObkRHUnI4R3otZE03NGdSNFZzTWRoOUUwd2ZRdw?oc=5"
+  },
+  {
+   "title": "네오오토, '진흙 속의 진주' 증권사 발표에 강세",
+   "source": "매일경제 마켓",
+   "date": "12.15 11:33",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oTlBlSmIzZ1Fzdk1uYkNxcUdHY2RTRVY3Nm1JMFBPREcyVVZXTkRZcXhUZm9HWHd6NktBZUdrNnJ1MkRIYUtIR3h4YkJ0OTFwaHc?oc=5"
   }
  ],
- "industry_updated": "2026-12-17 10:14",
+ "industry_updated": "2026-12-17 11:02",
  "industry_days": 2,
  "hmc": [
   {
@@ -963,5 +983,5 @@
  ],
  "hmc_updated": "2026-12-17 10:14",
  "hmc_days": 14,
- "updated": "2026-12-17 10:14"
+ "updated": "2026-12-17 11:02"
 }
