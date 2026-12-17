@@ -27,6 +27,12 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92TVRZNjBWclRrenluY0xTVGVrZlVEaVRlanA3dDg5Uy1RbE1EWEFfTjRBcXNVeGNvellqcjhoSl9LUXBHckhQY09zVmZVaGZ2RUpkTlVPRVhiTnUxZWZyV1dObTV0X0d0?oc=5"
   },
   {
+   "title": "회사채 캡티브 규제에 시름하는 증권사 IB들",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "12.18 06:50",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlFRcUpsWi1CbmdSODd4R1RIWm45OU1INFA2dHJsMXJBQWN0RnRlSWN4SzhWY18xbzdvRHNEbWNKWmsxNS1ZV1dQdjNBWUxKd1pXMGlsVGpkWjEwZEdiYmpCWjlhWFNUbTZ6a0VYbC1XSFN6MEJ3Sk1oLUpjelVWWA?oc=5"
+  },
+  {
    "title": "‘10억 이상 부자’ 모시던 증권사… 문턱 낮춰 고객 확대",
    "source": "IT조선",
    "date": "12.18 06:30",
@@ -285,12 +291,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83LXBLSTRCSGZodk1zS0lPc041a1RaZTZXM3JWc3JGb0k4dEF2ZUdKd1RoOU03MGh5WTdhWGhiTXlxZzEzMW5fbEVnN01fUE5KdVRCRFRlVlhDYmVia0RFckQ3dVdhV1BaTzBZ0gFvQVVfeXFMUHJCMjh1WUJOZDFRUVN2bTN3aWFqUDgzQ2RqV0pXZWdXeTZ2RWd3UlhoLVJXaFNLU3RXUGtLQWF1WTlQM0wtaHdUaDNUVlJPM3AwSDNfWFlaaTBDMmlGVU52bHZYRWJEYWpnaHFSaXBn?oc=5"
   },
   {
-   "title": "[단독] 증권사 직원에 \"주식용 에그 있다더라\"…김건희 ‘조작 가담’ 의혹",
-   "source": "JTBC",
-   "date": "12.17 09:13",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsclRyQ1M3M3J4NGJlYUl5b3dkMzQ2NmE4R3J2S3JaTFBqME1hLS11djBPeWYwRlBpdFA0VEdkcmQtN1hSVGdVRUZ6Uzh5dkdPdE9OSlp0N0RjRlNNTThocmZuS1JXNjhJclBLUnJYenJKOEE1M09MdHhVYw?oc=5"
-  },
-  {
    "title": "증권사 유동성 규제 49곳으로…중소형 26곳, 2031년까지 100% 맞춰야",
    "source": "머니앤로",
    "date": "12.17 08:57",
@@ -525,9 +525,21 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N3NFY2xONEhnTGRYejlZSE04dHAyRjZPcElialVSd2s5M3hLcEVvbFNxSEdOZWlja3BLd2lPWjZrdndZdEN3dGdDekJkZw?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 08:15",
+ "industry_updated": "2026-12-18 08:48",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "현대차증권 \"NH투자증권, 안정성 속 성장 기반 확대\"",
+   "source": "컨슈머타임스",
+   "date": "12.18 08:28",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BbmxLWDdnQnUwc2JoMkEzaEFaMGJvZmpHeXJ3RGdtcWRlbE5sV0kxd3ljRGd3cVpSTkNKTEhnUlhxT2I5eDZoVExZUjBwTzA5c1FCZGJVWTFMMjQ5NXNzSkxldmtNb2xqMWc?oc=5"
+  },
+  {
+   "title": "현대차證 \"LG전자, AI 냉각·로봇 신사업 윤곽 드러나…기업가치 재평가\"",
+   "source": "뉴시스",
+   "date": "12.18 08:20",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJU2RfZ1VoSTJuNzl4RWJWQU9Ka0hFMFhuNE5YdHBXMWJNSHN0OFhYck9JdlVLc0dSUkxpejZpdVk5cnpaUUtROFp0QnpWbnI5dm1zSzN2TEVjWmlJbVhpeg?oc=5"
+  },
   {
    "title": "현대차증권, PF 의존도 낮추기 속도···수익구조 재편에도 신뢰도는 ‘흔들’",
    "source": "스마트비즈",
@@ -553,6 +565,12 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTEtjMFZLQmRSTXdHNDNSZ3ZHVExFNVNxX21uck1iYk11TmhYUHdwT3RMeFNDODREeXlRMGFuNjBTNlZfa2JKZ2hoV0RNclluYk5JTmhQdV9KSm1mYWpZdmdTbGY1OV9NWmYzaTM3WUJwek9hT0E?oc=5"
   },
   {
+   "title": "현대차그룹, 임원 232명 승진·선임…R&D·품질 인재 전진 배치로 '기술 중심' 강화",
+   "source": "뉴스핌",
+   "date": "12.17 10:22",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDOXZTcGY5YjUyM0hidkRzV2I1RXNOeWxuNFR0Nk5LSEJFbVVrTDdCcmZvN1hqVW5zSlNvRDdxTDhDZndGU3o2RnZvakpQNEUzNDNkM0VvQTktSV9i?oc=5"
+  },
+  {
    "title": "\"하이트진로, 비용 축소로 수익성 개선…목표가 2.2만원으로↑\"",
    "source": "머니투데이",
    "date": "12.17 08:55",
@@ -571,16 +589,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qSWlNeERZQ0U1Mll4VGRUZkZrdXZreFVQX0NCdFpXc1JaeHhBMVAzZnRiTG9FdXFtWnN3VzVSUFVmTkc1ckJ1NEFPZFlKTHJlWHlLMjJPR2c2aUd1?oc=5"
   },
   {
-   "title": "[리포트 브리핑]HL D&I, '흔들리지 않을 실적 성장' 목표가 3,400원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.17 08:44",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhUENVY2h1Vk9GTzJteUt4a2VEZmN4WWZsNFBkbWpoQW5ualBPVHBQeG02dmR6SWdUaXowcUtFZ1FIWlpsSXo1b2I4aDFPaEMzdzlxZGRONlNaRkpp?oc=5"
-  },
-  {
    "title": "[리포트 브리핑]하이트진로, '점진적으로 개선되는 이익 체력' 목표가 22,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.17 08:44",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1MnpLLUVwNGtMRXB4ZThDV0x2Z2pWN3hVRGpkSTZsWDdxQUN6LTBlem5uVkpxZVhjWmJkRHRTS0xCSmhPSmZaeks5eEwwN2tnYko5Q0owWnJkS0tB?oc=5"
+  },
+  {
+   "title": "[리포트 브리핑]HL D&I, '흔들리지 않을 실적 성장' 목표가 3,400원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.17 08:44",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhUENVY2h1Vk9GTzJteUt4a2VEZmN4WWZsNFBkbWpoQW5ualBPVHBQeG02dmR6SWdUaXowcUtFZ1FIWlpsSXo1b2I4aDFPaEMzdzlxZGRONlNaRkpp?oc=5"
   },
   {
    "title": "[모닝 리포트] 현대차증권 \"현대코퍼레이션, 업황 호조 지속…목표가 3만원\"",
@@ -617,12 +635,6 @@
    "source": "이투데이",
    "date": "12.15 08:08",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ITHJNQlVYakNXLVRGQ3FLZm43LW9EN0t3S29rLUhJTTRyRkRlWVpHSkNFNThBQ1gtNGFnSXFPMjNnN25nU29KdWJXMmQwRUl1TzJ4Mw?oc=5"
-  },
-  {
-   "title": "[글로벌 이슈K] 볼보, 전기차 매출 늘고도 '적자'…현대차·기아에 던진 경고",
-   "source": "뉴스핌",
-   "date": "12.15 06:04",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PM1RrcXRKR1VsWjB3TjdZTkZ1Z2pJemdjVVZzcldpWkF2OW80a1JybEpUcENMSzVRcG9SM3F5U1FETnJMa2RDN0ptdU9xdlhZWU5OX0tvcDg5cUZn?oc=5"
   },
   {
    "title": "헤리티지 펀드 2심, 현대차증권 책임 커진 이유 [이슈 더보기]",
@@ -731,6 +743,12 @@
    "source": "엠투데이",
    "date": "12.14 11:48",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoc2UxazV6WktVd0hMMFRodjVfMHVJNnktODZzQkJlSmUwbHBIZHd2Q1Z2bUxoVUZQSlpOcGNweVVnUjQwRWVlVmQ4Z1dZTmpxeTFqcjJZWXhFUWNKVm1uZHl3d3U0NEJLWmtMOTAyTQ?oc=5"
+  },
+  {
+   "title": "리포트 내고 차명계좌로 주식 매도…현대차證, 과징금·과태료 17억",
+   "source": "뉴시스",
+   "date": "12.14 11:47",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aUU1mMjBhM1RJa3NHUlFRQk1IZGdNUGRFU1VmeHRvSDR1ZktvUlVtVkp5SENJcjJzNVBtbGxsUGNpamRmaV9mejgxZ3R0RXZjcDVXNTh2SDI3LWhoR0lmTtIBeEFVX3lxTE9HTzhhMl9SeUh3d2NKTzZFck5DSC02bUVxNEs2YW5HTlg2T0htQjFjb0hCcEdnV1JscjkycGZUSTlnZGpXWVlvVzJ4U0JVVk5FZU5UUmp2Q2ZPLU9kWGYtOWlBb0EybmkzT0hFMVROOTlsSDFibTZyTQ?oc=5"
   },
   {
    "title": "[게시판] 현대차증권, 소비자중심경영(CCM) 사업자 재지정",
@@ -949,12 +967,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwWGJuWDFwdU9RQUhSNjJiQ1dkVEwtOGhvMkNYVTBia0VncHQyUDhZMFJkUUJwNjBlVjFSVVlWMHc1UGxicnNfQm5tWHZ5UmVFbkVnS0kzODZ0YkpMSGIxcUdJcVE?oc=5"
   },
   {
-   "title": "현대차증권 \"CJ제일제당, 내년 영업이익 16% 증가\"…목표주가 24만원 유지",
-   "source": "파이낸셜뉴스",
-   "date": "12.10 09:03",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ham1SYWI4VE9UVUN4anVJLWtnYTBJNTZiT19YcEszdlJka0ZHdzdQTDdRaHNWX09yZ2ZQUGNzVEI1bm8yUWRPY1hfNjNKNzNmWmYteG5vYW9rUQ?oc=5"
-  },
-  {
    "title": "[리포트 브리핑]한올바이오파마, '확인된 RA, 편안한 GD' 목표가 100,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.10 08:52",
@@ -997,12 +1009,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SmFUbENiNDloOTdJSGdkOEtQbjBPNEJSaE5pREVVTS1aWTMtNnFMbHIzWG50eUJzS3BQRWNDT3dwLUlNMjZraF9yVm9YeWJxcHRacThhT2Yxb1ZXa1M1SzFjdGtEdmVS0gFuQVVfeXFMTU5uUjBINFA0T2w5VWN4a1RUT1g1T3QtSDZwSHAwSEhmR1k2STRndjNEbzg1dEhudEtsZm9wcDEzYXptU2Vvb080ZWhicFpMM1VMcmNSR2xrRW04di03amc4VUJhZUVQaENpMGZ5Q1E?oc=5"
   },
   {
-   "title": "현대차증권 운용 '국민안전산업펀드' 105억원 첫 결성..현대건설 출자",
-   "source": "브레이크뉴스",
-   "date": "12.08 16:22",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CdmtVcXNFMElxNExVLTUwclQ2SUJTdkhOT2NZbURSSnNkcU02dDd5T29aTjk0U3RTd0RlQlZycnBxU2lyNmhCcw?oc=5"
-  },
-  {
    "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
    "source": "한스경제",
    "date": "12.07 17:00",
@@ -1013,12 +1019,6 @@
    "source": "뷰어스",
    "date": "12.07 07:01",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQlYxdGxqUks1MnZHS0pVcTlXck5Gb3p5aTBrX0pMT1JndndVRGJWU3RLUFJMb1ZFMTJ3bEdRYVVhUmxIS3lwLWFBcjdBNzVaeHBsTVlleWI?oc=5"
-  },
-  {
-   "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
-   "source": "뉴스투데이",
-   "date": "12.06 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   },
   {
    "title": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가는 하향",
@@ -1039,7 +1039,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mb3JGVDE2ZXpJc2dCMU1DdnNHeEFpQ0lhaWZpdmlKMHV1aFRud2RULXdRTURuc1pCa29Vb3ctejFnTUpyN2p5WGFRTjB1U3gtNW80Z19sam9VeERVODg3TUl4d1Z5bk5a?oc=5"
   }
  ],
- "hmc_updated": "2026-12-18 08:15",
+ "hmc_updated": "2026-12-18 08:48",
  "hmc_days": 14,
- "updated": "2026-12-18 08:15"
+ "updated": "2026-12-18 08:48"
 }
