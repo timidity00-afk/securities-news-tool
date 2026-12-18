@@ -1,15 +1,7 @@
 {
- "notes": [
-  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
- ],
+ "notes": [],
  "sample": false,
  "industry": [
-  {
-   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
-   "source": "머니투데이",
-   "date": "12.18 21:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
-  },
   {
    "title": "홈플러스 인수자 측에 자금을 대기로 했던 증권사, 의향서를 철회",
    "source": "정경시사 FOCUS",
@@ -167,6 +159,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54YnBYN0x0TFBRSzh3RWU3Q09abk9BSW9QNVRUM0hLc2pWRjNVOXhMa1o5RjJ3QXdFMFc1UjBuZlJkak9XMzcxWlpFbG5PR2RuNjZ1V29TLUNCUEJFUU1BamtKeHE?oc=5"
   },
   {
+   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
+   "source": "머니투데이",
+   "date": "12.18 07:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
+  },
+  {
    "title": "실무 닮은 150조 은행권…증권가 이어 공정위 퇴직연금 조사 '촉각'",
    "source": "인베스트조선",
    "date": "12.18 07:03",
@@ -267,6 +265,12 @@
    "source": "뉴스투데이",
    "date": "12.17 17:05",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoUG4tY19Bc3pWa3hLcGhhaXEzTllZaVFiX2RBNFl2U2VvWlFjeHV1WHZaZ004NnVkbnJDbnEwNm0tVmlBLU1mR2VzZE40QUFoanVhOVZHbUhxdnUxTWc?oc=5"
+  },
+  {
+   "title": "증권사들 '1만피' 기대 접었나…내년 코스피 전망 눈높이 낮췄다",
+   "source": "더퍼블릭",
+   "date": "12.17 16:50",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbzFlaFF6eHBxWk9UbVFPMXExeVIwN0dvNm1ieGJlVUpXMEZIMFIwck80NGtWXzVKM25WRjY4X2VCQnhZdll4U2NWUmJOb2F1dUpuWVhKVkhKTGRUU2g0cHM3c3BWN0hObGVJ0gFvQVVfeXFMT0dza1VMbEtyeG5XNWo5MGxQdURtTzJfZGd3dVBTNFVBSUtjOXpaRFFfMm0xQ3JUNDJWRWp1V3FFeGZQcjl1dURfaG9WZWpxcmpKLTY3NkhOU1hsVmRsc3lLaWZGMkhLMHUzS09JVzhB?oc=5"
   },
   {
    "title": "한국투자증권, 공정위 조사에 ELB 발행 중단…퇴직연금 시장 '불똥'",
@@ -540,24 +544,12 @@
   },
   {
    "title": "1만피 외치던 증권사들 맞나…“내년에도 고점 못 넘을 것”",
-   "source": "중앙일보",
+   "source": "미주중앙일보",
    "date": "12.17 00:02",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hSWlMdTVkNkp2WlFLSjBZNDAyZ1VhYmpRVnlhY3JJVVNHb3laRUIzLVlVdkI3dXFvOTNneFBodDZBNEJiTmhMLWpxWkpSX0RoemlnUGl3?oc=5"
-  },
-  {
-   "title": "신한투자증권, 2026 우수 퇴직연금사업자 평가 원리금보장상품 부문 증권업권 최상위 선정",
-   "source": "뉴스티앤티",
-   "date": "12.16 23:03",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Cek5SWkN6LTBobVNncHVvakp0ckpyekF5U2hGR2JMUWFQdV9rMWZDenpSUTdiVUZSSm9SbEdKRi0tbWkwUHQyTUdjMDN4eXJWQ2h5WGlwOEtGZThUR2h2TGhCVy1zbEZtWWc?oc=5"
-  },
-  {
-   "title": "신한투자증권, 퇴직연금사업자 평가 '증권업계 최상위 사업자' 선정",
-   "source": "마일드경제",
-   "date": "12.16 23:01",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5weGw0c1E2R1BHMl9FOGJNcW5fUUp6M04yLUVCckF6emdqWDVOWENwd0xaUFRQV2RqRXBCTDI5bFpGeWJPMTBzMGE0WHVHemZUdW9sM2dqMElnbnhPUGUwLVkwNEx6THZTeVhN?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eGtnejgzclZCVldsWVEtRklaVi04M2J1YzBzR3ZnM3Z0UDJZd1dKTm5HblBMcnhPbXZsdldfbUhEWjliQm50OTZQaG5GN0RlcjRGTXBGazJZQXB5Y2hrSjNR?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 22:37",
+ "industry_updated": "2026-12-18 23:29",
  "industry_days": 2,
  "hmc": [
   {
@@ -643,12 +635,6 @@
    "source": "뉴스핌",
    "date": "12.18 10:16",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10bFNpQjVRczhUT1p2MmRHVzR4MWZfbU9uU1d2YVAxVUR1R09CSU9vbVlWeklBRFNsQW5GaGQyTmJjSnJUNF9kS3lQakRFcjgzZUNrRUtqeEYzM0tn?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]KG스틸, '철강 부문 완만한 실적 개선 예상' 목표가 6,200원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.18 10:12",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90c0xjWTN6OEladEJROHpNWXItc2lnLWxKcktDRXlibmxjc3ZPOVo1Y0pLclhlNGJibWg0cHFOTDk1ZGx3QkxvN0VKaVl2TU9raEIyYTdrbDYyVkdx?oc=5"
   },
   {
    "title": "[리포트 브리핑]LG전자, '신사업에 대한 윤곽이 보이기 시작' 목표가 260,000원 - 현대차증권",
@@ -867,6 +853,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55UnRYQXAtU1VPTUtzUzROMnppSGNVLUN0cUdFRkRoMmdkZ2NjM19EaEpIUkM2a2c3MzhVWGp5Qnh1eFlxNklkSy1aempSMjNGdGZ3RlN5WEk3OU16?oc=5"
   },
   {
+   "title": "[리포트 브리핑]현대위아, '신사업 구체화가 다음 촉매' 목표가 75,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.14 09:15",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UVTAyWmpmb01hdUdQV29rYzRYTUV2eVgzcmVkTTVTRW50Z2R2MmdtZk1MS3pxV2UxemRpWjgyU0t2aE1VT3V6bWVGOHFwOXY1WnNhVEFsMVZ6QkNC?oc=5"
+  },
+  {
    "title": "\"오리온, 채널 비용·원자재 부담…목표가 16만원으로↓\"-현대차",
    "source": "머니투데이",
    "date": "12.14 09:00",
@@ -939,6 +931,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTenhMMlVZNTNTUXp0bFdhVm8wLXJkTnlBa0dxRmFIbDk3ODl1bFhxTjVXbjBsY0tBOTA1S1JsaG5XajBEcEs2T1NYQzN4TmsyVUc1MUNnYlJWaFB6?oc=5"
   },
   {
+   "title": "[리포트 브리핑]대웅제약, '차 떼고 포 떼는 4분기' 목표가 160,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.11 09:18",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtUUhkTnE3VnYwcGFXY0FRSGpfbnoyeHdNdUdmcVFKdV91S2RPbEVlY2JVQ1RaMl9vQUNjcWZxbVFaVlZmajg5Vk11ak9IVWt0NzlsckpnRmV5aENt?oc=5"
+  },
+  {
    "title": "[리포트 브리핑]한국전력, '단기적인 실적 변동성 확대 가능' 목표가 43,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.11 09:15",
@@ -967,12 +965,6 @@
    "source": "녹색경제신문",
    "date": "12.10 15:56",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SHVtYUZVa05TX0Z4SHdyaEcxMlBfT1dBYlVKemcxSERtblkwWnlVbmZkd3ZUUFF0MnJnUFJ1ZkYtZHpQa3Rod0tVTUNTVFIzeVUtSnE4MVRfWDZKNUtOcFVGNU9MV1hU?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]한올바이오파마, '확인된 RA, 편안한 GD' 목표가 100,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.10 08:52",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaDliNVRTSTBQUFIzNjUtelotNlJGcUVpWV9HVFhEU0xzbWRuVEtZUG5uOU1TLUZSQUpQQWU2bWtjZ0d4ckR5TC1CQ2xlc0ExdkVoY2p6RG85NVVk?oc=5"
   },
   {
    "title": "[리포트 브리핑]CJ제일제당, '점진적 이익 개선 기대' 목표가 240,000원 - 현대차증권",
@@ -1029,7 +1021,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   }
  ],
- "hmc_updated": "2026-12-18 21:20",
+ "hmc_updated": "2026-12-18 23:29",
  "hmc_days": 14,
- "updated": "2026-12-18 22:37"
+ "updated": "2026-12-18 23:29"
 }
