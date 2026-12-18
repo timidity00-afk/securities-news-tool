@@ -1,9 +1,13 @@
 {
- "notes": [
-  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
- ],
+ "notes": [],
  "sample": false,
  "industry": [
+  {
+   "title": "2026.12.18.(금) 증권사리포트 \"SAMG엔터 - 티니핑, 국경을 넘는 중\"",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "12.18 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUtaUXdQLUFXRWoyTWhHNk4tVXVadW1MZ2duV2xTZEF2ZmVrQkhGOUUzRUduUFVBM2NoYVJoT1V4VUQ3dWcyOGM3VGVmdGZPaWplVUNTMmRVUWJoZk9kYnhibWhtQnRDRlBTUkNSWnh0SXZNSFNtb09QNmtnT3hCVlNn?oc=5"
+  },
   {
    "title": "한국투자증권, 퇴직연금 ELB 12월물 발행 중단…공정위 조사 여파",
    "source": "뉴스저널리즘",
@@ -21,6 +25,12 @@
    "source": "뉴스프리존",
    "date": "12.18 10:39",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ucnc4ckVTR0NRU2Q4YlhVT21lQUlPZ0ZxcnFKeGpRVkc0NzhUeWdjR0c2Rko5eFZFY2FNRTJVQXpaYk5FZnQ2TkJ2eDhBQVY5ZS1hMGtLR1JJOFc5M29jX0g5bnVTQzctTmhyQTYzSHJFZEXSAXdBVV95cUxOM1MwbUtiVDJYUFk4T1ZFN0haUEVGUHBGb0lzNGxOSElqNlprbG1CTjlacTdwSzlwZzZuS3VkSzhPVzJ3ckN2cmJZY1BOWTYwYUlSYndVUWFWaU41XzhPYVVwbEs4RmtIX2s5SEJmcFRJbGdNVFZXaw?oc=5"
+  },
+  {
+   "title": "“퇴직연금 금리 담합 조사 후폭풍”…한국투자證, ELB 발행 잠정 중단",
+   "source": "디지털데일리",
+   "date": "12.18 10:13",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54YnBYN0x0TFBRSzh3RWU3Q09abk9BSW9QNVRUM0hLc2pWRjNVOXhMa1o5RjJ3QXdFMFc1UjBuZlJkak9XMzcxWlpFbG5PR2RuNjZ1V29TLUNCUEJFUU1BamtKeHE?oc=5"
   },
   {
    "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
@@ -119,12 +129,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoUG4tY19Bc3pWa3hLcGhhaXEzTllZaVFiX2RBNFl2U2VvWlFjeHV1WHZaZ004NnVkbnJDbnEwNm0tVmlBLU1mR2VzZE40QUFoanVhOVZHbUhxdnUxTWc?oc=5"
   },
   {
-   "title": "증권사들 '1만피' 기대 접었나…내년 코스피 전망 눈높이 낮췄다",
-   "source": "더퍼블릭",
-   "date": "12.17 16:50",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbzFlaFF6eHBxWk9UbVFPMXExeVIwN0dvNm1ieGJlVUpXMEZIMFIwck80NGtWXzVKM25WRjY4X2VCQnhZdll4U2NWUmJOb2F1dUpuWVhKVkhKTGRUU2g0cHM3c3BWN0hObGVJ0gFvQVVfeXFMT0dza1VMbEtyeG5XNWo5MGxQdURtTzJfZGd3dVBTNFVBSUtjOXpaRFFfMm0xQ3JUNDJWRWp1V3FFeGZQcjl1dURfaG9WZWpxcmpKLTY3NkhOU1hsVmRsc3lLaWZGMkhLMHUzS09JVzhB?oc=5"
-  },
-  {
    "title": "한국투자증권, 공정위 조사에 ELB 발행 중단…퇴직연금 시장 '불똥'",
    "source": "뉴스포스트",
    "date": "12.17 16:40",
@@ -161,12 +165,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WRWY0WlgzQVpBWVBCUWY5NkVfNS1XQ09XU2J1eGJpMURPNndKdjJiYVBzcnowalhCbmM0TzlmbmI1ZGJ6U3ZraWk2bmZZOFQwMnVHTzFfSDBtTGl4dllqSnJpMEF2TjJG0gFuQVVfeXFMT3hWN2E4YTE5SGctWjhoYVdiZDlRRUNiRUsxd0lEV1ZVS1lWQ1lBQTZwT2JiU2NkU01YTS13WmZ5OW1vZlZkU29VRmNaWHpOZC1vZGRaTURLbGRwT1VXemVYVGlfTkgzc3cxbHdWeHc?oc=5"
   },
   {
-   "title": "금융위, 증권사 유동성 규제 49곳으로 확대 적용…“내년부터 중소형 증권사도 포함”",
-   "source": "내외경제TV",
-   "date": "12.17 14:57",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5seWlTZk40Mms1Q2RBSEg1M2ZLM0JWeklFOVB6alZQTWQ5NkhFR1dsSUxUWGRNSTZLekVGNXJrRWF6ZENFZkxrdU5XVnIycTVSb1gtRUZ5MW1ycXRobW42MXRMdk9CU2QtZGlN?oc=5"
-  },
-  {
    "title": "한투증권, 12월 ELB 발행 중단… 공정위 증권사 담합 조사 여파",
    "source": "Chosunbiz",
    "date": "12.17 14:26",
@@ -191,12 +189,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaSkxjOEM4eHo4elVfd1NRdVNQcS1yaktBUy1SWHRnQ0JiZW04dUtnMUttNnRmM2F2LWpUZmtJMGk5cVRtTUdYV1pHU2NuU3V5X0JaQXBsaENZZ2MyMFdoaHd1X0kzRzl1cWprdVZ4NXp3WlXSAXdBVV95cUxNRXNJM3hlSVBJVTF2b3F0MGpzWUpPZkNHRkRtZ3lzeWdQbzl5SUU0STdTeU5JNS1IRXNCTzhzemtfeWZGWTNzRHR0NmttZVZpR0t5WkIwbjJZSE53T3dUdnpzRGktU2FjM1R6TkJLTUMxMTZ1SGZVNA?oc=5"
   },
   {
-   "title": "홈플러스 인수 컨소시엄 윤곽…‘유통사·증권사·건설사’까지",
-   "source": "KBS 뉴스",
-   "date": "12.17 13:36",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0waDAtUWJBWWFYNGpSMEZCOUhTMENJaHJNZHQxRURWRzlKQVVkaTdCTzRBZjA2ZWNta3FKeUNkLUh6RHNOV3VFV0pLczRwWXpPQmg0c3dXRW92ZXc?oc=5"
-  },
-  {
    "title": "4분기 삼성전자 매출 215조~217조..증권사 \"내년, 올해 대비 40% 증가한 1005조원 전망\"",
    "source": "데일리경제",
    "date": "12.17 12:44",
@@ -213,6 +205,12 @@
    "source": "미디어펜",
    "date": "12.17 12:03",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03aFBVQkFhaEJPZ0pOZGF2dHRJQWdvdEtJWFd1bnNDWFhGMHBPX3J1MnJtRWVEd0prOTZKRWFyR1ZsZlRtQjlyQTRrSkNzYXBPb01yZNIBWEFVX3lxTFBVWkNtUmpoY3lrY1JLTWdpU1p0WTFFbXNMcFRNUjdUQ2F5cGRkNHBFOWhQbDMxN3RFN1ZyUEUyb21vVExUT21PYTd2T1cxSGRxMjlaN2lpVUY?oc=5"
+  },
+  {
+   "title": "홈플러스 인수 컨소시엄 윤곽…‘유통사·증권사·건설사’까지",
+   "source": "KBS 뉴스",
+   "date": "12.17 11:35",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0waDAtUWJBWWFYNGpSMEZCOUhTMENJaHJNZHQxRURWRzlKQVVkaTdCTzRBZjA2ZWNta3FKeUNkLUh6RHNOV3VFV0pLczRwWXpPQmg0c3dXRW92ZXc?oc=5"
   },
   {
    "title": "[토큰증권 시대③] 위탁매매 넘어 디지털 IB로…증권사 수익지도 바뀐다",
@@ -503,9 +501,15 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2VZak04TVE0TTlTRFdoVV80TVBraWhDSFdpNHVsbzZmYWo0UjlRNUdrTTdTeUdmZklLUG5XM09YMnVZNFJZQVBnRVFtR0Q2NkJzWEtXSWtCTlA3OVQtQkZhQldDVFBKU3Zrcl9nS2NjZHFuTjd1aUNUdWszT0tMbDdWUWU?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 11:57",
+ "industry_updated": "2026-12-18 12:58",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "현대차증권, 산타로 변신한 '레오'…크리스마스에 더하는 예술과 나눔",
+   "source": "이코노미사이언스",
+   "date": "12.18 12:03",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VdlY1MmhLUHptOVVoYkE3MGM4djd2UHZRcS1QbFM2T3ZnUlZKd0g2ekRPeERzTXUzZ3VmUlJZYVhGYXI4UHFMOFJrN0o3UDBkbFdqSG9BdzE3VXlwVlhKZDF2YjhoZzZCQ2E0Q1ZQYw?oc=5"
+  },
   {
    "title": "현대차증권, '산타 레오' 인증샷 이벤트…발달장애인 예술가 창작 지원",
    "source": "파이낸셜뉴스",
@@ -553,12 +557,6 @@
    "source": "글로벌이코노믹",
    "date": "12.18 08:53",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkpXYlVqdy13aGRBQUMwdS1sNktkRXZZNGJ1Z1ZvWnpaSlozLWcxNHFnRGZORXVheWpyUlNUeE4zWi13YWNjc1hmcUt6WXF5OGxHMXBYcWtuQ1JkbXNUTTNvR1NlR0tWWDBBaE1ta1ZlMUJ6SVZYT1kzOFFSbGdRMXVqUHc?oc=5"
-  },
-  {
-   "title": "LG전자, AI 데이터센터 냉각 수주 확대…목표가 28만원 유지-현대차",
-   "source": "마켓인",
-   "date": "12.18 08:17",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NUTRnZjVFVkEyblR2Z3g5ZjFfWWVic1FoVWtvUmVSd2dUMVBUMFVjM3BraTlzYVU4RTBITERPZGtISzBDVlFRaDRYV2xLNlJWWUhHbkMyeEFrWlp1VmxfNkRjZDAzbmpJUlJNNTlMeERnZ28?oc=5"
   },
   {
    "title": "현대차증권, PF 의존도 낮추기 속도···수익구조 재편에도 신뢰도는 ‘흔들’",
@@ -697,12 +695,6 @@
    "source": "메디컬투데이",
    "date": "12.14 15:53",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MX3B5aUJWSEJHZXZ3V2JWNmFkV0JZRXV3SVF4alpvcks0UHF0Ukh4dW9PNDZKNzNFWmtLYUotMkg1bXFKdjd4VzdETDVrMjdKMXlyZEl5WkZuOTlmd2JVak9DNHQ2bTFCNktYdw?oc=5"
-  },
-  {
-   "title": "현대차증권, 소비자중심경영 사업자 재지정…CCO 독립 조직 평가",
-   "source": "중앙이코노미뉴스",
-   "date": "12.14 15:26",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GcHJ4RWVaODJkVnB3VEg1Nm5QRzZycmJkSmgyZ1A0Wllta2gzR0lrRHZoZlphU3NGRUVkYjBpcE9DazJ1VjRuME80ay1KcGVtTDNNQXZ6M1lPelh1dDhGNUdJcmJsSWJudW1kcVkxZGs4QQ?oc=5"
   },
   {
    "title": "현대차증권, 애널리스트 불법 주식거래·고객 손실 전가 적발",
@@ -861,10 +853,10 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5"
   },
   {
-   "title": "“3분기 순익 72% 급감”…현대차證, 한국금융지주 목표가 17.6% 하향",
-   "source": "디지털데일리",
-   "date": "12.11 11:32",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XWkJ5TkRIN2lGN2RQamVQLUtTelEwX3JYOU0wbFVteng2dFZ4TEt4R0VwWF9QS1ZKd3lVbTJVdFNlYmU4Q2lodHRETnRWVDZxa3Q2TnVheE9tQmU1bnJVX1Rn?oc=5"
+   "title": "\"한국금융지주 목표가 하향…중장기 성장 기반은 견조\" -현대차증권",
+   "source": "비즈트리뷴",
+   "date": "12.11 11:37",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5"
   },
   {
    "title": "현대차증권 임직원들, 구로구 취약계층 위해 직접 빵 구워",
@@ -1005,7 +997,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2bTdESXBSWmdCdE00bHlrUUMwZXQtOW1yZVVWaGZPUldHbkhVZkNaSURFMkFJY2g0Uy1JeXR4WkJZZm85cGdWb2phVVpNRkpnMVByckpUbm5CbEHSAWBBVV95cUxQNmpkOThKUGZ3ZjVEcm52NVlMZWNBWkc4NVpLdkpDTlZ3YlYyQVNmUzJkTDhHR21Mb0RHY0FKSzR5UE5OQlFTc3BtY0Myd0R3WHk4ZUsyanlwOWxRek1yVzY?oc=5"
   }
  ],
- "hmc_updated": "2026-12-18 11:01",
+ "hmc_updated": "2026-12-18 12:58",
  "hmc_days": 14,
- "updated": "2026-12-18 11:57"
+ "updated": "2026-12-18 12:58"
 }
