@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "토큰증권 D-48, 증권사 플랫폼 제각각…연결은 '숙제'",
+   "source": "서울경제TV",
+   "date": "12.18 19:01",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93LWtyUHF4cEhhemFvdUF4V0piTGFHUE9qS0ozWDZLY1lCVUw1M3JmdnI3XzB2eWJPS1g2UXE5YUI3b2FjaHdvRVlFUGV0d3pPQk5rSWM5YTF4TjVrelNiZGNGRG8?oc=5"
+  },
+  {
    "title": "해외채권에 몰리는 투자자금···증권사, 거래 서비스 확대",
    "source": "서울파이낸스",
    "date": "12.18 17:14",
@@ -36,7 +42,13 @@
    "title": "[차호중의 재테크 칼럼] 증권사 파킹통장",
    "source": "국제신문",
    "date": "12.18 16:26",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVdXcE1VeHZJYlE5ZFBhYmltbFozN3gySjRycVhBSVY5V2VGMkZGN0FwRWNVdUJiQjcxdzRQd2Z1TktpQkZtYkZqTVFORm90RkZ3MWxrbGszVHowWGlNSHRlczhfZ0lUaE5TanV4WWRCUkdVaGFGc1doa3FLS3NHOGRUS001MWljZFJsYkdNQzlxXzdk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0FVaVplaXZHbVhFOUFQVzlyTXB0Z1BnekFSV2xialRsbEM5ekxuUkpadlRIY1Y1d0lsZXlDS2lURnE2Q2tSeWluclRReVdzMURwRFU3WUVCTDN4bmV1NEFkWFo2R3VURVd4TXRFTHJRQXo5eFpFR01qZnpkM3ZCYlBRZDZWMkgySnYw?oc=5"
+  },
+  {
+   "title": "중소형 증권사 어쩌나… 유동성 규제 확대",
+   "source": "시사오늘",
+   "date": "12.18 16:10",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LVk9pUnB4U2RWcGVNUk1RUVhIRWNub0pDaXp3eG56a3pYcmcwUjdzY2taZXRfbFQ2b0pNbE5vZkpsbGpsbExFcU8wd1dVYUxFX2ExUVdURGN4OHdXRWNzRklVdTI3Q0EyamxB?oc=5"
   },
   {
    "title": "예탁금 줄어도 빚투는 반등…삼전닉스 신용거래 빗장 푸는 증권사",
@@ -48,7 +60,7 @@
    "title": "“똑같이 샀는데 세금은 두 배?”…증권사가 가른 서학개미의 연말 절세",
    "source": "팝콘뉴스",
    "date": "12.18 15:59",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MUXcxb2dYYkN6LWpyLVV4M1ktZTk3WXNBWGdvVkIwNTB4bkExYjNfZjllUUxEd0ItTlQycW9ua1lfYTFTX3hPYnNWUlM5VjEwUTZKcnJvVlA5eVM4ajY4SHNVQ09tMEpMeXNEWXpPMNIBckFVX3lxTE9lNmkyTlFLakItQlVvcFJOWFRwRUEtR2VtNTllZUZnVnNfNTcwRGQtSmtZSzNtaHQtc1BqYWVGQ19MdlpwQkRXRk1kVkNNN3BVR1cyMEFlZjJGcGZZWU54c1J2cHl4YXAtRHQ5ZXY1c0FhUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KdTdxUm9pMjNZclV0X0RuR3hrNjhudEZVLUlmZ2FBcldhalZZRXpMdENVcDhTbmxlSms4SFBlTHZXa1ZOaXMyU0pGOHF3RTdmVy1QZndEeng1czZfd01TYS1ZTVZSUXNuNXJLU0ln0gFyQVVfeXFMT2U2aTJOUUtqQi1CVW9wUk5YVHBFQS1HZW01OWVlRmdWc181NzBEZC1Ka1lLM21odC1zUGphZUZDX0x2WnBCRFdGTWRWQ003cFVHVzIwQWVmMkZwZllZTnhzUnZweXhhcC1EdDlldjVzQWFR?oc=5"
   },
   {
    "title": "[더밸류 브리핑] 오늘의 증권사 소식...DB증권· 토스증권",
@@ -69,16 +81,16 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sOFkxbUlQNncySW5fNUFKQ2VLS2REbmJBd05tOTZnVkFOa0xtU2I3cmxnVU1wNzdraGFXYS0zQllDSXh0WWpfNDNNTXFOQ01ZNjBPMjBJeWNXMlRzNklkVXV1VXdSZ1VteFE?oc=5"
   },
   {
+   "title": "증권업계, 다시금 '기업금융' 강화…각사 내년 승부수는?",
+   "source": "미디어펜",
+   "date": "12.18 14:15",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ubUNCWE01X0VwV2w4dVpWSXFuQnY0WnhqNTcxa09lYWVZRUlLaHZpNEFWVHZHcWtza19ySUtOUUFZUE1LdTFjSlcyV0s1NXFYSkR0VtIBWEFVX3lxTE12RWtUV3pRbE5jdXpaMzc2OHRkdzBWOGZkM0IxR2NyNFRidS1mcWZ6OTJ3dmhUdUk3aWVkV25yWEhLU2w1eXQweFlzWGZ5SW9HdDlGeHBZc0g?oc=5"
+  },
+  {
    "title": "김병주 기소 권고에 반색하는 증권업계…홈플러스 전단채 공방 지속",
    "source": "인베스트조선",
    "date": "12.18 13:46",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGwwdWVMcDFUUXM0R2ZSRGJ2dmxyNFl5Ym9Rdzl0OWJ1N0pNa2dTZi1NcklMMXlrN2czMW1VY1N1aHFtVW5QVGkxWFk5SDQ4QUU1U0ZHbVVSdXJ6QXlycGFQTi1sQk5MOEFldDlzWDhuOVNQSHZwOXU0dVhJUy1pMFBEOA?oc=5"
-  },
-  {
-   "title": "2026.12.18.(금) 증권사리포트 \"SAMG엔터 - 티니핑, 국경을 넘는 중\"",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "12.18 12:34",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUtaUXdQLUFXRWoyTWhHNk4tVXVadW1MZ2duV2xTZEF2ZmVrQkhGOUUzRUduUFVBM2NoYVJoT1V4VUQ3dWcyOGM3VGVmdGZPaWplVUNTMmRVUWJoZk9kYnhibWhtQnRDRlBTUkNSWnh0SXZNSFNtb09QNmtnT3hCVlNn?oc=5"
   },
   {
    "title": "'게임주 목표 주가 괴리 ' 올해도 변함이 없었다",
@@ -429,6 +441,12 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsclRyQ1M3M3J4NGJlYUl5b3dkMzQ2NmE4R3J2S3JaTFBqME1hLS11djBPeWYwRlBpdFA0VEdkcmQtN1hSVGdVRUZ6Uzh5dkdPdE9OSlp0N0RjRlNNTThocmZuS1JXNjhJclBLUnJYenJKOEE1M09MdHhVYw?oc=5"
   },
   {
+   "title": "SK, `주주환원 강화 기대` 증권사 발표에 강세",
+   "source": "매일경제",
+   "date": "12.17 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9CcGlGN0x3TXZLVkpTbVBlZzZGeXBwUExlQXNtaG5TY1ZxWDAtOER3NjRyemdvRXlEODhUWHhmb0hsUXR4VHc?oc=5"
+  },
+  {
    "title": "증권사 유동성 규제 49곳으로…중소형 26곳, 2031년까지 100% 맞춰야",
    "source": "머니앤로",
    "date": "12.17 08:57",
@@ -523,33 +541,9 @@
    "source": "CNB뉴스",
    "date": "12.16 20:35",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LVTAwUmJMUDFvc3lpNWY2OFV1ekIxV0hIMnVUaVdaeUpHZ2cyMVFnQ216aUpyWnNBMzRzWm52TWZPODFnLTVLbnowM0hBbk0ydzViUmlYWEo4c0lrUkFiR0tkZ0d4Y0czZHV3?oc=5"
-  },
-  {
-   "title": "가상자산 PBS 시장 열린다…거래소·증권사·수탁사, 기관투자자 선점 경쟁",
-   "source": "https://www.thedailyeconomy.kr/",
-   "date": "12.16 19:15",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KdnZXYU50Vjhidl96d3Z4SF91a215d0MxbTVtZFFGSjNDemZCaEVBUmFQd0ZadWdBX0UtVnBHS1pydDFLTldxSTQxVEJmUWgtTGY1bURfN0xYNk9BZEQxNWNrNFgtOUpwYUM3SWNqNkM?oc=5"
-  },
-  {
-   "title": "금감원, 소비자보호 평가서 증권사 다수 '미흡' 판정",
-   "source": "메디컬투데이",
-   "date": "12.16 19:10",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OcGRoLWE2cGNuenBqak81WVpNTkV5MnlfMHB5RjJ5a0VXcS1xMk1QOVhwN3QwRlExT1NUQy1zZ1l2WXhRNVcweXNTNS1XemVhZGF6QnVmakx6ZUNYQ21ZejNxVkdzNVdpMmdVUQ?oc=5"
-  },
-  {
-   "title": "증권사 유동성 규제 강화‥중소형사 포함 49곳 전체 적용",
-   "source": "MBC 뉴스",
-   "date": "12.16 18:36",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxTUl6eUtGN3ZRYV9xOS1rX3owUEIxTXRKWFV3QzlVSkJpUElUVThmczI0SjRpNWhGNllDU3ZsOHpvdEs4czRrb2F2TEpncTc3aUxnWHlyUXdtUXNNd2RIV1doNmR4dVdEVlVrbnl6UDJEUmp4dFHSAXZBVV95cUxPU3lZM20tOVZDTVlyd2FiVnV4NkZoNjlGMTNwZXRYMTIwTjFwSFdqTC1fUndNMTZLYW4wTWZadlljMXBkRlVwTmZQb0JmN2xncnkwX000a0hoYS1XQ0hBRXktNFk3c3lIckpBclNhZ2FhRVczVHpB?oc=5"
-  },
-  {
-   "title": "증권사로 옮겨가는 노후자금... 은행, 점유율 50% 사수 '비상'",
-   "source": "파이낸셜뉴스",
-   "date": "12.16 18:28",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wODBGWGhoandack5nTnl4SmVXTFRGS3A5S3dZVnVhZHphNG1Ta0VjUElDZ0ktMmphRG94TElGZ1JHVnh5ck1IVW93cmVwbkxuSndKazBORGpCQQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 18:28",
+ "industry_updated": "2026-12-18 19:25",
  "industry_days": 2,
  "hmc": [
   {
@@ -1033,7 +1027,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   }
  ],
- "hmc_updated": "2026-12-18 18:28",
+ "hmc_updated": "2026-12-18 19:25",
  "hmc_days": 14,
- "updated": "2026-12-18 18:28"
+ "updated": "2026-12-18 19:25"
 }
