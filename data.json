@@ -1,5 +1,7 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
   {
@@ -7,6 +9,12 @@
    "source": "뉴스저널리즘",
    "date": "12.18 10:55",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNbXZhUFFZV0tmR1VJeS0tdXIwQWNlWHVEYTMxcmh6UXJjV0pFRXZ0NVlSUHVOUHIxRVAySXNTbkZmOGp4cHBhU2pabFJGRUpKQXo0UTBMVG1jb0JidWZZRHZWVk5DUXFzUUUw?oc=5"
+  },
+  {
+   "title": "'퇴직연금 ELB 큰손' 한투의 공백…교차공급 시장 파장은",
+   "source": "뉴스프리존",
+   "date": "12.18 10:55",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tck03RDZTMklQMktuT2pNaFBwdElnTnBJT0FDRFNPYlJ5Wnlubmd0dENOVHhrVlJUMmlfcllsV0FCSURkQ095MTlySkJwZ0pNZmZ1dl9obDM0X3FpNkcwN3NHTEs0U0djUnFLQUhSaXh4eEnSAXdBVV95cUxPUWozT1dRTFZhdGFnaTJwVDNZNzNfUFNMLTQ4VEZRUWJ4d00yRGhUQmhULWZFWG9UZDZrZnRXUUtfLWdRN2VNNE9BWTNNTEtGeF9LSGRoQkp5Uk93UlhXUndtREtFVnhyd01OWnVPelZDRUdCNTR5UQ?oc=5"
   },
   {
    "title": "국고채·퇴직연금 담합 대상 겹치는데···증권업계 온도차 배경은",
@@ -187,12 +195,6 @@
    "source": "KBS 뉴스",
    "date": "12.17 13:36",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0waDAtUWJBWWFYNGpSMEZCOUhTMENJaHJNZHQxRURWRzlKQVVkaTdCTzRBZjA2ZWNta3FKeUNkLUh6RHNOV3VFV0pLczRwWXpPQmg0c3dXRW92ZXc?oc=5"
-  },
-  {
-   "title": "증권사 유동성 규제 23곳→49곳으로 ‘전면 확대’...중소형사도 단계적 100% 적용",
-   "source": "더퍼블릭",
-   "date": "12.17 12:47",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1udGl3UVYweFZXRGN4RndXX0NFSTlLc1Y3R1dFNUM4REVITXZFbFZRQ0Q1cWZfd2pfSmc1ei1lVUhFbzZVVFRnTnkwbWNESGFudzRIWE5hZVRLUmstcnBFalhfNV9pTWlVbkFz0gFvQVVfeXFMTWVVZUc1RnVFSmxCaGpOclZOMEpXYmhKMWJ6TktWYXJGcWg4bjFrUTFOOVRNOVQ0UXAzSkJQSGRadDVfVWc5VHZhRGhkdnJ4TS1uR05jV3JiNjFlNFpGdTNRemozVlR6VF9ZczhMQlE4?oc=5"
   },
   {
    "title": "4분기 삼성전자 매출 215조~217조..증권사 \"내년, 올해 대비 40% 증가한 1005조원 전망\"",
@@ -412,9 +414,9 @@
   },
   {
    "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
-   "source": "TradingView",
+   "source": "한국경제",
    "date": "12.16 17:35",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZakxtMUIzSEZYTkFhd2h6N2x5SVN0bTUzY2xnb1Bjb0cxOEM4ZG5IY0dzUmNjVEZ2RmNFOEd2Vlg5NXdneVpxaDBvZWFOZVFBUE8xQ05POXdITnBxdzVZcjlyZFJ2TWVP?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHNlVhT040enVhU1RFTU5zQTNqVHpOOEdKY3J5NW1vVnRpWktEcHlxeWxJS2xDemNxaXFYUHFFTnJDX0dtMXp4STA0SUV5OENuMnhVOU1rNUxRUQ?oc=5"
   },
   {
    "title": "중소형 증권사도 유동성 비율 100%…5년간 단계 적용",
@@ -499,15 +501,9 @@
    "source": "글로벌이코노믹",
    "date": "12.16 14:14",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2VZak04TVE0TTlTRFdoVV80TVBraWhDSFdpNHVsbzZmYWo0UjlRNUdrTTdTeUdmZklLUG5XM09YMnVZNFJZQVBnRVFtR0Q2NkJzWEtXSWtCTlA3OVQtQkZhQldDVFBKU3Zrcl9nS2NjZHFuTjd1aUNUdWszT0tMbDdWUWU?oc=5"
-  },
-  {
-   "title": "조각투자 넘어 주식까지…증권사 STO 영토 확장",
-   "source": "PRESS9",
-   "date": "12.16 11:06",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yVXM0Y2FQc1ZPSjZwOHYwUU9Mb25UcF9pY1dIbzREUTFUcGZBZDNralpLN3QwaXpHYnVtcUM2Ym16WEJaZmp3dDhNMlNNaTlxOFNrYjg2YWozUEFDb3pFOElTcERhUQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 11:01",
+ "industry_updated": "2026-12-18 11:57",
  "industry_days": 2,
  "hmc": [
   {
@@ -1011,5 +1007,5 @@
  ],
  "hmc_updated": "2026-12-18 11:01",
  "hmc_days": 14,
- "updated": "2026-12-18 11:01"
+ "updated": "2026-12-18 11:57"
 }
