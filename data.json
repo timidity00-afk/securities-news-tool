@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "연금부터 장외채권까지···중소형 증권사 리테일 공략 '속도'",
+   "source": "뉴스웨이",
+   "date": "12.19 08:12",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02djlLck5sRW9qRTBJREF5ejNDNzNNVkFYQ1JxTExsczVldGdYeFRLSS1WV3dYYy1pakRHRGd3a1FkOGZ0MEJuNjdqb3JKR0o3b1NKaW9fanZEQXRsaDliNlV1VDlyXzl5ZGc?oc=5"
+  },
+  {
    "title": "(26) 증권사가 비트코인을 보유한다면",
    "source": "법률신문",
    "date": "12.19 05:00",
@@ -247,12 +253,6 @@
    "source": "블로터",
    "date": "12.17 22:20",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsei1IekFfTjdNUndLN2Njc1ZNenZrQkRlSG1DUDVNWFgzcnZ4R3hBdWtQRXJzTW5GRWhpbzR5eTcyVUNjMzA3Y255cVRqNUd5ZlpBZ0syYnZoSy1VN0w2RUpHUWJZOFNw0gFsQVVfeXFMTXNZNG9NZHo0WEdoMVU0VXlPLW1aVWF5OENTbWtUemh2ZnpzNlY0UU52M1lIRUs2LXNZMEp3TkxZN0V4VjRJZ29id3RPbnNXRWNQU0pGVmlmOC1zV3UxSVNxN3ppd1RDemlSRTNM?oc=5"
-  },
-  {
-   "title": "[증안펀드 셈법] 과징금에 추가 출자까지…‘이중부담’ 고충",
-   "source": "FETV",
-   "date": "12.17 20:14",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42STVLSGkyMjlIdmJRMTR0dHdTbW1IRk41MzJBMHNTN0tuUzlEZGlwTk5zS0FOVHg1RHFmblo3SVNwbmxnWGJJLWkwdS1SakZuUXpyMzNIYUxlTnJZZ3JlUi1PX1FuMWNh?oc=5"
   },
   {
    "title": "증권사 손실보전 각서 무효와 부당권유 배상, 결론 가른 판결",
@@ -535,21 +535,9 @@
    "source": "뉴시안",
    "date": "12.17 08:15",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BWGtQVG15dEcyTkU3bTY5MFhpaUR1YlNwRUQ3UmZjNnVzTmR3QUdudU5TenJ1UElSN3p1Qkh6NFJtNjRkTnl2aGZoTEZOYk11SHRTVXNBQVNYRFBtQWh3M3JLX1lMVlZqNVVqUA?oc=5"
-  },
-  {
-   "title": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기 '동분서주'",
-   "source": "청년일보",
-   "date": "12.17 08:00",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xc2JvSi1oZGpQbERHWElISDNvdG1IMl9aYllTYnQzbG4xamV1dlRlMkU1WGFMNVJWYlNUZmZZRUZTY2VLYXlYeVQtTlpmRWZUekladGdScDlEc0xtUGgtNTV3?oc=5"
-  },
-  {
-   "title": "증권사 유동성 규제 강화…전 증권사 확대·신조정유동성비율 도입",
-   "source": "스마트투데이",
-   "date": "12.17 07:50",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IampaMkdSazktcVJrb0JjbUd0T3k5a0hpQUV6d0JKWTRlNzJsaC0tbnNnd0VDNWhUbnd4Wkxpa1NTNmNaVTZKcGpTc1pCbzZjZFVYYnBlekVNek1wV3pF?oc=5"
   }
  ],
- "industry_updated": "2026-12-19 07:46",
+ "industry_updated": "2026-12-19 08:14",
  "industry_days": 2,
  "hmc": [
   {
@@ -563,6 +551,12 @@
    "source": "더밸류뉴스",
    "date": "12.18 16:22",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mTUYtZFIxYmoybERZRGlHam1MU3pQaXd1YVhUbEkxNmhwUC1iaWNzbVBfV1ZtQTFTNjYwUmNZTmpJWmlOSmxienV4aS1ZUGlCbnhtVw?oc=5"
+  },
+  {
+   "title": "현대차증권, 발달장애인 예술가 굿즈 증정 이벤트",
+   "source": "데일리바이트",
+   "date": "12.18 15:30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmVORWNYdDhWQVdsaWZtdk5hT1lYU3hLVS14cTdsSF9BRjFLdGhpNXlVOTA3TlAzdTNHbGk3d01zNlRsUURHZVBMX3VoNWRTa25TTWRRVXZ1SjdmemJzSzQ0aGpLaHNtbnNxMndiOF9IUkNnRnBYU3l4dW9UMW1hLS1Ua1NGR0ZWX3FwcHJSVmJ1Mk9FR1E?oc=5"
   },
   {
    "title": "현대차증권, '산타 레오' 인증샷 이벤트…300명에 굿즈 증정",
@@ -793,12 +787,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1ZTFrOGZLRUxfSTVqYUJKQkNpeW10VkxUcFRWampCSXlZSmExTlJrSHkwNmtlUWlMS1cydUQyU2w3cFRCZXRWSnFtSmZkZHRVUDRyZU9kUlhkQVl3OWU5OHFydWNzLTV0RVhB0gFvQVVfeXFMT213V1JQb1VULUkzTW1pN29aR1Z1bVltc2dYaEJJTVNDYk5ldThhUE0wOUxQYzZhcWhCa1p4aUE2d0tKRzh4SUlwSjVRV3ZIM0poWUZKelVoSXJINEZ6ZDhKZGMxd2JMWTN1UW91MGRR?oc=5"
   },
   {
-   "title": "현대차증권, 고객 돈 4천억으로 채권 '돌려막기'⋯피해 25억인데 과징금은?",
-   "source": "엠투데이",
-   "date": "12.14 11:48",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoc2UxazV6WktVd0hMMFRodjVfMHVJNnktODZzQkJlSmUwbHBIZHd2Q1Z2bUxoVUZQSlpOcGNweVVnUjQwRWVlVmQ4Z1dZTmpxeTFqcjJZWXhFUWNKVm1uZHl3d3U0NEJLWmtMOTAyTQ?oc=5"
-  },
-  {
    "title": "[게시판] 현대차증권, 소비자중심경영(CCM) 사업자 재지정",
    "source": "연합뉴스",
    "date": "12.14 11:25",
@@ -1009,7 +997,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   }
  ],
- "hmc_updated": "2026-12-19 07:46",
+ "hmc_updated": "2026-12-19 08:14",
  "hmc_days": 14,
- "updated": "2026-12-19 07:46"
+ "updated": "2026-12-19 08:14"
 }
