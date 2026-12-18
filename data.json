@@ -1,12 +1,26 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
+  {
+   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
+   "source": "머니투데이",
+   "date": "12.18 21:30",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
+  },
   {
    "title": "홈플러스 인수자 측에 자금을 대기로 했던 증권사, 의향서를 철회",
    "source": "정경시사 FOCUS",
    "date": "12.18 20:59",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05bUZsbW8wUDltbGd6cHJzakdYYlMydnE5QWhoMk5HMnduNU40RlFobFpIczRCd3JTSUhaYmxtTDI4dzB2UXA4TzdTMF9Eb1pfMjNGekF5M2I0RGpCMG1xak9vY3k2UUNi?oc=5"
+  },
+  {
+   "title": "금융감독원·금융투자협회, '증권사 디지털 플랫폼 설계·운영 등에 관한 가이드라인'안 마련",
+   "source": "금융계",
+   "date": "12.18 19:37",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IVlJZNFd5NEF0T3dsNlZNS1dmaWozeEsySTgwVzZ6SzhjOXdvdzkzR3I3eGo0emxGOHlmWVU2UHdCcmxqXzRQRDMtNVBubXZDUVNodUFFUGtuSzNLMDN1bmRrbWlzSHfSAWtBVV95cUxNLTZnNWktOFlMMG1SaTJSR2xwaHc4OGg1OXc4ZVl3QU4wSENyYTdmRDEtTUJrZjZwMk5pTER5WTNaVElmamZkQmFFOXRvR2NCYjdNMUwtc1VNZ0dKVTlnWG5BaXYyUThEMlN1QQ?oc=5"
   },
   {
    "title": "토큰증권 D-48, 증권사 플랫폼 제각각…연결은 '숙제'",
@@ -151,12 +165,6 @@
    "source": "디지털데일리",
    "date": "12.18 10:13",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54YnBYN0x0TFBRSzh3RWU3Q09abk9BSW9QNVRUM0hLc2pWRjNVOXhMa1o5RjJ3QXdFMFc1UjBuZlJkak9XMzcxWlpFbG5PR2RuNjZ1V29TLUNCUEJFUU1BamtKeHE?oc=5"
-  },
-  {
-   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
-   "source": "머니투데이",
-   "date": "12.18 07:24",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
   },
   {
    "title": "실무 닮은 150조 은행권…증권가 이어 공정위 퇴직연금 조사 '촉각'",
@@ -318,7 +326,7 @@
    "title": "한투증권, 12월 ELB 발행 중단… 공정위 증권사 담합 조사 여파",
    "source": "Chosunbiz",
    "date": "12.17 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazl1b3RrZHlCR2VaS0RGV3MzUFNxd3ZaY1ZlTnNqSE8tck9zQ3A5dUh1N2Z5S0IzTWlycnEzbWFFQlNlUDMxMzg1ejM4WllYdmxNaUp1T0JwRlBkUHpJaC13dVNIMzRlVmQwc0VSc0ZvZU5fS3lvT3dzaGRXWG56amdkS1dNQUZN?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazl1b3RrZHlCR2VaS0RGV3MzUFNxd3ZaY1ZlTnNqSE8tck9zQ3A5dUh1N2Z5S0IzTWlycnEzbWFFQlNlUDMxMzg1ejM4WllYdmxNaUp1T0JwRlBkUHpJaC13dVNIMzRlVmQwc0VSc0ZvZU5fS3lvT3dzaGRXWG56amdkS1dNQUZN0gGcAUFVX3lxTFB6Y3B1OXNqSHZBbWQwTXFILU5qU0JGeDJwcHE5OHA4dUw3cnZ2MGYzT2tUb0tnZGFNY05meF8xWEhfampWT0IwNjJYZWtYZmNmWEt2RVpGMFRyTUN5cWpUeU0zcEhJdk1MUmJCeXVHMlRBckNfa0RwbDY5b0FZdk5RQnRyN2xOOXFqUUVwYXhOSGxRUjFWWjEtNHU3ZQ?oc=5"
   },
   {
    "title": "몸집 키운 증권사, 수익성은 뒷걸음질…자본 확충의 역설",
@@ -547,15 +555,9 @@
    "source": "마일드경제",
    "date": "12.16 23:01",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5weGw0c1E2R1BHMl9FOGJNcW5fUUp6M04yLUVCckF6emdqWDVOWENwd0xaUFRQV2RqRXBCTDI5bFpGeWJPMTBzMGE0WHVHemZUdW9sM2dqMElnbnhPUGUwLVkwNEx6THZTeVhN?oc=5"
-  },
-  {
-   "title": "[심층] IPO 한파에 증권사도 속앓이…'투자금 회수' 비상",
-   "source": "오늘경제",
-   "date": "12.16 22:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84SERESEtJOV9TU2F4SDZnZ2NLVllGeUlFdjYxSGNGMUNHYzJIdWlvOW5NV0pyaWp3cS03b3NqSTFrWEJGLUlIUkNLUC1NVXRweV9oamNFVkhhU0VhNjZpeGNrekRQN0QxMTI5cDF6Wnh3aFk?oc=5"
   }
  ],
- "industry_updated": "2026-12-18 21:20",
+ "industry_updated": "2026-12-18 22:37",
  "industry_days": 2,
  "hmc": [
   {
@@ -1029,5 +1031,5 @@
  ],
  "hmc_updated": "2026-12-18 21:20",
  "hmc_days": 14,
- "updated": "2026-12-18 21:20"
+ "updated": "2026-12-18 22:37"
 }
