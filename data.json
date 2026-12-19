@@ -1,5 +1,7 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
   {
@@ -13,12 +15,6 @@
    "source": "디지털데일리",
    "date": "12.19 14:00",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
-  },
-  {
-   "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
-   "source": "매일경제 마켓",
-   "date": "12.19 13:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVnh1MjduRG1aUG1Eek83MkswSnU2VXk0cGdHck9aYW8wUjZSUnBhVFJrYUtrbDdqQVMtRXRUYlpkbjg5RnhvaDlac3dKR3M0Y3c?oc=5"
   },
   {
    "title": "[기자수첩]시장 지킬수록 세금 더 무는 증권사",
@@ -153,12 +149,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRVm1xVDFBV2dQWnBqRzhxYzB2UDJRdkhvX2k5dVlrMjVHZHpZeDdteHIwdkY0MTR6U3BoY3E5SXBucE8tbHZEMDlhUDE5TGNOYU5NbUItc0p1Qmtu?oc=5"
   },
   {
-   "title": "1만피 외치던 증권가, 한 달 만에 눈높이 낮췄다···엇갈리는 내년 코스피 전망",
-   "source": "스마트비즈",
-   "date": "12.18 15:16",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ueFVyNHhodkUyMjRKblZsWll4cURjVzVQdHhqb2N4Ql9uYWw0RUFMODd0SG84UkN2cWFvY2d6Zl83MHVHUWliRmJWNWpmSmhodkNlMVlERlhMbUVuak4xQ3NCbm5WMEVGclk5cA?oc=5"
-  },
-  {
    "title": "계좌 개설 넘어 주식거래까지···은행 앱 공략하는 증권사들",
    "source": "뉴스웨이",
    "date": "12.18 14:38",
@@ -291,7 +281,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsei1IekFfTjdNUndLN2Njc1ZNenZrQkRlSG1DUDVNWFgzcnZ4R3hBdWtQRXJzTW5GRWhpbzR5eTcyVUNjMzA3Y255cVRqNUd5ZlpBZ0syYnZoSy1VN0w2RUpHUWJZOFNw0gFsQVVfeXFMTXNZNG9NZHo0WEdoMVU0VXlPLW1aVWF5OENTbWtUemh2ZnpzNlY0UU52M1lIRUs2LXNZMEp3TkxZN0V4VjRJZ29id3RPbnNXRWNQU0pGVmlmOC1zV3UxSVNxN3ppd1RDemlSRTNM?oc=5"
   }
  ],
- "industry_updated": "2026-12-19 20:47",
+ "industry_updated": "2026-12-19 21:16",
  "industry_days": 2,
  "hmc": [
   {
@@ -765,5 +755,5 @@
  ],
  "hmc_updated": "2026-12-19 20:47",
  "hmc_days": 14,
- "updated": "2026-12-19 20:47"
+ "updated": "2026-12-19 21:16"
 }
