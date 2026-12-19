@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "매입하고 소각하고···연말 증권사 자사주 행보 분주",
+   "source": "뉴스웨이",
+   "date": "12.20 06:37",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pTXd5cUdmNEFEZklET0x1Q0hkMUotX0xxb2xzc1BjOFZhejdmMjZxOXkxQUpHV2F0dEN0SmxjbnlOczlrNHRtVVZFWGNTcXNHVzM3U2xKM0pJVFM3alBWTUpXZUpDcE5peUE?oc=5"
+  },
+  {
+   "title": "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
+   "source": "연합뉴스",
+   "date": "12.20 06:25",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNG1zLTZ3NVZfT3RfNF9CRTJHOThBUzQybVBHcFZjR1IzSll6aEk1cHg3VHRmRjNVOUZ6TDduNEtsWUNmRFRiM0N6UzhOSUNwRjM1bXJJbnBVUzTSAWBBVV95cUxNcjZPaFZuVGFCd05KMk5GNTk4S1JadDVjQ2JOLXpHUXpUb1RpSjZlM3lXR3h3a3ZkS0x2Yl81TFVGZ2VyMVRIeWwyX2MzOFRZYlJPSGVENUlDOGg5VU1WejA?oc=5"
+  },
+  {
    "title": "비트코인도 증권사 통해 거래하나…디지털자산 중개업 도입 윤곽",
    "source": "CBC뉴스",
    "date": "12.19 14:26",
@@ -277,15 +289,9 @@
    "source": "네이버 프리미엄콘텐츠",
    "date": "12.18 06:50",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlFRcUpsWi1CbmdSODd4R1RIWm45OU1INFA2dHJsMXJBQWN0RnRlSWN4SzhWY18xbzdvRHNEbWNKWmsxNS1ZV1dQdjNBWUxKd1pXMGlsVGpkWjEwZEdiYmpCWjlhWFNUbTZ6a0VYbC1XSFN6MEJ3Sk1oLUpjelVWWA?oc=5"
-  },
-  {
-   "title": "‘10억 이상 부자’ 모시던 증권사… 문턱 낮춰 고객 확대",
-   "source": "IT조선",
-   "date": "12.18 06:30",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rT0EwTmtkOXpsU3hvZWNnNUd5Z0VCVU0tc3NoMDk4RnNnQkMyQ2lXUUpfZEN5MWJ6bkZMUUFsUV9velNLVTFJZ1lkRlc4OExZQl9IbG9oMGlHMW1JcUl3cFhsemc0LVZuNUVHTmpMYkbSAXRBVV95cUxQT1hoN3Rod2Q4RTRXbjhOY3o2eXBURWVMcl9VTjdJTnpKRHYwR3RSajRvWmFfaUpxbXBrWlNramJ0VEJILTcwR0F6aW5kem92WDF5RkU2cURQSW1KUUtkX19BTk1LTDVOSUstYk1UeXNUMENCMQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-20 06:14",
+ "industry_updated": "2026-12-20 06:47",
  "industry_days": 2,
  "hmc": [
   {
@@ -403,12 +409,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wNjZZbWRBUDI2V1F6a2NNVkF3dldWbUR2Q3ZUaGJoWkwtOGgxbnNWeWJxU19BTXVUM05tS1ZTNnk4RUVpdzhQLTdvQlJkTmp0SzhUU0swUlFGUQ?oc=5"
   },
   {
-   "title": "반년새 43만원에서 16만원…신사업 윤곽 LG전자 “지금은 사야할 때”[오늘 나온 보고서]",
-   "source": "매일경제 마켓",
-   "date": "12.18 09:03",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYzBNTHVfU3lYeFRXOGw1UUd2Qk1qa2xnM25DWDUtakRQbXdJZFJhSlJrQ3JmelZuLTJoUjNlQUdKMng4eUtLd213Mmc1cjRhd0E?oc=5"
-  },
-  {
    "title": "현대차증권, ‘차명매매·손실 전가·불법 대출’ 철퇴...제재 닷새 만의 ‘소비자중심경영’ 자화자찬",
    "source": "라이센스뉴스",
    "date": "12.18 09:00",
@@ -437,6 +437,12 @@
    "source": "한스경제",
    "date": "12.17 11:15",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVR2RLS1BfTTBkeFRMaFhKaThKWXZJMTVPQzZGZTZfRkp2UFFUdFl1d0ZGOTZBRmhVVWxRQVpCYmtWN1YxWW5RSUk3WFgwUGFwWmNwSHg5UHVsaUwxZVV1RmJkekZBd0VFVnZtamh5MNIBb0FVX3lxTFBVR2RLS1BfTTBkeFRMaFhKaThKWXZJMTVPQzZGZTZfRkp2UFFUdFl1d0ZGOTZBRmhVVWxRQVpCYmtWN1YxWW5RSUk3WFgwUGFwWmNwSHg5UHVsaUwxZVV1RmJkekZBd0VFVnZtamh5MA?oc=5"
+  },
+  {
+   "title": "현대차·기아, 협력사 해외 자금난 던다…4000억 금융지원",
+   "source": "뉴스핌",
+   "date": "12.17 11:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Edk5jUXNxR0JxVUpaOFhiS1hRSjBUelBNaEo4eVhwelpqcXYwTHNQejhOR0p6OEVxRVdpd0hIRmJveEpCYzAtV1JjQ1JTSmE5b0IyYmxqVUd0enp3?oc=5"
   },
   {
    "title": "현대차그룹, 임원 232명 승진·선임…R&D·품질 인재 전진 배치로 '기술 중심' 강화",
@@ -517,10 +523,10 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQWNRSWZVbmQwZ19aVEg3ZEVfaHNfUzVLQjRtMks3S190LUlZM1h0MHRNREFaZXhINDB0cDZsXzBpQVAzYi1nXy1LdVVLTDdydjNXNlV2NzZJUWdXeW5nMnN6OEQyaXc?oc=5"
   },
   {
-   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
-   "source": "뉴스투데이",
-   "date": "12.14 16:25",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4MWNwV0U2cDNlb0kxT3NsOWRuTWRFRkV4ay1NTWY2NGtKSFNSYXZCeUV3Tzl5YmVmWTlhVXVHa3N1RHlZVnliR2ZDOVZRbW92amFLSzNCaDJXM2k3VHc?oc=5"
+   "title": "유진투자증권·현대차증권, 공정위 ‘소비자중심경영’ 사업자 지정 [여의도 소식]",
+   "source": "매일일보",
+   "date": "12.14 16:22",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaTZQSDZGTU9Od2JrQjYwZ0pLNjJ3UlNmMGsxNy1kOHFNOUJpNHpURmxwZEpJaUIyYWljdktCRE1vdFRpWG45VzVLM0ZtMTlWT3I0M1U1SFpReENQTi0yU1BZcXg?oc=5"
   },
   {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
@@ -533,12 +539,6 @@
    "source": "SR타임스",
    "date": "12.14 14:48",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSOE43azMzSnE0VnV5bmVMUGpYeVVwOHpfRXNoeURWbHI5TVdKSTdPZEpDaTYwc1NRZ1gxSjAtWDVGUkxfR2FraDRid1ctME5qWnZ4NlZSNzFReUdjZVl4UWJWa214eVdL0gFrQVVfeXFMUFBJWk9LM0JYcnhSRFhwZ3VnRHIzME81aldrTUNiMWhwYU9YRGpsVy1mMVFZLVhFWU95NFBTOWJFMlYyd24zNTA5ZG1YWF9NU2h0QURHaVduM1dEa2FjMXFVVVp0V3hfYW4tQ2M?oc=5"
-  },
-  {
-   "title": "현대차증권 \"현대위아, 방산 매각 불확실성 해소…신사업 구체화가 주가 반등 열쇠\"",
-   "source": "와이드경제",
-   "date": "12.14 13:44",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOWktYTVxamY2VWpva1hYUHQwN0p5eEsxbnNoU18zUVlvaWwzMnRLSFJLUFA2RUxURU5wcGhDdVBkUFR4THVaNzF3NC1mX0pNbkFTbWNaMzIwUmVMRmZFLTZSTkNkbWY2Y3h6bg?oc=5"
   },
   {
    "title": "현대차증권, 한국소비자원 소비자중심경영 사업자 재지정",
@@ -797,9 +797,15 @@
    "source": "뉴스투데이",
    "date": "12.06 17:00",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
+  },
+  {
+   "title": "[남기두의 눈] 현대차증권 지배구조 한 계단 상승…이제 실천으로 답할 차례",
+   "source": "알티케이뉴스",
+   "date": "12.06 17:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ka0YyVmtDYWRCMHhtazNTaWFnVHpKMkdzZjBIMElVTVJWM0lmR3lfeVViOGVWU2ZpZ3VveEc2dHFEUUYxUC1kRERhZE5nclVmSXVHMXE4M1lsbnJXT3U5a3lCVzJZOC1hdlFkNi1R?oc=5"
   }
  ],
- "hmc_updated": "2026-12-20 06:14",
+ "hmc_updated": "2026-12-20 06:47",
  "hmc_days": 14,
- "updated": "2026-12-20 06:14"
+ "updated": "2026-12-20 06:47"
 }
