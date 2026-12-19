@@ -1,15 +1,18 @@
 {
- "notes": [
-  "industry 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable",
-  "hmc 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable"
- ],
+ "notes": [],
  "sample": false,
  "industry": [
+  {
+   "title": "비트코인도 증권사 통해 거래하나…디지털자산 중개업 도입 윤곽",
+   "source": "CBC뉴스",
+   "date": "12.19 14:26",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0d18tUHpMWjRscmxWTHdXal9jUjNnNlg5ZWUwMmZwWEh0RG9qWERubTRqcVYxckZubHhJcmlaZGhuTlZpUVdnV1NuU3BMajVEQUYtQm9ZSnM3YmhvNWQ0NUlxWktYOFVL?oc=5"
+  },
   {
    "title": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾는다",
    "source": "디지털데일리",
    "date": "12.19 14:00",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMa2MzUGJmdFlWX3plZjNkZjJPU1RfaUJaeEJPWnBHRlVxWVVBTlM1VlRraExoaEVJYzZ0NmR4WDBaQWpSSEtFZUVfUWM0UTFEZ1dZQVZZS1dZWVpWbmZIWHlR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   },
   {
    "title": "[기자수첩]시장 지킬수록 세금 더 무는 증권사",
@@ -40,12 +43,6 @@
    "source": "금융계",
    "date": "12.19 00:22",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLThVWFBJUWx1UGdOUEhPRE5GaHZsY1lwcE16R05GN0NoYnFJRzVqdllXVkQ5OG5sY1FUVGJOcWhqcHJLcVN1RF9iMFpuYUN4M3haY0NsVEVTdHYwaEJneHM5SGV4WFHSAWtBVV95cUxPemJ2YkxiYktRSTNNVzdtYk1rc1ZqYnl6eHBwbWdFVjJWRnRIREdGbGxiVFpGRkNEVlJ5empUXzV3dXY3VVdQQ1hJWXE5N3A1UWpZVjhmWkV5c01hdm5Gb1R0UWV6WXY5MUpwaw?oc=5"
-  },
-  {
-   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
-   "source": "머니투데이",
-   "date": "12.18 21:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
   },
   {
    "title": "월가 증권사들, 영란은행(BoE) 금리 인상 전망을 2월로 조정",
@@ -312,6 +309,12 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmaW1DYVJybkdPdkx3RkFLV3ZFRnVWYlgwaVZmaTBrZV9Kbl9wUTc3ZUhEX1NLUS1XczhqZXl6MkphY3JaeWJxd3ktcUpBT3ZCVmFhd2Z0U0E5Q0tPelFtcFpGR01aUWllYXc?oc=5"
   },
   {
+   "title": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
+   "source": "머니투데이",
+   "date": "12.17 16:38",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TXdCTmtUWnNHbHpweDF1QlNyZ29kS3FtSV9mZEtiM0ZfSG0tUFB6TENCdDlKakhhY0V4aVhkSTUwM0hNNGZnaGZVc2M4a3JhOUNqNHBDdHozenRWbnZMRlZqd1R6Q09f0gFuQVVfeXFMTW5VWGJ6Uk5RNkZzbUZRTWFpNlNKT3VaWVNrNmQ4LTh6U211R1RydmdLaUNfX0Z4Ym82WmgwczdVWV9fTTNqNl9EdUthc3JvdkU5ZmVGamFzZ005Z1d4a1JhS215MF8wNm5SSEhCTXc?oc=5"
+  },
+  {
    "title": "숫자는 '양호', 소비자보호는 '미흡'...증권사 성장 이면의 민낯",
    "source": "핀포인트뉴스",
    "date": "12.17 16:35",
@@ -328,45 +331,9 @@
    "source": "서울파이낸스",
    "date": "12.17 16:05",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qbUVnbkM5UDFVRUhBWkMyVGItWHphakxVTTlCQkxrYWVheDh0dHE1d1pHdll4RGpnc3BIOU50WEVMT3hIYloyOGpyWTJDQ1k3bFBkenJkYnBQbGpfbk9nY1BsZC1pc0xWbUE?oc=5"
-  },
-  {
-   "title": "증권사 수장 체제도 ‘전략’…금융지주 단독·각자대표 셈법",
-   "source": "에너지경제신문",
-   "date": "12.17 15:48",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Za2FXOWhZLW5TbnczNVFvOWNpNlVoUWtQdUhLM09ibFFWY0lxODdDQUxpU3VfM2QtUTJocTh6eXlYZFBaTEJNWjdRQWtoN003VlBGcGlhMmp2b1U?oc=5"
-  },
-  {
-   "title": "‘건전성·투명성 강화’ K-증시 양날의 검은 통할까 [뉴스톡 웰스톡]",
-   "source": "뉴스웰",
-   "date": "12.17 15:48",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcWxXZXVya3l2TzdfUHNpUVY1NFVLMURFQkRFOXRBQUJ5OVRHZ3BmMUZUWTlmaDh0WUNjcUVfN2p2clZsOHJEajVpWG8xOXNETHp3ejlNbmlFUDBScjFwUjJhdktncWQ3Z1RldA?oc=5"
-  },
-  {
-   "title": "[2027 증권업 대전환④] AI가 바꾼 고용 지형…인력 운용도 '양극화'",
-   "source": "글로벌이코노믹",
-   "date": "12.17 15:44",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZExLblpfZUhqMmZBSWc3NjZ0Z010TVhuUTBieHZPb0tkeVZOT3JpVWtBcEw0Z2them9DbWE2Zi1hUFllQS1NcTZXWmRqRk9hRWpRTktsY084V2dSRDVwaGlLdVZTV3VNd1ZTYnExSkJ1MU94bmxOS1E3Uko1SXl4Vg?oc=5"
-  },
-  {
-   "title": "'보안 우수' 증권사도 털렸다…공시로는 안전성 못 가린다",
-   "source": "머니투데이",
-   "date": "12.17 15:08",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WRWY0WlgzQVpBWVBCUWY5NkVfNS1XQ09XU2J1eGJpMURPNndKdjJiYVBzcnowalhCbmM0TzlmbmI1ZGJ6U3ZraWk2bmZZOFQwMnVHTzFfSDBtTGl4dllqSnJpMEF2TjJG0gFuQVVfeXFMT3hWN2E4YTE5SGctWjhoYVdiZDlRRUNiRUsxd0lEV1ZVS1lWQ1lBQTZwT2JiU2NkU01YTS13WmZ5OW1vZlZkU29VRmNaWHpOZC1vZGRaTURLbGRwT1VXemVYVGlfTkgzc3cxbHdWeHc?oc=5"
-  },
-  {
-   "title": "금융위, 증권사 유동성 규제 49곳으로 확대 적용…“내년부터 중소형 증권사도 포함”",
-   "source": "내외경제TV",
-   "date": "12.17 14:57",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5seWlTZk40Mms1Q2RBSEg1M2ZLM0JWeklFOVB6alZQTWQ5NkhFR1dsSUxUWGRNSTZLekVGNXJrRWF6ZENFZkxrdU5XVnIycTVSb1gtRUZ5MW1ycXRobW42MXRMdk9CU2QtZGlN?oc=5"
-  },
-  {
-   "title": "한투증권, 12월 ELB 발행 중단… 공정위 증권사 담합 조사 여파",
-   "source": "Chosunbiz",
-   "date": "12.17 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazl1b3RrZHlCR2VaS0RGV3MzUFNxd3ZaY1ZlTnNqSE8tck9zQ3A5dUh1N2Z5S0IzTWlycnEzbWFFQlNlUDMxMzg1ejM4WllYdmxNaUp1T0JwRlBkUHpJaC13dVNIMzRlVmQwc0VSc0ZvZU5fS3lvT3dzaGRXWG56amdkS1dNQUZN0gGcAUFVX3lxTFB6Y3B1OXNqSHZBbWQwTXFILU5qU0JGeDJwcHE5OHA4dUw3cnZ2MGYzT2tUb0tnZGFNY05meF8xWEhfampWT0IwNjJYZWtYZmNmWEt2RVpGMFRyTUN5cWpUeU0zcEhJdk1MUmJCeXVHMlRBckNfa0RwbDY5b0FZdk5RQnRyN2xOOXFqUUVwYXhOSGxRUjFWWjEtNHU3ZQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-19 14:16",
+ "industry_updated": "2026-12-19 16:02",
  "industry_days": 2,
  "hmc": [
   {
@@ -446,12 +413,6 @@
    "source": "프라임경제",
    "date": "12.18 10:32",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hYzJmNXVnNHN6TnhxX2QyNnVSTDhDbWU4dUdmSF9ScnRvVzBualRTLWMyTzdkc1hSZXFpSG9mM0t5M3RPa2xncG01a05XWXhNUDJpd0dESkI2ZWMwanl2T2FRelBRZm9zLXZOLWk2cXVhQQ?oc=5"
-  },
-  {
-   "title": "현대차증권, 산타 레오와 사진 찍으면 굿즈 쏜다",
-   "source": "이뉴스투데이",
-   "date": "12.18 10:25",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGbWxTcFBEaU52RTd6cWpNR2ZXSmgxUFlWX1cwNEdlNm9HbEtFbEs2eTBpeDk1dWNhcGEyV3ZwWVFxYURwZVdnSlo5TnNWMHBBdGh2YS1MeWdCUjJvTXJLY1ZldzAxclFxWkQ2MnhDbk_SAXRBVV95cUxOdGhDbFZwWUo2OXhNTng1MHZvLUNSOXhlR0dPRkcwY2VvSW42dS1Yc1VqczJTSXY1aEpyWlgtMGZtUzJiT0R3WTduaUh3Qk5MeThGMEdNbUUtbF9xSlM2RkhPUjlYRDdfVHBNZklMMW83c1dGeg?oc=5"
   },
   {
    "title": "[리포트 브리핑]NH투자증권, '안정성 속 성장 기반 확대' 목표가 35,000원 - 현대차증권",
@@ -536,6 +497,12 @@
    "source": "https://www.ppss.kr/",
    "date": "12.17 06:30",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VTk10SnBIWWZ4QnllLXZFcG1Vdld6YWhfS0FiaVlNdkVwYkNWUDRfSGROcVVxektEeTFxWGVJdUFGSFVDQWxkdXVRWXJQZC1lbzdBb0thQVcyYTJvTDlVc3R5LW0?oc=5"
+  },
+  {
+   "title": "SK텔레콤, 순차입금 감소…목표가 상향-현대차",
+   "source": "머니투데이",
+   "date": "12.16 09:21",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5"
   },
   {
    "title": "[리포트 브리핑]SK텔레콤, '높아진 투자 매력' 목표가 122,000원 - 현대차증권",
@@ -712,6 +679,18 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5"
   },
   {
+   "title": "\"한국금융지주 목표가 하향…중장기 성장 기반은 견조\" -현대차증권",
+   "source": "비즈트리뷴",
+   "date": "12.11 11:37",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5"
+  },
+  {
+   "title": "현대차증권 임직원, 직접 구운 빵 구로구 취약계층에 전달",
+   "source": "서울경제TV",
+   "date": "12.11 10:44",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85NVZsNDJfSEM3RWYxUmxJQzJ2WVpfaF84eEROUUlhLTM4RjBqcGJBNENGWjdXX3pFQ2tPZUNHWEI1Z2dDTVlXWGU3NDNLS2t0UjdsZjlzVVkxLWhWNzF6OVFPcF9UaFJpTUNR?oc=5"
+  },
+  {
    "title": "현대차증권, 연말 취약계층에 '빵 나눔' 봉사활동",
    "source": "글로벌이코노믹",
    "date": "12.11 10:38",
@@ -740,12 +719,6 @@
    "source": "브릿지경제",
    "date": "12.11 09:11",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KSzhiTjhudURuQVlkR0kxZUpkNGdVM3dUQVZ2X1pPMU9LakJCOWs2V1lFb0JIckV0SVowcG9Ia1BDTlo5aGdXaElrMVpxbTVjSExweDB6dw?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]롯데칠성, '원가 부담의 점진적 완화 기대' 목표가 140,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.11 09:11",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWS1ByaTdpVDNfelhEaXFvTmNmWlVpQlY4R0Jpb3BIZzJOMlJQWHI2NUNtYkxscHItNlFBRXQwRldVSVdsbVZ3LXM2QllSNDh2TU9mNTVjWEIyODVt?oc=5"
   },
   {
    "title": "[오늘의 증시일정] 액트로ㆍ현대차증권ㆍ주성코퍼레이션 등",
@@ -826,7 +799,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   }
  ],
- "hmc_updated": "2026-12-19 14:16",
+ "hmc_updated": "2026-12-19 16:02",
  "hmc_days": 14,
- "updated": "2026-12-19 14:53"
+ "updated": "2026-12-19 16:02"
 }
