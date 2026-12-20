@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "[위기의 중소형 증권사①] 장부로는 안전, 실제로는 빠듯···새 잣대 앞에 서다",
+   "source": "서울파이낸스",
+   "date": "12.21 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cnR2WWo2QS1VY1RGTjBHRy1aODNXdjVKazdSalFDSG1qVnJ0TnRSZzd2cXBHWVJ3cWFNMWhXYndPSTJEVzRaQjhZRU9rVmhyMkoxNEozSWVZYmhSTmc4RkdNa1JrRTJVZGc?oc=5"
+  },
+  {
+   "title": "자기자본 1위, 제재공시도 최다…김성환號 한국투자증권",
+   "source": "PRESS9",
+   "date": "12.21 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta0t0X1E3bjJiZXBnYVJ1RlRWcC1CcTgtMWlRVVd1djdpVjlKcTByRlRfaTR0d1NtcWJhX3B5OXhBRFp5YUVENVJmbFppWW9Ka0huZVk0ZjhkS0VfR0xRV1RMSm1VZw?oc=5"
+  },
+  {
    "title": "증권사 리포트 4건 중 1건 ‘중소형주’로 [서울신문 보도 그 후]",
    "source": "서울신문",
    "date": "12.21 01:15",
@@ -96,7 +108,7 @@
    "title": "금감원, 증권사 '포모' 자극에 제동‥추종매매 방지",
    "source": "MBC 뉴스",
    "date": "12.20 14:58",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LemlYQ1VDWk5sT3lNOGdmQTlUTGQyZFR1MzB5RmFTLWp6OGZHMGVZa2RRdkpsdkx6bVRWMWxTVEd5a0lWdlNtYTdRNWFQaGVmakk0bm5iOG4xUXlCbk5MWUZMX3dfNHNhVDc1cjlkWXo0eTUyeGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LemlYQ1VDWk5sT3lNOGdmQTlUTGQyZFR1MzB5RmFTLWp6OGZHMGVZa2RRdkpsdkx6bVRWMWxTVEd5a0lWdlNtYTdRNWFQaGVmakk0bm5iOG4xUXlCbk5MWUZMX3dfNHNhVDc1cjlkWXo0eTUyeGfSAXZBVV95cUxQME9sdktqZnRTcHFNQVZ6bkZVN3luNldiR1pqYkw0ZGhlTW1FallOeE1zckN3Ymdpc3dpbGJJZ0psdlpicFdERW90TWtWMm5Xbjkyam1ncXRyV29lcVFUVWVnZG92NDl4eUdLdnRkNkxtbWV4LVFn?oc=5"
   },
   {
    "title": "금감원, 증권사 ‘포모’ 자극 막는다… 다른 투자자 매매 정보 공개에 ‘시차’",
@@ -231,6 +243,12 @@
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRG51elFuZ1JmY1M4QlNic29yRkxvV0xZel9TWUtxTWZSbWhnYkVmX014c0pLSlV2cjYtbXY0dW45SVdId05LcHctM0FhTWtmVFJBMWVsdG1aRnZad3h1dnRuR2xiQzFhQUdOeUw0bFFxZjZnR1dGM3FQQXc4NGlPVE5WVnlmU2w2YkJ3X3BSTFlZWWwwZTJwN0JOY2Q3dkxTZDRNaDQ1S2tVWmd2dm9fUnpRN1dIT3NNdGxYWERXM1JVY0tGQUVmaEFTUTdaS1JFREVIcG1Rb0R2OWRuSEE2QWMwc1JFdjQxTEYtOTNMNk9VVlB2SkxFTWRvVFZ2STZxaTlIZlplNWVNN1Q0NEtFSGpTbVl0SlpZT2x5VkVWR3B4clU?oc=5"
   },
   {
+   "title": "금감원, ‘포모’ 부추기는 증권사에 제동… MTS 관리 강화",
+   "source": "www.dt.co.kr",
+   "date": "12.20 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9obTh6ZlpsRjNYcUlvQkE3Vkk2U005Q0t4R2JNMEl3ZEFSV3FnZUpIdTNtYm1RTk5SYmF1dnd6VGhpODYtLWZ5Y0FVc1F6Zw?oc=5"
+  },
+  {
    "title": "\"주식 고수 따라 샀다간 낭패\"…금감원, 증권사 MTS 관리 강화",
    "source": "파이낸셜뉴스",
    "date": "12.20 12:00",
@@ -331,15 +349,9 @@
    "source": "재경일보",
    "date": "12.19 07:13",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXdlVMWVpiWm5uZG5sRkJ5WmFMclRVbF9pVWhUanV4bkV5UVprVUI4MVVHR2RjM1EyOFd1X19OVWIxQm15UVJZMVU5aw?oc=5"
-  },
-  {
-   "title": "(26) 증권사가 비트코인을 보유한다면",
-   "source": "법률신문",
-   "date": "12.19 05:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMDJ1ZFJFOWVsaGdQbzU0ZTFaUHlDY29Hcm04UlpnQ1hZeVdtcEtvM2pJYkc1LVNTZ2lmNVlMS1ZwdTZYbHJYZHZHQUdOUlRabFdweHZ2dE9peHF5b3hZN0o2NUhzOVBwdklpYnp30gFyQVVfeXFMT0J5Q1NPdThET1FrUFIwRWplSHFJVENnOExpUXpPVXhhWFNEUEl2VEktSFJXaWtSVDNqaHgwTWVsRHpuR2pEa0VTWVlXX3pXVjY1MGhXTHFzSlF0TnVkajBSTGdnYVZSSjNCOEtrQ25nam1R?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 04:49",
+ "industry_updated": "2026-12-21 06:03",
  "industry_days": 2,
  "hmc": [
   {
@@ -355,12 +367,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxWHV2THVBaTBuNFBfbmRLMDA0ZnBweWZaTEY4Ny1PSk1PM1JhbFBsS3JxT3lhTl9TNlFTNHdkaDA1NThUd2lOTzVLbHZZS1pH?oc=5"
   },
   {
-   "title": "[더밸류 브리핑] 오늘의 금융계 소식...현대차증권·NH선물",
-   "source": "더밸류뉴스",
-   "date": "12.18 16:22",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mTUYtZFIxYmoybERZRGlHam1MU3pQaXd1YVhUbEkxNmhwUC1iaWNzbVBfV1ZtQTFTNjYwUmNZTmpJWmlOSmxienV4aS1ZUGlCbnhtVw?oc=5"
-  },
-  {
    "title": "현대차증권, 발달장애인 예술가 굿즈 증정 이벤트",
    "source": "데일리바이트",
    "date": "12.18 15:30",
@@ -373,34 +379,10 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kamtaZHFjYkp5LVF6X3g3M2REd0FBZDJfakNhbWhMQy1SV0RYdzdnRWVkTkF6c0pJTlRqYVJydl96UVIzSlV1ZlZHT2hDQXBVVzdMLU1hMGFiWVF6?oc=5"
   },
   {
-   "title": "현대차증권, 마스코트 '레오' 앞세워 연말 나눔 실천",
-   "source": "한국금융신문",
-   "date": "12.18 15:19",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPaU1XX2xSWS1DbzlMelVPSHFxbEpQcW4wNVhoQmdlRFlFRHlvQVVXelRGcHVaQjJ4T1FYdUYxOUZwS1JqQUMxa3NMWl9QdVFBdldYNVlyVklrQXpCUWRRbXRmMFVMbEowdTlLLXQxY3VWSUZRbmJhUm9faw?oc=5"
-  },
-  {
-   "title": "산타로 변신한 ‘레오’와 나눔을…현대차증권, 연말 인증샷 이벤트",
-   "source": "메트로신문",
-   "date": "12.18 15:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENEFMNEpWU3Z6Qm12SldXa0RqTFZyOUtIWjBNLXBiMTg1Y2RCZFZvc05CSWVHYXV3TTRKOGNOSU1lRmFYVnUzODZwbzNuVGtHRkNRVU5jakFaRTFkV1FQNQ?oc=5"
-  },
-  {
    "title": "현대차증권, 마스코트 ‘레오’ 인스타그램 인증샷 이벤트",
    "source": "뉴시스",
    "date": "12.18 14:07",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bdIBeEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bQ?oc=5"
-  },
-  {
-   "title": "현대차증권, 연말 맞이 ‘산타 레오’ 인증샷 이벤트",
-   "source": "인더스트리뉴스",
-   "date": "12.18 14:07",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JR2w1aFI5RDhiODZDRExKMTNsOHNwNmVkNWlLTWxyMVF3b3c2NlVoSEQ4RnQ1d08wUFBmbmh1aUVPUGxvOHE3NzQ5bmhOd3dzeHFEY1pHWGotSEI3TXllVHp2VE9LemowTFh2ODBJZWU5QQ?oc=5"
-  },
-  {
-   "title": "현대차증권, 발달장애인 예술작품 활용한 연말 이벤트 진행",
-   "source": "로이슈",
-   "date": "12.18 13:28",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LUTN6ZTI2OHFxLXk1QUdtSzBwWG5DSzJsZGVmcmdPS3UtbkViVkp1ZkV5LTgyX0lyUVBSTTlpUEZHY2NYb045TW04UFlEaURBQzZkUS1CeFUzU0cwSVRubVd2RW5yV0k3ZWVWUk5wbnBCQmtBZ1ZFMUhR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DVm9LUG0tWnBTUVY3ay02czdlMm9MaVJuMHZUMTU0YnVXWWZWQzd2aDA1cUQ1Yk8ySzhwejBMbFpjWFBvSFU2LUtBV1FBSndVQUxNSFkyUllVMkVRbnBPbdIBeEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bQ?oc=5"
   },
   {
    "title": "현대차증권, 마스코트 ‘산타 레오’ 인증샷 이벤트...나눔 문화 확산",
@@ -409,22 +391,16 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VT2pkbThfdFVRNmJ1enVKNWRpS1h2VXZac0FpRHNtRVNrYXRWWThTalg0YlRBa2JjMmVJQURNdW81aktnUmpwZjBScXFUQW4xQ0JBTDM4RXZmXzIzamlocXFZLWNCMlcwT3BRdHpWT3ZPdkHSAXdBVV95cUxPZlBWamlYdTdGUlFabUVLdnRLS214ZTNLakNuNEVRNGxSUktrNnBLWHJlLVpRTTRxd1kzbEx4dFBDVTFOZU1oNEc3Nm1JSUR0ejViOFpYX1plZUFndnJhOXZKeFBfN2JmemFKM0d3cXlwMFNuV2JjOA?oc=5"
   },
   {
-   "title": "현대차증권, '산타 레오' 인증샷 이벤트…발달장애인 예술가 창작 지원",
-   "source": "파이낸셜뉴스",
-   "date": "12.18 10:49",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mamZjaktRenBXbTdiTnlYOExhVXNxTTd6VWduNnVTRkhoYlpmUzF1RVlVMUlBZHBuOU5TVHkxM3hJYzNndDRSN0Z5UDZHaDlRSUdfLWNYcy15Zw?oc=5"
-  },
-  {
    "title": "현대차증권, 마스코트 '레오' 활용 연말 인증샷 이벤트 실시",
    "source": "인사이트코리아",
    "date": "12.18 10:41",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFc2xLeDQyU0NBVklGel9ydFJBR0RaWkpPM2I1TGw5dG9DY19VMEtiQXl2aGFNY2xmVXQ4QzJuSzBDeWtkX2NXdE1ZLWw5aHFJYXJ5ZzNlQ3dMNTltS19RVm1GdFJOZnZ0RHEwMERCQkV2VDjSAXdBVV95cUxNOWExTGJGU2t3T2twTTRoOG5xR0xBclUtS1J6d1ZOa0FMU3dsSnhOSFZsQU9RREhHcHR3SGRpYmRzdVpDcUkxeHEwUVp5TndtdjJKdkF5anBsZHhma09fbXp1eU9mM2xPTVZZSGlSM2JtTzl0Vkhpcw?oc=5"
   },
   {
-   "title": "현대차증권, 산타 레오와 사진 찍으면 굿즈 쏜다",
-   "source": "이뉴스투데이",
-   "date": "12.18 10:25",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGbWxTcFBEaU52RTd6cWpNR2ZXSmgxUFlWX1cwNEdlNm9HbEtFbEs2eTBpeDk1dWNhcGEyV3ZwWVFxYURwZVdnSlo5TnNWMHBBdGh2YS1MeWdCUjJvTXJLY1ZldzAxclFxWkQ2MnhDbk_SAXRBVV95cUxOdGhDbFZwWUo2OXhNTng1MHZvLUNSOXhlR0dPRkcwY2VvSW42dS1Yc1VqczJTSXY1aEpyWlgtMGZtUzJiT0R3WTduaUh3Qk5MeThGMEdNbUUtbF9xSlM2RkhPUjlYRDdfVHBNZklMMW83c1dGeg?oc=5"
+   "title": "현대차증권, 산타 '레오' 인증샷 이벤트…\"발달장애 예술가 지원\"",
+   "source": "글로벌이코노믹",
+   "date": "12.18 10:38",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONElqVUVOVkFWQ29DekxHSlpFMVgydGpNMzhjYVYybmEtdWZnaEZ2UEZVaXc4ZzBZdENxZlNUamRqcElVbmpYdXdSanhmOElhbVFYWDFWQ1hQVjF6cDJCdXBNZnNsQ3pEM1BxcGpLQklfTmp5SHR4Z2VhMVNIakZ6TmFrb2Q?oc=5"
   },
   {
    "title": "[리포트 브리핑]NH투자증권, '안정성 속 성장 기반 확대' 목표가 35,000원 - 현대차증권",
@@ -469,6 +445,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wNjZZbWRBUDI2V1F6a2NNVkF3dldWbUR2Q3ZUaGJoWkwtOGgxbnNWeWJxU19BTXVUM05tS1ZTNnk4RUVpdzhQLTdvQlJkTmp0SzhUU0swUlFGUQ?oc=5"
   },
   {
+   "title": "반년새 43만원에서 16만원…신사업 윤곽 LG전자 “지금은 사야할 때”[오늘 나온 보고서]",
+   "source": "매일경제 마켓",
+   "date": "12.18 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYzBNTHVfU3lYeFRXOGw1UUd2Qk1qa2xnM25DWDUtakRQbXdJZFJhSlJrQ3JmelZuLTJoUjNlQUdKMng4eUtLd213Mmc1cjRhd0E?oc=5"
+  },
+  {
    "title": "현대차증권, ‘차명매매·손실 전가·불법 대출’ 철퇴...제재 닷새 만의 ‘소비자중심경영’ 자화자찬",
    "source": "라이센스뉴스",
    "date": "12.18 09:00",
@@ -487,10 +469,34 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01cDlZS1hWaFNvdWt3NlNLaEJWX0hOSFc0bDJjNEZtcGVFYUJJQU5GQ2QtUzdZSWtBZDJwSVItSWlodHJPWjlGamh6RUVjRUVTQUVKY3lNZENDQQ?oc=5"
   },
   {
+   "title": "현대차증권 \"NH투자증권, 안정성 속 성장 기반 확대\"",
+   "source": "컨슈머타임스",
+   "date": "12.18 08:28",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BbmxLWDdnQnUwc2JoMkEzaEFaMGJvZmpHeXJ3RGdtcWRlbE5sV0kxd3ljRGd3cVpSTkNKTEhnUlhxT2I5eDZoVExZUjBwTzA5c1FCZGJVWTFMMjQ5NXNzSkxldmtNb2xqMWc?oc=5"
+  },
+  {
+   "title": "현대차, 기술·품질 인재 대거 발탁...AI 시대에도 車 본업에 '힘'",
+   "source": "뉴스핌",
+   "date": "12.17 12:50",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YcmtRUTRBczM2am92aElUcmtfZm9Dek05SjY5N0cwMnJtYXJ1TnFsNVlDUy1fcENOeVFwaUplMHNhQVIwMnNYS3JncmJ2VGEycEF6bXdiMzJjbEpt?oc=5"
+  },
+  {
    "title": "현대차증권, ELS 100억 모집에 35억 모았다",
    "source": "한스경제",
    "date": "12.17 11:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ka3h2VjdGUVp4Q05mWXRQRGQ0T3lzN2RjMnRpbHpDUVVsb1JXRmY4QlFPQ0tWN0EyYjdpdEhTQWVXY3E3RkpFQjlhYno0QTFBVjZSbDJLNnNiZWttLTRkY1NldGlZZnpHOEQ00gFvQVVfeXFMUFVHZEtLUF9NMGR4VExoWEppOEpZdkkxNU9DNkZlNl9GSnZQUVR0WXV3RkY5NkFGaFVVbFFBWkJia1Y3VjFZblFJSTdYWDBQYXBaY3BIeDlQdWxpTDFlVXVGYmR6RkF3RUVWdm1qaHkw?oc=5"
+  },
+  {
+   "title": "현대차그룹, 임원 232명 승진·선임…R&D·품질 인재 전진 배치로 '기술 중심' 강화",
+   "source": "뉴스핌",
+   "date": "12.17 10:22",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDOXZTcGY5YjUyM0hidkRzV2I1RXNOeWxuNFR0Nk5LSEJFbVVrTDdCcmZvN1hqVW5zSlNvRDdxTDhDZndGU3o2RnZvakpQNEUzNDNkM0VvQTktSV9i?oc=5"
+  },
+  {
+   "title": "\"하이트진로, 비용 축소로 수익성 개선…목표가 2.2만원으로↑\"",
+   "source": "머니투데이",
+   "date": "12.17 08:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FaE1NeHVNT0RlMFAyOVZhaFZjMXM2M0FtWVRBQmxaLXpxaGpuZTZsYV9pMTdoVEtDbVRHSlhPa2N2WjNGU0dTY1ZDekJkcTBYcGZ6bnNXNUFHcTRZMkdWOTg4RnU4Tk5f0gFuQVVfeXFMUHZWd09TR0Uyb3lkYzdjeXlZVWRlb3NxaFZUZWI3UUpnYW83ZW9aYVk2LU5VbkdzR1pxeTh5emwwd2NWSVprc0h4YkhUMFBLcTc5ams3X25CSkxIT2xicE1QcWZNdVg5QXNEbzhzRVE?oc=5"
   },
   {
    "title": "[리포트 브리핑]한미글로벌, 'AI가 끌어올릴 마지막 수혜주' 목표가 26,000원 - 현대차증권",
@@ -575,6 +581,12 @@
    "source": "메디컬투데이",
    "date": "12.14 15:53",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MX3B5aUJWSEJHZXZ3V2JWNmFkV0JZRXV3SVF4alpvcks0UHF0Ukh4dW9PNDZKNzNFWmtLYUotMkg1bXFKdjd4VzdETDVrMjdKMXlyZEl5WkZuOTlmd2JVak9DNHQ2bTFCNktYdw?oc=5"
+  },
+  {
+   "title": "현대차증권 \"현대위아, 방산 매각 불확실성 해소…신사업 구체화가 주가 반등 열쇠\"",
+   "source": "와이드경제",
+   "date": "12.14 13:44",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOWktYTVxamY2VWpva1hYUHQwN0p5eEsxbnNoU18zUVlvaWwzMnRLSFJLUFA2RUxURU5wcGhDdVBkUFR4THVaNzF3NC1mX0pNbkFTbWNaMzIwUmVMRmZFLTZSTkNkbWY2Y3h6bg?oc=5"
   },
   {
    "title": "현대차증권, 한국소비자원 소비자중심경영 사업자 재지정",
@@ -739,6 +751,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5"
   },
   {
+   "title": "현대차증권 임직원들, 구로구 취약계층 위해 직접 빵 구워",
+   "source": "파이낸셜포스트",
+   "date": "12.11 10:45",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mcnFCWFFTUFRFS2pmRm1DSVRPZWFIZTBiX2V6TTRFYW1hOWs0OGlGWkE4MmhLR0Rwb21vX2M3YmZNdjk5aFd4RVpIdWg1QWRSRXFSeGs1cUNTaWMydVI5WlRNVV9tYzRfMjdkQVhZa25rd3BE?oc=5"
+  },
+  {
    "title": "현대차증권 임직원, 직접 구운 빵 구로구 취약계층에 전달",
    "source": "서울경제TV",
    "date": "12.11 10:44",
@@ -761,6 +779,12 @@
    "source": "뉴스핌",
    "date": "12.11 09:15",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45eHF5c2FUNDJ5dFV2SFc0QVl1VUhrSWRKcmNrZ20tdlFnX3BUNkNJN2xyZzZjS0E5MnJWdGtYaG42UmQxV05Wam42cVBuaTFoNTdpN29SX1BvSzdm?oc=5"
+  },
+  {
+   "title": "현대차證 “파마리서치, 화장품이 성장 견인… 수익성 둔화는 불가피”",
+   "source": "Chosunbiz",
+   "date": "12.11 08:34",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmpyTms3NDd0eFJ4dkxweEhOTlNxYWNUdFZhaFhaZV85S19WaGR5Z2RfLUo4dkVVQmRFeENXalF6MGxBaDZYWWRXRnlBdWlRQThXUHRVQ2dvTDdmYW9sWFh5bFEzbXVTOFhhZkxTTWVHOGw4aVZuVlp4QmNpRzNjOXg5cEF6UGhI0gGcAUFVX3lxTE1HczRkWVV3UlNTcWE4a1FlUENYUDRKNFdhMURUeFlmZm9fR1poR012bVgxUkNoY3lJSndwM0JtdGFoSEw0S3lBQnM5V3g0NUE5OHJqTWxIQ3BqQWpzOHpPR2RNc3V2VVROemdfTUpHSlgyTjZucXlMcG1idG9PYTVQNF9IazVzMWhyazFYVE9DR3hUTmJvSGhuV0JzdA?oc=5"
   },
   {
    "title": "현대모비스 이어 현대차까지…계열사 의존도 87% 현대차증권, '안방 수성' 시험대",
@@ -817,6 +841,12 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SU09VRnJtZi1kbkdBR3A0NEZ3akJLaTBja3pNM0ZTWUprSTJBSHJ6V3o4MFJNZVZzX0Z1ZXNrVVUtbklkTWJpck52UzlfMi1UOVHSAVNBVV95cUxNOW9qVzc0WGwxLThfNDB5YnhzVkdKOHZwS1c3Wko3U2ZPRnhDdmJNUDlEZmNsOUpjb3B2NXB3MWstRjBlUHlXUjJlZmZ0LXZvd2QzYw?oc=5"
   },
   {
+   "title": "[리포트 브리핑]KT, '해저케이블 사업 점검: 기회와 과제가 공존' Not Rated - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.09 08:47",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CV3dDTTBCN3BkUUdhOGdMUnZhMF92b0VCWC1CTFRELW1zLXZZZ0FSWGZ6M00wYTY5WUxmTjRkbTRBenNDd0VXUGJFWFBfNmxReFV4dnZPVkIyZ2ZD?oc=5"
+  },
+  {
    "title": "현대차증권 운용 '국민안전산업펀드' 105억원 첫 결성..현대건설 출자",
    "source": "브레이크뉴스",
    "date": "12.08 17:00",
@@ -841,7 +871,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 04:49",
+ "hmc_updated": "2026-12-21 06:03",
  "hmc_days": 14,
- "updated": "2026-12-21 04:49"
+ "updated": "2026-12-21 06:03"
 }
