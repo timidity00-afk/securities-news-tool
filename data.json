@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "금감원, MTS 추종매매 제동…MTS 내부통제 지침 손본다",
+   "source": "글로벌이코노믹",
+   "date": "12.21 08:31",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV01kVU9MLWJLUDM0bjBYNUVyenRQdTlPbWk4ZUoxVW9xY0c2djE3clc2M3o3QmV3SHdrREJrNzRGUnp1S2U4SzhIQ0kxdXpCWDAxMDZZNG8xSUx5am9taUJZT1JZMEpQZ1cxT3dTLTdESEwyOWFndEYyc0thN3dhQWQyaE8?oc=5"
+  },
+  {
+   "title": "상장 전부터 성장기업 잡는다..공모 한파에도 증권사 IB 조직 확대",
+   "source": "한국정경신문",
+   "date": "12.21 08:31",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fRTEyQ2xvSFZKYVRQYTVGUUEwMnBLNjViaUZIaWg3aU5Yd0EzLXhxSWNhZndON214ZHh1SHZUdzdicUFxMkRZckRBT1lXREI5M3c?oc=5"
+  },
+  {
    "title": "10대 증권사 교육세 5200억, 14배 폭증…메리츠증권 983억 1위, NH·미래에셋 순",
    "source": "소비자가 만드는 신문",
    "date": "12.21 06:10",
@@ -19,6 +31,12 @@
    "source": "PRESS9",
    "date": "12.21 06:00",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta0t0X1E3bjJiZXBnYVJ1RlRWcC1CcTgtMWlRVVd1djdpVjlKcTByRlRfaTR0d1NtcWJhX3B5OXhBRFp5YUVENVJmbFppWW9Ka0huZVk0ZjhkS0VfR0xRV1RMSm1VZw?oc=5"
+  },
+  {
+   "title": "박현주 반도체 고점론은 착각…미래에셋, 내일 日증권사 인수 발표",
+   "source": "SBS Biz",
+   "date": "12.21 05:28",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YNHVrQjltdzlKb2dSZUpXQ2lBeTVSY0hBQjJkLV9kNHljT1RkUTBLamQwbm8zR3RucFg2SExVcGRneFNEdlRvNlpndFVrbVdMTmpGMjdiMnhReGEzZXhjOWFvckF2czFIRnFpTVNnWjVVeDN2SDZMRVJrbE_SAVhBVV95cUxPdjU2R1V2Yzhuc21rOG5vSkczaG1EemFDQk1DRnJhYi1WTzhYdFN6eVBYWXRzQlRQTF9LN1hIVnFWOE43Q1V4OUhTZnBRbG9vS1VET2Z6MUVB?oc=5"
   },
   {
    "title": "증권사 리포트 4건 중 1건 ‘중소형주’로 [서울신문 보도 그 후]",
@@ -49,12 +67,6 @@
    "source": "핀포인트뉴스",
    "date": "12.21 00:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxWmxiSS1wN2t2R0JGSkdzd2tNRlFLaE5IQUdLWU94ak03VTZHelJCZ1NMVXEwQU80NVZ2MUgzempnNlUwY2JHQTlnTGlTQWRlZEdHbW9Fd0FVQl9sZzhGYVlhQjdQUlA5WVpVMC1QWlpqYWvSAXdBVV95cUxPYi1pbnZ3dVNoUHhnelAwQ1NXRE1TRVYtWm4zcVNnY3FmZnQ3SVUzZWZpcU03U2FGbWJWeEtSdWIxb2FjeEdCYmxBN29CT3RoQndvZVl6RlhNdEJmZ21uV0gtN1BWQmdkbkpubU8wcktDWVdMYVZnOA?oc=5"
-  },
-  {
-   "title": "금감원, 증권사 MTS '따라 사기' 제동...AI 추천·커뮤니티 관리 강화",
-   "source": "디지털투데이",
-   "date": "12.20 20:14",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HNWdXcGsyWTI3ZXRBUVp6S2c1YWo2cDV1NXFwNUJTNGVwY0pENGdFUlJNa25DRlpKTUZYWS03WmQ3dGR1b25zZFBydjVROWlXSlUtYW03UTNpeUVvWGQ3NGV3YzZQM0JEaTgzOG1naVhycWc?oc=5"
   },
   {
    "title": "증권사 MTS 추종매매 막는다…AI 리포트 검증 강화",
@@ -355,17 +367,17 @@
    "source": "토요경제",
    "date": "12.19 10:06",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SSjVmTEJJTFFvUHNEQm5ic2NrTWx2b3Jpb2lKcFpJSmp1aGFVaWJCWklvc1AxUTRFc0xfdUwzdzlUWnNMNE5LUzRZcG9rTHctaWRGcTVYdnhIaTZUVDlWc9IBb0FVX3lxTE5HMnlnWG44M0QyM3BpOHlPNGpVaEkzY3RiejNkdmVMNjItX3BKS3V0Vm1ucDdvRXBlbnU1M3dtS3NIQzJ6Y2JGem1QZ0NsSUN5YXNGN25QanQzUGhkcW9ZWDd1bEFFTXpWZ1c2dXNRZw?oc=5"
-  },
-  {
-   "title": "연금부터 장외채권까지···중소형 증권사 리테일 공략 '속도'",
-   "source": "뉴스웨이",
-   "date": "12.19 08:12",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02djlLck5sRW9qRTBJREF5ejNDNzNNVkFYQ1JxTExsczVldGdYeFRLSS1WV3dYYy1pakRHRGd3a1FkOGZ0MEJuNjdqb3JKR0o3b1NKaW9fanZEQXRsaDliNlV1VDlyXzl5ZGc?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 07:56",
+ "industry_updated": "2026-12-21 08:49",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "\"LG생활건강, 단기간 내 수익 개선 제한적일 듯\"-현대차",
+   "source": "머니투데이",
+   "date": "12.21 08:40",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TY1ZoTzJrMGlEMXl3MGQ3bHpwNDhkMFhidGkwUXZtdWxwbmRtNE9BOXdyVWZOaUFkZVRJSUI4VzdFa1BlQkMyMnBDc0lnSlJRZjgzMEhxS0JfZG41YnBFc3dEbEFieENt0gFuQVVfeXFMTkNJVk9IZGVIS3UtNzNVQUtEWW1ycU92MTc2bnNtTDFvMXU2QmJTbXNjV2xOaEFkQ3VLU29wZlZkTW9NTlpEVzd0RkVOZ0pnR2pCdVlFWk9YTGlnaEU2c0JDMTdlSDRDSFl2NkpzbHc?oc=5"
+  },
   {
    "title": "현대차증권, 연말 인증샷 이벤트…발달장애인 예술가 작품 굿즈 증정",
    "source": "FETV",
@@ -499,12 +511,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ka3h2VjdGUVp4Q05mWXRQRGQ0T3lzN2RjMnRpbHpDUVVsb1JXRmY4QlFPQ0tWN0EyYjdpdEhTQWVXY3E3RkpFQjlhYno0QTFBVjZSbDJLNnNiZWttLTRkY1NldGlZZnpHOEQ00gFvQVVfeXFMUFVHZEtLUF9NMGR4VExoWEppOEpZdkkxNU9DNkZlNl9GSnZQUVR0WXV3RkY5NkFGaFVVbFFBWkJia1Y3VjFZblFJSTdYWDBQYXBaY3BIeDlQdWxpTDFlVXVGYmR6RkF3RUVWdm1qaHkw?oc=5"
   },
   {
-   "title": "하이트진로, 비용 부담 완화에 수익성 개선 기대…목표가↑-현대차",
-   "source": "인포스탁데일리",
-   "date": "12.17 10:54",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTEtjMFZLQmRSTXdHNDNSZ3ZHVExFNVNxX21uck1iYk11TmhYUHdwT3RMeFNDODREeXlRMGFuNjBTNlZfa2JKZ2hoV0RNclluYk5JTmhQdV9KSm1mYWpZdmdTbGY1OV9NWmYzaTM3WUJwek9hT0E?oc=5"
-  },
-  {
    "title": "현대차그룹, 임원 232명 승진·선임…R&D·품질 인재 전진 배치로 '기술 중심' 강화",
    "source": "뉴스핌",
    "date": "12.17 10:22",
@@ -581,12 +587,6 @@
    "source": "스마트투데이",
    "date": "12.14 16:46",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ETVJ1YlZCZ2dpTk10bzRha0VyRjBrQVhXZ201dXhXempOWHNnT1JiMW5vLXFuN3lHTXBYUDRDVTNZWUg2T3hTVTlNWDNscnhoS2RnM1pNUEFCQ3h0ZVZr?oc=5"
-  },
-  {
-   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
-   "source": "뉴스투데이",
-   "date": "12.14 16:25",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQUVlVlRreU5sNFJiR1EyVmlRdi1CeEp6Zm01RU9jTGdwallrNTZDemM4U3d6Vm96b2ZpUlBYNnZDbEtkRVU0UGRCWXpIMU8wYWNHbXBUcE5sMkE?oc=5"
   },
   {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
@@ -883,7 +883,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 07:56",
+ "hmc_updated": "2026-12-21 08:49",
  "hmc_days": 14,
- "updated": "2026-12-21 07:56"
+ "updated": "2026-12-21 08:49"
 }
