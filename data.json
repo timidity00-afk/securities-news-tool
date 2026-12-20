@@ -99,12 +99,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LemlYQ1VDWk5sT3lNOGdmQTlUTGQyZFR1MzB5RmFTLWp6OGZHMGVZa2RRdkpsdkx6bVRWMWxTVEd5a0lWdlNtYTdRNWFQaGVmakk0bm5iOG4xUXlCbk5MWUZMX3dfNHNhVDc1cjlkWXo0eTUyeGc?oc=5"
   },
   {
-   "title": "증권사 MTS 추종매매 유도 방지 가이드라인",
-   "source": "머니터링",
-   "date": "12.20 14:57",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wa0FnWVBhVDZuSDMyeWxXY3ZTNnNjTHBMQThWeVo3R1RrOHA3T051dVJFVkFOYURrTEtQYjdZS0VCN09sZklfSUxmWDhRQQ?oc=5"
-  },
-  {
    "title": "금감원, 증권사 ‘포모’ 자극 막는다… 다른 투자자 매매 정보 공개에 ‘시차’",
    "source": "KBS 뉴스",
    "date": "12.20 14:09",
@@ -115,6 +109,12 @@
    "source": "직썰",
    "date": "12.20 13:56",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15VUp0Tk5jeDhqM0ZZT0RST2FZcmxoZjZheTdQYlZMcEZ0R1RvamQ4bDJneTQySzVsM0JPcmVXaUtPbFVXNTlWSW53UllRM0F3c1g0XzRMNGFlbmlHTDZzUi1FTG5feTRr0gFsQVVfeXFMTWo4X0FnTmVsSHNNVHNNeUVpQU5Da0lyclhHdE94eUs2ZjMxNmhBckl3UVpBS3BKdzl3Q3VoaTVjOE9GaEJ1ZHhjWTlUWE5oT19pNWtvWDVwOWRMWjJXc1puNHpUU2MyY1NxQTFy?oc=5"
+  },
+  {
+   "title": "금감원, 증권사 ‘포모’ 행위 제동…타인 매매정보 ‘장 마감 후’ 공개",
+   "source": "SR타임스",
+   "date": "12.20 13:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0X2tHeDBmb016aVNNNFMzX0ZSMFZqQ0g1N1JscTl4TXVwNl9YQmxBTVh2MmdLRWduTXBYd3ZyOERDY0tPWkVHNlpKRDFNZnZJNjd3WVViYlUzUXZNel9PY2RZaG5VY3Qx0gFrQVVfeXFMTjYxQzZRR1VXdHp2QUg1TGlsQWVlTGtzNXprbXB5eGNYZEtLS0VwTGsyV19wUTl0eW5zck1IUkRlbTdyNUhiWEJqdHFVZTZDWDJwZGFMakpUaGRXbDB6N3h6a09xNklzdzNoWHc?oc=5"
   },
   {
    "title": "“나만 놓칠라” 포모 자극 제동…증권사 ‘추종 매매’ 막는다",
@@ -321,6 +321,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   },
   {
+   "title": "美 SEC, 21년 만에 주문보호규칙 폐지…국내 증권사도 주문집행 경쟁",
+   "source": "토요경제",
+   "date": "12.19 10:06",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SSjVmTEJJTFFvUHNEQm5ic2NrTWx2b3Jpb2lKcFpJSmp1aGFVaWJCWklvc1AxUTRFc0xfdUwzdzlUWnNMNE5LUzRZcG9rTHctaWRGcTVYdnhIaTZUVDlWc9IBb0FVX3lxTE5HMnlnWG44M0QyM3BpOHlPNGpVaEkzY3RiejNkdmVMNjItX3BKS3V0Vm1ucDdvRXBlbnU1M3dtS3NIQzJ6Y2JGem1QZ0NsSUN5YXNGN25QanQzUGhkcW9ZWDd1bEFFTXpWZ1c2dXNRZw?oc=5"
+  },
+  {
    "title": "연금부터 장외채권까지···중소형 증권사 리테일 공략 '속도'",
    "source": "뉴스웨이",
    "date": "12.19 08:12",
@@ -339,7 +345,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMDJ1ZFJFOWVsaGdQbzU0ZTFaUHlDY29Hcm04UlpnQ1hZeVdtcEtvM2pJYkc1LVNTZ2lmNVlMS1ZwdTZYbHJYZHZHQUdOUlRabFdweHZ2dE9peHF5b3hZN0o2NUhzOVBwdklpYnp30gFyQVVfeXFMT0J5Q1NPdThET1FrUFIwRWplSHFJVENnOExpUXpPVXhhWFNEUEl2VEktSFJXaWtSVDNqaHgwTWVsRHpuR2pEa0VTWVlXX3pXVjY1MGhXTHFzSlF0TnVkajBSTGdnYVZSSjNCOEtrQ25nam1R?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 02:04",
+ "industry_updated": "2026-12-21 02:57",
  "industry_days": 2,
  "hmc": [
   {
@@ -443,6 +449,12 @@
    "source": "뉴스핌",
    "date": "12.18 10:13",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRMnRFMUo4WkZJQWJLcDdoYnlUUVRrTjA1clZBV3FRZ1RqSXl6Q1RlRjZDeTY3N0FCbTVkTnA1NC1Hd0lDb3pjMHF4blZIMDFlY0lGRV9VeC1URnlp?oc=5"
+  },
+  {
+   "title": "[리포트 브리핑]한솔케미칼, '환율 영향보다 물량 증가에 주목' 목표가 325,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.18 10:13",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pV0ZERXVLYXFtS0dpWTdNVENJLWtCTEZSU3hOYmpjY2l6aXBOWTdKVElfSURpMTRYaDExNXJ1ZzRuTlJEQmtLWHF4Z3E1Vi1HRXQ5YTJqZFVMMnBp?oc=5"
   },
   {
    "title": "[리포트 브리핑]KG스틸, '철강 부문 완만한 실적 개선 예상' 목표가 6,200원 - 현대차증권",
@@ -563,12 +575,6 @@
    "source": "팍스경제TV",
    "date": "12.14 16:31",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQWNRSWZVbmQwZ19aVEg3ZEVfaHNfUzVLQjRtMks3S190LUlZM1h0MHRNREFaZXhINDB0cDZsXzBpQVAzYi1nXy1LdVVLTDdydjNXNlV2NzZJUWdXeW5nMnN6OEQyaXc?oc=5"
-  },
-  {
-   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
-   "source": "뉴스투데이",
-   "date": "12.14 16:25",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQUVlVlRreU5sNFJiR1EyVmlRdi1CeEp6Zm01RU9jTGdwallrNTZDemM4U3d6Vm96b2ZpUlBYNnZDbEtkRVU0UGRCWXpIMU8wYWNHbXBUcE5sMkE?oc=5"
   },
   {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
@@ -727,6 +733,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5"
   },
   {
+   "title": "현대차증권 임직원들, 구로구 취약계층 위해 직접 빵 구워",
+   "source": "파이낸셜포스트",
+   "date": "12.11 10:45",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mcnFCWFFTUFRFS2pmRm1DSVRPZWFIZTBiX2V6TTRFYW1hOWs0OGlGWkE4MmhLR0Rwb21vX2M3YmZNdjk5aFd4RVpIdWg1QWRSRXFSeGs1cUNTaWMydVI5WlRNVV9tYzRfMjdkQVhZa25rd3BE?oc=5"
+  },
+  {
    "title": "현대차증권 임직원, 직접 구운 빵 구로구 취약계층에 전달",
    "source": "서울경제TV",
    "date": "12.11 10:44",
@@ -835,7 +847,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 02:04",
+ "hmc_updated": "2026-12-21 02:57",
  "hmc_days": 14,
- "updated": "2026-12-21 02:04"
+ "updated": "2026-12-21 02:57"
 }
