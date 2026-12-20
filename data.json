@@ -3,16 +3,58 @@
  "sample": false,
  "industry": [
   {
+   "title": "금감원, 증권사 포모 자극 막는다…추종매매, 리딩방 유도 모니터링",
+   "source": "아주경제",
+   "date": "12.20 15:10",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52azF4VTFhYUVXLXVjNDloM0hYMFFMcS1GcEpJb2p4dHczbGlEeXdkazlWV2JyZXkzVmYwTHpTbnA5bGdkWUd1OXV1RmdWX2VGZy12Q080YzVYQdIBWEFVX3lxTE1ldmJZaWRvbGdHZVFES1RzTnVIbVg2NnpZQVN4ZzNBU0JQaDAyXzdNbUh2Z3hRT0pxRkdnNmdCaUY4YVBrdGtPRWdITTc5dXM2U3gxZ3FNVWg?oc=5"
+  },
+  {
+   "title": "‘수익률 상위 투자자 따라 사기’ 제동…금감원, 증권사 MTS 관리 강화",
+   "source": "메트로신문",
+   "date": "12.20 15:08",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YbHZ4YVNLQldDNmxCQzZpN3JsUE5UVkw5ME05NjBqZ3QzRkhNcHY3bFBSVHBldTI3VWprMWc4SzhXX0gtcExjSW16MTJ2UXZRRW4wOERHekF4YUNwZnF6SQ?oc=5"
+  },
+  {
+   "title": "증권사 MTS도 '투자 부추기기' 제동..남의 매매정보 장 마감 후 공개",
+   "source": "한국정경신문",
+   "date": "12.20 15:01",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yRjg1d1Y3UkwzclNCVVBhUWlnS1ZXY0xjQzJPSWN0UHZmVVZmQlZJOEFiU05oUWVaM0Z3VDFvZEdUczhiSXM3bzZfX1FwZ3lLZFE?oc=5"
+  },
+  {
    "title": "'주식 고수 따라 사기' 막는다…금감원, 증권사 MTS 실시간 매매 공개 '제동'",
    "source": "프라임경제",
    "date": "12.20 14:16",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13LWdyOG1OMWtmbFdicGpCb21nRUNTOXlVNENRTzh3SDNlTXlPd2RhcE5aYmw5OTM2b3BCWHBvVVh3LWtpeU55c0FEbTNXMGR2ZkxlNzd1YVc2YkFvbTNoclZYcFVielo5YXFqdg?oc=5"
   },
   {
+   "title": "금감원, 증권사 ‘포모’ 자극 막는다… 다른 투자자 매매 정보 공개에 ‘시차’",
+   "source": "KBS 뉴스",
+   "date": "12.20 14:09",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BT01UR1RsdXZzT0RyaFpMZDQzRmljNnNRQjN6ZUdOTmI0R3BRS3RzNnRXbXZReWhuRTNOZ3hmVkN5RDhUYlM1dzhra1czNkxHeFFUZ1NwYmdIZzg?oc=5"
+  },
+  {
+   "title": "금감원, 증권사 ‘포모’ 투자 유도 방지···타인 매매 정보 공개 시차 둔다",
+   "source": "직썰",
+   "date": "12.20 13:56",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15VUp0Tk5jeDhqM0ZZT0RST2FZcmxoZjZheTdQYlZMcEZ0R1RvamQ4bDJneTQySzVsM0JPcmVXaUtPbFVXNTlWSW53UllRM0F3c1g0XzRMNGFlbmlHTDZzUi1FTG5feTRr0gFsQVVfeXFMTWo4X0FnTmVsSHNNVHNNeUVpQU5Da0lyclhHdE94eUs2ZjMxNmhBckl3UVpBS3BKdzl3Q3VoaTVjOE9GaEJ1ZHhjWTlUWE5oT19pNWtvWDVwOWRMWjJXc1puNHpUU2MyY1NxQTFy?oc=5"
+  },
+  {
    "title": "“나만 놓칠라” 포모 자극 제동…증권사 ‘추종 매매’ 막는다",
    "source": "이코노미스트",
    "date": "12.20 13:49",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uYzRqcHBLZWdPdGNoRkpOdFYwd045bDVvZ21YUC1nZDhJWWdwcGQ3cFk3YnFaaGhhcVhvdFlQTm9ZaHgyUW1wMWlveVlYWDVoUkt5MVJCczQ5Y3ZXYkxfdHBn?oc=5"
+  },
+  {
+   "title": "증권사 앱 새 기능, 출시 전 추종매매 위험 검토…금감원 기준 마련",
+   "source": "라온신문",
+   "date": "12.20 13:47",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LbWhQUDg3R2ZvS09LQ0hlaGhmQjJHUFg1NDJic2FFcmMyWFpjM1UyTmxmeVE4dW5sNmQ5N080ZUQzTG1PV3JrZnA2bXNRNHluVE5keDZiVGl4TmRoR0FrWA?oc=5"
+  },
+  {
+   "title": "[단독] 증권사 직원에 \"주식용 에그 있다더라\"…김건희 ‘조작 가담’ 의혹",
+   "source": "JTBC",
+   "date": "12.20 13:24",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aQVNxXzFCZ1dJNmM5Tkw3Q0NlTUg0MzZ4dU1rbUJMTFBjRFpLa1dPVENpaFZ0UTBuSHEzS0oxY1Q5MVZqSzd6SGpwcXhXX3FnSEt0MXNPUGJDQlQzUjFza01XSVJsSVBLeEI1ODUtYjI5aFlpT21IYWRMWQ?oc=5"
   },
   {
    "title": "금감원, 증권앱 추종매매 차단 나선다",
@@ -36,7 +78,7 @@
    "title": "“다른 사람 주식 거래내역 바로 못 본다”…증권사 앱 관리 강화",
    "source": "디지털데일리",
    "date": "12.20 12:38",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93Vlc1REhuSHRoX0luM2NQQXBSMUMxZ2JIMDZWampqWHhfSmlia0M4WHUyckg5bWJua3FGdkJBZFJnUmxIRTM5OGpYNnQwVGtQa0lwSmZHcjNtblJ4cXZnSTBB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VRVZnVVhBeVhWUnZva3NHdHhLQ0huOVZNdDd5d2dteVdOTEFodFNEelpoeDFPRUpzZjVJWklLMnlyQ3d6OVBoZWFHcV8wSnJ2SG5Nb0VJTnJJQmpFX0FTNWR2Q3A?oc=5"
   },
   {
    "title": "금감원 “증권사 커뮤니티에 ‘추종매매 유의사항’ 표시해야”",
@@ -64,9 +106,9 @@
   },
   {
    "title": "\"주식 고수 이 종목 샀다\"…금감원, MTS 추종매매 제동",
-   "source": "이데일리",
+   "source": "마켓인",
    "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGlSQ2xNS1lZcGg1aWx2UEMtSVE2OTNRWWZRMUVGYXFVZk9Rbk9KQ3lFV3NMdTJTTE5jbzdyWFVvM3lpbHozSXN6RHE0dlhneHpfR2x4a3BsUzBSWndBUjA1cVMyREZjNVVhS0ItYWkxYmxqaHlYWnk2Nmc0UVZiYw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGaERnZ1hLekJHcGRtZ3dkM3pTY2lHZl9TNG1haVhZaTY2cjJCV2pzeFppS1ZSN3FfQVVWQlRObkJ6dlY0NEEyaklRdDhGbVN0LWZaaDIzd0xWOUdmenBmc21PWURMejZWbFRQNkV5VDlrYnM?oc=5"
   },
   {
    "title": "증권사 MTS서 '추종매매 유도' 안 된다…금감원, 가이드라인 마련",
@@ -121,12 +163,6 @@
    "source": "파이낸셜뉴스",
    "date": "12.20 12:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jSnFBRTRoYjg4TnA4U3dCUkxqUWxUZlR3ZTRLODVtMmpKSl85NHJyY2VjWDZJZnF5YU9ObEZGWGxqb2ZBOGVpTVpZMW9tUXRCQURMSjBoVG1lZw?oc=5"
-  },
-  {
-   "title": "[단독] 증권사 직원에 \"주식용 에그 있다더라\"…김건희 ‘조작 가담’ 의혹",
-   "source": "JTBC",
-   "date": "12.20 11:23",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsclRyQ1M3M3J4NGJlYUl5b3dkMzQ2NmE4R3J2S3JaTFBqME1hLS11djBPeWYwRlBpdFA0VEdkcmQtN1hSVGdVRUZ6Uzh5dkdPdE9OSlp0N0RjRlNNTThocmZuS1JXNjhJclBLUnJYenJKOEE1M09MdHhVYw?oc=5"
   },
   {
    "title": "새해부터 전 증권사 ‘신(新)유동성 규제’ 시행…중소형사 조달·PF 영업 비상",
@@ -289,39 +325,9 @@
    "source": "시사오늘",
    "date": "12.18 16:10",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LVk9pUnB4U2RWcGVNUk1RUVhIRWNub0pDaXp3eG56a3pYcmcwUjdzY2taZXRfbFQ2b0pNbE5vZkpsbGpsbExFcU8wd1dVYUxFX2ExUVdURGN4OHdXRWNzRklVdTI3Q0EyamxB?oc=5"
-  },
-  {
-   "title": "예탁금 줄어도 빚투는 반등…삼전닉스 신용거래 빗장 푸는 증권사",
-   "source": "파이낸셜투데이",
-   "date": "12.18 15:59",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LdzgxQVJPdkxaWEVYeU90Y1N2V3hsYjBwcWd5d0thRjZtVUJKdXduRVdEUm1pakdSWFdEMUZscVNhMnNRdTU0dEFoSnVXdnRTU3g5NHhhVnlyRWZDN1Z0cGVGU2xFem5SLWfSAW5BVV95cUxPcllzUlVSUDZWMktFZjgwN05UZUZaanZRbUs2WmZDYXV5SXVlV2ExcEMxN3A2OUNOMG5Fd2VMRHdZcHlJeG9VM25jOFZBTldOSENUNWdUYnJOOGJnZFRMc01aUXpDVnRISlM2Z0Y5Zw?oc=5"
-  },
-  {
-   "title": "“똑같이 샀는데 세금은 두 배?”…증권사가 가른 서학개미의 연말 절세",
-   "source": "팝콘뉴스",
-   "date": "12.18 15:59",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KdTdxUm9pMjNZclV0X0RuR3hrNjhudEZVLUlmZ2FBcldhalZZRXpMdENVcDhTbmxlSms4SFBlTHZXa1ZOaXMyU0pGOHF3RTdmVy1QZndEeng1czZfd01TYS1ZTVZSUXNuNXJLU0ln0gFyQVVfeXFMT2U2aTJOUUtqQi1CVW9wUk5YVHBFQS1HZW01OWVlRmdWc181NzBEZC1Ka1lLM21odC1zUGphZUZDX0x2WnBCRFdGTWRWQ003cFVHVzIwQWVmMkZwZllZTnhzUnZweXhhcC1EdDlldjVzQWFR?oc=5"
-  },
-  {
-   "title": "모험자본 늘리라더니…유동성 규제 강화하는 금융당국",
-   "source": "리버티코리아포스트",
-   "date": "12.18 15:51",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQZzd5QlM3dzh4ZWY1NlVEbTRBYXVCdzA4WU01Z29YdmJiNXIxYlRCbkRpTlpNME1iYkQxQWlMSW16eE5zUWVDYTdRQmFNdkl6T2pZVGZaUmpXemF3S1hKMExRdEzSAWdBVV95cUxNRWRVUnY5UXRsM0l4YzZaUGk2YkRGNl9hVVNrUGpYWE81aWF0blhqTkxMR3pqV3hqbnFXWU5BVzRxbEQ4ZFI5cWVMVVE2eUVicU1PbDVPd09HczhrZFVKUGRURU9KTVU0?oc=5"
-  },
-  {
-   "title": "미래에셋증권, 퇴직연금 49.9조··· ETF 확대 속 개인 운용시장 선두",
-   "source": "그린포스트코리아",
-   "date": "12.18 15:39",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAza3ZPeVNPakNfWmpIWHItcmIxcnRnX3ZJUnZHeEFWY3hxZ0Z2SnhaMVg5ZE1fdFdybmc5eC1YU0Q0Q2VvV3FDT0liNWlGazNoMEJNSjVyYVdBLTVvWnVCdjRqQU9idlZLOXhtaTk1S1Q0R3IwaFHSAXpBVV95cUxNUVJtalRIdUJhR2psRWxqZXlDQmJmLVpncTh0akZTbV8wOUtUdnNfbWlJQy13dFA3bTQwa2M0UU1UNk9TVkVUTU9LZ2R6R3BSbnIxaU12dHpEMUV1ZlByTk03VzRoRmFXd1h0ckNoS01WU0pSQnk4eXVBQQ?oc=5"
-  },
-  {
-   "title": "중소형주 리포트 의무화 앞둔 증권사…인력은 그대로, 부담은 가중",
-   "source": "뉴스핌",
-   "date": "12.18 15:24",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRVm1xVDFBV2dQWnBqRzhxYzB2UDJRdkhvX2k5dVlrMjVHZHpZeDdteHIwdkY0MTR6U3BoY3E5SXBucE8tbHZEMDlhUDE5TGNOYU5NbUItc0p1Qmtu?oc=5"
   }
  ],
- "industry_updated": "2026-12-20 14:47",
+ "industry_updated": "2026-12-20 16:05",
  "industry_days": 2,
  "hmc": [
   {
@@ -425,12 +431,6 @@
    "source": "뉴스핌",
    "date": "12.18 10:13",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRMnRFMUo4WkZJQWJLcDdoYnlUUVRrTjA1clZBV3FRZ1RqSXl6Q1RlRjZDeTY3N0FCbTVkTnA1NC1Hd0lDb3pjMHF4blZIMDFlY0lGRV9VeC1URnlp?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]한솔케미칼, '환율 영향보다 물량 증가에 주목' 목표가 325,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.18 10:13",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pV0ZERXVLYXFtS0dpWTdNVENJLWtCTEZSU3hOYmpjY2l6aXBOWTdKVElfSURpMTRYaDExNXJ1ZzRuTlJEQmtLWHF4Z3E1Vi1HRXQ5YTJqZFVMMnBp?oc=5"
   },
   {
    "title": "[리포트 브리핑]KG스틸, '철강 부문 완만한 실적 개선 예상' 목표가 6,200원 - 현대차증권",
@@ -553,6 +553,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQWNRSWZVbmQwZ19aVEg3ZEVfaHNfUzVLQjRtMks3S190LUlZM1h0MHRNREFaZXhINDB0cDZsXzBpQVAzYi1nXy1LdVVLTDdydjNXNlV2NzZJUWdXeW5nMnN6OEQyaXc?oc=5"
   },
   {
+   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
+   "source": "뉴스투데이",
+   "date": "12.14 16:25",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4MWNwV0U2cDNlb0kxT3NsOWRuTWRFRkV4ay1NTWY2NGtKSFNSYXZCeUV3Tzl5YmVmWTlhVXVHa3N1RHlZVnliR2ZDOVZRbW92amFLSzNCaDJXM2k3VHc?oc=5"
+  },
+  {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
    "source": "메디컬투데이",
    "date": "12.14 15:53",
@@ -623,12 +629,6 @@
    "source": "머니투데이",
    "date": "12.14 09:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QnAzNUpJdldybUhwemJkdjJGRHp0TFJhZ05ORGhsSVpjclZaa2IyWVhwYUFHM3pLZ3hfYWtBRkRRdDdTdWR1Yk1fRkhLZHZpZUxGSXZOeFhDS1pxVy1YcDJkWWd3MVdO0gFuQVVfeXFMUHdOWFpxZlMzY2FWZ1FfVGlwTzVWWng2bTk1SHJwUTBJTDBuY3NwX1JvTDRVdERQbERjNjZZdEZVdHo5RUVGZlpjcUZYSjI3T0MzUHpaSHlGVzBlMVZTUE9sT1NmQWtiRWo5aHNqS1E?oc=5"
-  },
-  {
-   "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
-   "source": "매일경제 마켓",
-   "date": "12.13 17:27",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zUncwQXJKN0ptSmcyYXZUTVNMSEZ4bFpyNGxCeUFUZU1XZDgwdGtqcWlXZ0pOenotc2pTN3p2dE5RcVUwMk5oUFRkTWZkdkJvMlE?oc=5"
   },
   {
    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사…연말 따뜻한 나눔 실천",
@@ -817,7 +817,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
   }
  ],
- "hmc_updated": "2026-12-20 14:47",
+ "hmc_updated": "2026-12-20 16:05",
  "hmc_days": 14,
- "updated": "2026-12-20 14:47"
+ "updated": "2026-12-20 16:05"
 }
