@@ -3,10 +3,22 @@
  "sample": false,
  "industry": [
   {
+   "title": "17년 만에 민간 출신 거래소 이사장 나올까",
+   "source": "매일경제 마켓",
+   "date": "12.20 16:54",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xSjM3QzVNcUhybmJHM1gwcWhkTndaN1dSdWNEQjFmS1pjZlJ1STNhTFROdEMtc0cwSXk5d1JXZDJMcmFSTENhRU5EUjJqUU1JSmc?oc=5"
+  },
+  {
    "title": "추종매매 방지…금감원, 증권사 디지털 플랫폼 가이드라인 마련",
    "source": "세계비즈",
    "date": "12.20 16:26",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ibWp0M01LZjBnaGJhNEFDdjVpR2JaUEFtLWlXN05XRC12V1dLNHludllpMHZWaERCcTFXWHZMVVhpM3dJVjRGcUJqeHpfWWJOOU1GdHJTSDd3d241?oc=5"
+  },
+  {
+   "title": "증권사 앱 ‘따라하기 매매’ 제동…거래정보 공개 시점 늦춘다",
+   "source": "재경일보",
+   "date": "12.20 15:57",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2U0xCVllIbnFfejdWQTFxbUllRlI0V21iVTJIQXRqX0VyTVJ2Q1pjNGdmUHBzRWU3ekEwR25ZaFJLNHYxd2J4SVl2VQ?oc=5"
   },
   {
    "title": "금감원, 증권사 포모 자극 막는다…추종매매, 리딩방 유도 모니터링",
@@ -31,6 +43,12 @@
    "source": "한국정경신문",
    "date": "12.20 15:01",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yRjg1d1Y3UkwzclNCVVBhUWlnS1ZXY0xjQzJPSWN0UHZmVVZmQlZJOEFiU05oUWVaM0Z3VDFvZEdUczhiSXM3bzZfX1FwZ3lLZFE?oc=5"
+  },
+  {
+   "title": "금감원, 증권사 '포모' 자극에 제동‥추종매매 방지",
+   "source": "MBC 뉴스",
+   "date": "12.20 14:58",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LemlYQ1VDWk5sT3lNOGdmQTlUTGQyZFR1MzB5RmFTLWp6OGZHMGVZa2RRdkpsdkx6bVRWMWxTVEd5a0lWdlNtYTdRNWFQaGVmakk0bm5iOG4xUXlCbk5MWUZMX3dfNHNhVDc1cjlkWXo0eTUyeGfSAXZBVV95cUxQME9sdktqZnRTcHFNQVZ6bkZVN3luNldiR1pqYkw0ZGhlTW1FallOeE1zckN3Ymdpc3dpbGJJZ0psdlpicFdERW90TWtWMm5Xbjkyam1ncXRyV29lcVFUVWVnZG92NDl4eUdLdnRkNkxtbWV4LVFn?oc=5"
   },
   {
    "title": "'주식 고수 따라 사기' 막는다…금감원, 증권사 MTS 실시간 매매 공개 '제동'",
@@ -109,12 +127,6 @@
    "source": "Chosunbiz",
    "date": "12.20 12:01",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2RtR0daSUxCeHhIb0VPMFd3TjZUVDJnZTlDQ1lOOVRKaWYzMjJDcXNhOGJKODN3cjlJZVNhbUFkc1lKYk9OUFFUdzctZExQeG9WdnlnQ2tEckVPWHRQTVI5eXV2d21LQ29CR1prNzNTc2lVUV9PZl9xcVJCQlNHcXJxN3dOMWwt0gGcAUFVX3lxTE9yaDgxWDFzZ0s1T0ZObmpyZ0pUZWVwcjZYOFc3dHVBYkhKX0lRN1YzUHdLTFduYU5KV1lJZ1djZ2F5bUdnUnAyZDR1a0VIZU1xbDFldzBoN0l0LUliRUMwQmxKYVhFSks5QWZ4VHhZNUJzbTg3U094NnNtX0V6eEFvY1hLa0lKeG12Q1BSaV8yLUJ3TEVPWEQwUDd1dw?oc=5"
-  },
-  {
-   "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
-   "source": "연합뉴스",
-   "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5UFltdmJpbzBsS0xneFNUQmZKNTB1M2Ryc1llOVFJamJJRWotU0ZFQ1BJWlMzT05fMVNpQmVwRXBEOVNQcGkzd2hZbHhrb1R2X2hGRUVQVjkxNVHSAWBBVV95cUxOZnotSlNfU0w5NlpUV2dpQjNwbkJjR1FZYUJiU0tsTW1XT2Y4bDJOdF9kMjhva2Ryczc1cHBWakdDY3JpUk51bVZWUFdUNk42WEJja3dnYzBPc2F3QWM0dWg?oc=5"
   },
   {
    "title": "\"주식 고수 이 종목 샀다\"…금감원, MTS 추종매매 제동",
@@ -261,6 +273,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   },
   {
+   "title": "美 SEC, 21년 만에 주문보호규칙 폐지…국내 증권사도 주문집행 경쟁",
+   "source": "토요경제",
+   "date": "12.19 10:06",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SSjVmTEJJTFFvUHNEQm5ic2NrTWx2b3Jpb2lKcFpJSmp1aGFVaWJCWklvc1AxUTRFc0xfdUwzdzlUWnNMNE5LUzRZcG9rTHctaWRGcTVYdnhIaTZUVDlWc9IBb0FVX3lxTE5HMnlnWG44M0QyM3BpOHlPNGpVaEkzY3RiejNkdmVMNjItX3BKS3V0Vm1ucDdvRXBlbnU1M3dtS3NIQzJ6Y2JGem1QZ0NsSUN5YXNGN25QanQzUGhkcW9ZWDd1bEFFTXpWZ1c2dXNRZw?oc=5"
+  },
+  {
    "title": "연금부터 장외채권까지···중소형 증권사 리테일 공략 '속도'",
    "source": "뉴스웨이",
    "date": "12.19 08:12",
@@ -301,39 +319,9 @@
    "source": "서울경제TV",
    "date": "12.18 19:01",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93LWtyUHF4cEhhemFvdUF4V0piTGFHUE9qS0ozWDZLY1lCVUw1M3JmdnI3XzB2eWJPS1g2UXE5YUI3b2FjaHdvRVlFUGV0d3pPQk5rSWM5YTF4TjVrelNiZGNGRG8?oc=5"
-  },
-  {
-   "title": "상반기 호황 끝난 증권업계…고배당에도 내년 증권주 전망 엇갈려",
-   "source": "SR타임스",
-   "date": "12.18 17:49",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VdDJsdkcya1ZEa1NoTTZpb2VpbG14T0loY3VWTzljdmNheFAtTXFSUDlkeVB3b0tDZ1RUTXBla2NnZUdwYXlnNlJpSW9FcS03cW16RzVIQ01TakpnMUhsc3c1ZmxmUnPSAWtBVV95cUxNWndFRmEwaXRwQl95YXV6YU83QllvLThmSGRRQnpSeUJCUmNCRUNrcXFiUllYcVVFd1ZzZmlZSVJ2YmxNWDlLbkNYM1ZKYjFDaFFnYmhod3dhbXY1VlFMbUZJVERRbjdnck1jUQ?oc=5"
-  },
-  {
-   "title": "해외채권에 몰리는 투자자금···증권사, 거래 서비스 확대",
-   "source": "서울파이낸스",
-   "date": "12.18 17:14",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1neXpwTGRZeGNIbXB4OGtQV3NmM2Z5SndaUzJPWFd5Z25UTXRmTS1IOTVCeVJtSlV4cnhTeFJhRWoyTnJnY3VBanBwYjdqMnFyTTg1d1FxSUVQc2Y3Vnd1anpaRzhISnZQS3c?oc=5"
-  },
-  {
-   "title": "ELB 발행 1위 한투증권, 퇴직연금용 12월물 중단…\"1월 재개\"",
-   "source": "화이트페이퍼",
-   "date": "12.18 17:11",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pd29keWlMNmplS3FwUDg0YUdVc3J0d05JdlJVMVMwVTk1ZmNtWGRIbFAyLTItdnlFLUpMaXhPX3E0U29SSUthZWViSkQ1Z05GRnlMREpROFJSN25qamlieDc2Tmc4YjNfdTlBVm41Rlc?oc=5"
-  },
-  {
-   "title": "저신용 증권사 유동성 관리 부담 커진다…채무보증 유출률 최소 60% [fn마켓워치]",
-   "source": "파이낸셜뉴스",
-   "date": "12.18 17:04",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HMWFTNFliT2NpeDZ0NXVFMjFLQmZqdy1aM3RWWXNCRkMyN0R1VFVxWm9FODRKN19oYk43QUFsX0VKQXFPZFFkS0dYNEIxUnB5a0ZHVlNvd3pPUQ?oc=5"
-  },
-  {
-   "title": "‘검은 금요일’에도 빚투 늘었다…증권사 신용융자 다시 꿈틀",
-   "source": "아시아투데이",
-   "date": "12.18 17:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95SmMwSFg4MXk0bjI3bHk1ZW1xYkU3U3R6aUtXdHRTcVB5YmhHal9CRWZ5MWRzUUFsUm14cG5MMUFBN2tuOGRMbmhLc0FKN3dPUU1VTWw5alZjektwRm9GeFR0QXFEN2JueDBlbzN3?oc=5"
   }
  ],
- "industry_updated": "2026-12-20 16:57",
+ "industry_updated": "2026-12-20 17:53",
  "industry_days": 2,
  "hmc": [
   {
@@ -382,7 +370,7 @@
    "title": "현대차증권, 마스코트 ‘레오’ 인스타그램 인증샷 이벤트",
    "source": "뉴시스",
    "date": "12.18 14:07",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bdIBeEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DVm9LUG0tWnBTUVY3ay02czdlMm9MaVJuMHZUMTU0YnVXWWZWQzd2aDA1cUQ1Yk8ySzhwejBMbFpjWFBvSFU2LUtBV1FBSndVQUxNSFkyUllVMkVRbnBPbdIBeEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bQ?oc=5"
   },
   {
    "title": "현대차증권, 연말 맞이 ‘산타 레오’ 인증샷 이벤트",
@@ -565,12 +553,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQWNRSWZVbmQwZ19aVEg3ZEVfaHNfUzVLQjRtMks3S190LUlZM1h0MHRNREFaZXhINDB0cDZsXzBpQVAzYi1nXy1LdVVLTDdydjNXNlV2NzZJUWdXeW5nMnN6OEQyaXc?oc=5"
   },
   {
-   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
-   "source": "뉴스투데이",
-   "date": "12.14 16:25",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQUVlVlRreU5sNFJiR1EyVmlRdi1CeEp6Zm01RU9jTGdwallrNTZDemM4U3d6Vm96b2ZpUlBYNnZDbEtkRVU0UGRCWXpIMU8wYWNHbXBUcE5sMkE?oc=5"
-  },
-  {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
    "source": "메디컬투데이",
    "date": "12.14 15:53",
@@ -605,12 +587,6 @@
    "source": "디지털데일리",
    "date": "12.14 10:57",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qTUhzUFAzLVhaR0tCaEdGeVNTZnJRWnoyaFgwNDcxdy1Dek41bC1Db3d1WG5nVUJxLWh3MjJNYTJndllwb1lLZEpIUmpta09BRFlvYkNWaVlZQy1ITGNnQ0Zn?oc=5"
-  },
-  {
-   "title": "고객 보호 체계 강화해 온 현대차증권…소비자중심경영 사업자 재지정",
-   "source": "메트로신문",
-   "date": "12.14 10:25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93MHQyTzBqZ1NGT3pobEJyTGJVeDJDQjBKeEJRWlVaSzZvMnV3WTdqb2Zwc0hmNGZWSWpzbi0zNVpHTDFpRFQ3aHVwc3NuMm9MTDRld2xoSXdlYnk3bGU5ZQ?oc=5"
   },
   {
    "title": "현대차증권, 소비자중심경영CCM 사업자 재지정 | 뉴스 | 현대자동차그룹",
@@ -763,6 +739,12 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KSzhiTjhudURuQVlkR0kxZUpkNGdVM3dUQVZ2X1pPMU9LakJCOWs2V1lFb0JIckV0SVowcG9Ia1BDTlo5aGdXaElrMVpxbTVjSExweDB6dw?oc=5"
   },
   {
+   "title": "현대차證 “파마리서치, 화장품이 성장 견인… 수익성 둔화는 불가피”",
+   "source": "Chosunbiz",
+   "date": "12.11 08:34",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmpyTms3NDd0eFJ4dkxweEhOTlNxYWNUdFZhaFhaZV85S19WaGR5Z2RfLUo4dkVVQmRFeENXalF6MGxBaDZYWWRXRnlBdWlRQThXUHRVQ2dvTDdmYW9sWFh5bFEzbXVTOFhhZkxTTWVHOGw4aVZuVlp4QmNpRzNjOXg5cEF6UGhI0gGcAUFVX3lxTE1HczRkWVV3UlNTcWE4a1FlUENYUDRKNFdhMURUeFlmZm9fR1poR012bVgxUkNoY3lJSndwM0JtdGFoSEw0S3lBQnM5V3g0NUE5OHJqTWxIQ3BqQWpzOHpPR2RNc3V2VVROemdfTUpHSlgyTjZucXlMcG1idG9PYTVQNF9IazVzMWhyazFYVE9DR3hUTmJvSGhuV0JzdA?oc=5"
+  },
+  {
    "title": "[오늘의 증시일정] 액트로ㆍ현대차증권ㆍ주성코퍼레이션 등",
    "source": "이투데이",
    "date": "12.11 07:49",
@@ -823,6 +805,12 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SU09VRnJtZi1kbkdBR3A0NEZ3akJLaTBja3pNM0ZTWUprSTJBSHJ6V3o4MFJNZVZzX0Z1ZXNrVVUtbklkTWJpck52UzlfMi1UOVHSAVNBVV95cUxNOW9qVzc0WGwxLThfNDB5YnhzVkdKOHZwS1c3Wko3U2ZPRnhDdmJNUDlEZmNsOUpjb3B2NXB3MWstRjBlUHlXUjJlZmZ0LXZvd2QzYw?oc=5"
   },
   {
+   "title": "[리포트 브리핑]KT, '해저케이블 사업 점검: 기회와 과제가 공존' Not Rated - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.09 08:47",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CV3dDTTBCN3BkUUdhOGdMUnZhMF92b0VCWC1CTFRELW1zLXZZZ0FSWGZ6M00wYTY5WUxmTjRkbTRBenNDd0VXUGJFWFBfNmxReFV4dnZPVkIyZ2ZD?oc=5"
+  },
+  {
    "title": "현대차증권 운용 '국민안전산업펀드' 105억원 첫 결성..현대건설 출자",
    "source": "브레이크뉴스",
    "date": "12.08 17:00",
@@ -839,21 +827,9 @@
    "source": "한스경제",
    "date": "12.07 17:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
-  },
-  {
-   "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
-   "source": "뉴스투데이",
-   "date": "12.06 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3UzMGxQR2VmNGM5UHBnMVpUTVpaT1JDYUIxNDI4NUlLQ1lJLWZvWEZfcmJaMG14b3JReHo1eEZvZFEyejJqblBhVXBfYlVuanVTeVJLNzd3ZnM?oc=5"
-  },
-  {
-   "title": "[남기두의 눈] 현대차증권 지배구조 한 계단 상승…이제 실천으로 답할 차례",
-   "source": "알티케이뉴스",
-   "date": "12.06 17:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ka0YyVmtDYWRCMHhtazNTaWFnVHpKMkdzZjBIMElVTVJWM0lmR3lfeVViOGVWU2ZpZ3VveEc2dHFEUUYxUC1kRERhZE5nclVmSXVHMXE4M1lsbnJXT3U5a3lCVzJZOC1hdlFkNi1R?oc=5"
   }
  ],
- "hmc_updated": "2026-12-20 16:57",
+ "hmc_updated": "2026-12-20 17:53",
  "hmc_days": 14,
- "updated": "2026-12-20 16:57"
+ "updated": "2026-12-20 17:53"
 }
