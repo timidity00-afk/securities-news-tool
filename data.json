@@ -3,10 +3,16 @@
  "sample": false,
  "industry": [
   {
+   "title": "증권사 MTS 추종매매 막는다…AI 리포트 검증 강화",
+   "source": "PRESS9",
+   "date": "12.20 19:32",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZExZcENlTUlNODRfQjBmTmxCdWswRDRDM0RkUTBvTHRQNTFDcGZqdGVCbWkybHNEUm9xTnp6eU5BM1Y0SE9IQXc2akRqZnF4TWVPdnhmdzJUc0k2dVRpUlNiZk5VUQ?oc=5"
+  },
+  {
    "title": "지원금·수수료 혜택 풍성…증권사, 연말 투심잡기 총력",
    "source": "서울경제",
    "date": "12.20 18:17",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzU3p5MFhmTnE0NVFyMkNKbmJsYWVaNmU4R21Zd1hmVk5mOFY4YWJ2NWt6OU9pdlRVRUpOcmo2eGN6NHBpcEtRQkNoSzhMRkVLZkE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2aEhvTGpJT1VXZ1VGMGxpT0pmYW9GYUsxYjhsM0VkX08zcnlTaXl6TEx2Nmo2aWgzRm5FbjBDcUZNS21hT2QtdXpIeG1OX1ZrOGVv0gFTQVVfeXFMUDZoSG9MaklPVVdnVUYwbGlPSmZhb0ZhSzFiOGwzRWRfTzNyeVNpeXpMTHY2ajZpaDNGbkVuMENxRk1LbWFPZC11ekh4bU5fVms4ZW8?oc=5"
   },
   {
    "title": "금감원, 증권사 ‘포모’ 자극에 제동…MTS 과도한 추종매매 차단",
@@ -325,15 +331,9 @@
    "source": "정경시사 FOCUS",
    "date": "12.18 20:59",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05bUZsbW8wUDltbGd6cHJzakdYYlMydnE5QWhoMk5HMnduNU40RlFobFpIczRCd3JTSUhaYmxtTDI4dzB2UXA4TzdTMF9Eb1pfMjNGekF5M2I0RGpCMG1xak9vY3k2UUNi?oc=5"
-  },
-  {
-   "title": "토큰증권 D-48, 증권사 플랫폼 제각각…연결은 '숙제'",
-   "source": "서울경제TV",
-   "date": "12.18 19:01",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93LWtyUHF4cEhhemFvdUF4V0piTGFHUE9qS0ozWDZLY1lCVUw1M3JmdnI3XzB2eWJPS1g2UXE5YUI3b2FjaHdvRVlFUGV0d3pPQk5rSWM5YTF4TjVrelNiZGNGRG8?oc=5"
   }
  ],
- "industry_updated": "2026-12-20 18:47",
+ "industry_updated": "2026-12-20 19:45",
  "industry_days": 2,
  "hmc": [
   {
@@ -563,6 +563,12 @@
    "source": "팍스경제TV",
    "date": "12.14 16:31",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQWNRSWZVbmQwZ19aVEg3ZEVfaHNfUzVLQjRtMks3S190LUlZM1h0MHRNREFaZXhINDB0cDZsXzBpQVAzYi1nXy1LdVVLTDdydjNXNlV2NzZJUWdXeW5nMnN6OEQyaXc?oc=5"
+  },
+  {
+   "title": "현대차증권, 상품 설계부터 사후관리까지…소비자중심경영 사업자 재지정",
+   "source": "뉴스투데이",
+   "date": "12.14 16:25",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQUVlVlRreU5sNFJiR1EyVmlRdi1CeEp6Zm01RU9jTGdwallrNTZDemM4U3d6Vm96b2ZpUlBYNnZDbEtkRVU0UGRCWXpIMU8wYWNHbXBUcE5sMkE?oc=5"
   },
   {
    "title": "현대차증권, 내부통제 총체적 부실... 17억원대 과징금·과태료 처분",
@@ -841,7 +847,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-20 18:47",
+ "hmc_updated": "2026-12-20 19:45",
  "hmc_days": 14,
- "updated": "2026-12-20 18:47"
+ "updated": "2026-12-20 19:45"
 }
