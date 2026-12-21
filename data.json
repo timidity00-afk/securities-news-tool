@@ -3,6 +3,18 @@
  "sample": false,
  "industry": [
   {
+   "title": "12월 수출 최대부터 증권사 보안 강화까지 이시각 주요뉴스",
+   "source": "연합인포맥스",
+   "date": "12.21 11:49",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqM2RpRlZ3UDkyOVMwWG5TeTFYT1VXelpRcm9ZdDA4bVNkVldzMGhfd0hBWlJ5Q0pBdjFGWmtMTGZzX1A4TmV5OGtnSjlodzNhYlZuelRUQ0pfczJjejdTWDVDb0pvY1A3ZVNqakFVc3PSAXRBVV95cUxQekREQzdvREhVc28wVTFka1YweWd5QWc2SjVicjZya1RoWjJ3dkgzcVJ0ZHdDaHZsUnhETGVoeGV1TU5NZ1ViTWFOM1NlWjE3U014ZTBlTGd4dEpLUW93Z0w0SjE1NFhyRXpieTgxb1lDZ2lBRA?oc=5"
+  },
+  {
+   "title": "증권사, AI 인재 영입 경쟁..IB·자산관리까지 업무 자동화",
+   "source": "포쓰저널",
+   "date": "12.21 11:44",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sTnNHMkVXR3Bic1lMVWpEdkNSR1JmNGlOTkMwU01LUVJhRUN5bmtwc3dUVk1zSmd4TjBJU2lOQ3ZyczR6Ump4R1Atd2lfRk9XMUVSLXVxakVLeXU0THNMMC1ydnk?oc=5"
+  },
+  {
    "title": "증권사 'MTS 포모 자극' 원천 차단 …금감원, 과잉 추종매매 막는다",
    "source": "파이낸셜포스트",
    "date": "12.21 11:21",
@@ -129,18 +141,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzU3p5MFhmTnE0NVFyMkNKbmJsYWVaNmU4R21Zd1hmVk5mOFY4YWJ2NWt6OU9pdlRVRUpOcmo2eGN6NHBpcEtRQkNoSzhMRkVLZkHSAVNBVV95cUxQNmhIb0xqSU9VV2dVRjBsaU9KZmFvRmFLMWI4bDNFZF9PM3J5U2l5ekxMdjZqNmloM0ZuRW4wQ3FGTUttYU9kLXV6SHhtTl9Wazhlbw?oc=5"
   },
   {
-   "title": "증권사 MTS 과도한 매매 유도 막는다…금감원, 가이드라인 마련",
-   "source": "더팩트",
-   "date": "12.20 17:28",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCN2VfbktOVERaR2hxdzZJaDlmRm5GeWFudlpncWNsYkVuQ2tkalJPSUc4TzdRSnVxVmJINVQzbUZkNTZmeFptbExpLW01YXlnSnZORUdGa2JoQdIBVEFVX3lxTFByZEJiM0lBdFROODRsZkxiSllUcHdwdUhncTVqaGdNNEpfeG1vUm1QX2wxUjkwWVNPb1dEU1M4VkpGeG9DSGpraU5WekQ1dDVoNG5jRA?oc=5"
-  },
-  {
-   "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
-   "source": "매일경제 마켓",
-   "date": "12.20 17:02",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaGViRHNjaTZGYVU5VWdpRk1fQU80aElYM3o0OG9DRjRLUE9NR3F0TDFJQmZtdUUway1teHJKSzYzSlVNUXdPTDJuTXpTZ0VTMHc?oc=5"
-  },
-  {
    "title": "17년 만에 민간 출신 거래소 이사장 나올까",
    "source": "매일경제 마켓",
    "date": "12.20 16:54",
@@ -255,6 +255,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLWN2QlprTWt1R0FoZjRQLUtjcVNTMHhkcWt1cjNCeENXbm96WWNYTmo4NEpMQzJ1NFV6NXdSUVZueEJ2V3AzWUlDODAza0kzeDYyRlRuOHBWdkFqTmtXMVZlanZ1czg?oc=5"
   },
   {
+   "title": "\"포모 확산 막아라\"…증권사 MTS '수익 인증글'에 경고문 붙는다",
+   "source": "파이낸셜뉴스",
+   "date": "12.20 12:02",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MWlBfWC0tM1dDaUFqQ1FSNHpEVUJVUUwtODV5aklFRXVodUM0b1kwZDRkQ3BBaTEtTjVqU0hQRU56T2x0amFXeEZWZ3pxMjJwX0JNVkI2VXNFQQ?oc=5"
+  },
+  {
    "title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
    "source": "Chosunbiz",
    "date": "12.20 12:02",
@@ -271,6 +277,12 @@
    "source": "연합인포맥스",
    "date": "12.20 12:00",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRzhWRHRXUlE0eTBUek94OS02NnpqLWRZdFR2QzBnU2ZKZ0VOLUdrbFk1R3JvOFNDak1NVGQ3ZzlMUTczZXB3WVhmOTNRQ1VhT0IzWTFSb0gxNm15aEtuOU5oQjUzSy00by1Va1VyWXU?oc=5"
+  },
+  {
+   "title": "증권사 MTS서 '추종매매 유도' 안 된다…금감원, 가이드라인 마련",
+   "source": "머니투데이",
+   "date": "12.20 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Yd2Y1RHBnblNDR0E3WFZZT1IzT29ReFF1My1TM2JnWFhPQWY5VDlVNFZsUG4taVZndkhnNVVyWTRNOW45Z3MzZ29LVmpsRXNZRHhUc29XaGtqSnkxQWhvZVN2b0pvQ2FF0gFuQVVfeXFMT2s3RlVzSDE4cGoyaVF3TkFfMEVCOGI0bU1fbk1lN3ctWUQ5RkhvVGcxbW5rejJoSmZXd3U5TUNWNVFqamRQcGNUOWQyQnBjbnBtRG1xbEhCb3ZqVmhfNTRMSlBwLWJ1blZlV2pXOVE?oc=5"
   },
   {
    "title": "[2027 증권업 대전환⑤] '단독 vs 각자대표' 엇갈린 선택…경영 전략 시험대",
@@ -295,12 +307,6 @@
    "source": "www.ebn.co.kr",
    "date": "12.20 12:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUWp5bkx0VzVMcXR5NWtqRmNfTlR6WDZOZTZWVUMyQ2pVNVg1U3lDQWpFSG5VZXNoXzVpbllDckEzM0JXWDJibzl2VWtRQWJpS295SmU3Q1l2YjlkWkdDWTExVDZYQU8z?oc=5"
-  },
-  {
-   "title": "\"포모 확산 막아라\"…증권사 MTS '수익 인증글'에 경고문 붙는다",
-   "source": "뉴스1",
-   "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DXzJFY2ZQWmN0MktBaF9vY1pUOWxaWHZaekZBSVBvUGphNFkyYUNnRXdKS190aW5HZUlYdi1GVEw3TFN4bmZRYktULWxuM3RlazJGaUlTY1F3ZndnRmdN?oc=5"
   },
   {
    "title": "증권사 앱 무분별한 이벤트 제동…내년 1월 운영 가이드라인 제정",
@@ -405,9 +411,21 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 11:41",
+ "industry_updated": "2026-12-21 12:36",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "연 4.5% 내건 현대차증권 ELB…모집액 5% 채웠다",
+   "source": "한스경제",
+   "date": "12.21 10:30",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sRFFXWTl2MVBEUXlURGkxb19kank5eEhtS1AzT3ZXdnRqQ2lxNXRzaUVJT1RqbkVadm1wd0ZxeUxIVzZBd0tkNG9PYTBteXNNWURYSU4zSkVBVjB5LXJLYnJUR1hScTViSHNZ0gFvQVVfeXFMUE8zOWZKaTJxZC16M2dYYWhSQ0pjWUc1RE5QUEtkZFJEVVk2d2FXcVNLUUR0NGc1YXhSVzhTNUJUcHBHYl9HLWdpRnc2MDE2UlZVY0ZocHN2QzFOY09hUVBuZEFfY0pZb3JER19tWUxv?oc=5"
+  },
+  {
+   "title": "[리포트 브리핑]LG생활건강, '체질 개선에 시간이 필요' 목표가 260,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.21 09:56",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PbS1HM1dDaEtVSkV4UHZ2YzdSTm4xT0hMWjVHYU9samxVTmt1LUtxSWlKRmhrREhJWEticE91OVdKcVFsb1RPQjRIZndwZEZEcGJKMmpWVnJpUktU?oc=5"
+  },
   {
    "title": "현대차증권 \"LG생활건강, 4분기 흑자전환.. 수익성 회복 더딜 것\"",
    "source": "글로벌이코노믹",
@@ -521,12 +539,6 @@
    "source": "뉴스핌",
    "date": "12.18 10:13",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRMnRFMUo4WkZJQWJLcDdoYnlUUVRrTjA1clZBV3FRZ1RqSXl6Q1RlRjZDeTY3N0FCbTVkTnA1NC1Hd0lDb3pjMHF4blZIMDFlY0lGRV9VeC1URnlp?oc=5"
-  },
-  {
-   "title": "[리포트 브리핑]한솔케미칼, '환율 영향보다 물량 증가에 주목' 목표가 325,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.18 10:13",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pV0ZERXVLYXFtS0dpWTdNVENJLWtCTEZSU3hOYmpjY2l6aXBOWTdKVElfSURpMTRYaDExNXJ1ZzRuTlJEQmtLWHF4Z3E1Vi1HRXQ5YTJqZFVMMnBp?oc=5"
   },
   {
    "title": "[리포트 브리핑]KG스틸, '철강 부문 완만한 실적 개선 예상' 목표가 6,200원 - 현대차증권",
@@ -769,12 +781,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xaW5HMjVJSkhSVVFnZ0NteFhmdXk5Q1Z3RmNwcEVVRnp4cm5DVk5rSE0tTWFRanVneU1QclpOVHI1NXp4Mzl3ejBqcVEwMjVBMnJmWk5ScWNsLWFSNE55YzFDSzI0XzAw?oc=5"
   },
   {
-   "title": "[리포트 브리핑]파마리서치, '화장품의 성장세가 무섭다' 목표가 420,000원 - 현대차증권",
-   "source": "뉴스핌",
-   "date": "12.11 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WbHFKSVNfNDV5dE9zSVZBMkluMWdpUVRnamktUUdBVXdnckwwd0Zpd3cxZXR1Q2ZRQmV2TFFuWEY0QW5kQmxCRmpDRVliQjQtZGJqSWRFa2I3NVpf?oc=5"
-  },
-  {
    "title": "현대차증권, 취약계층 위한 ‘행복나눔 베이커리’ 봉사활동",
    "source": "인더스트리뉴스",
    "date": "12.11 16:01",
@@ -913,7 +919,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 11:41",
+ "hmc_updated": "2026-12-21 12:36",
  "hmc_days": 14,
- "updated": "2026-12-21 11:41"
+ "updated": "2026-12-21 12:36"
 }
