@@ -1,12 +1,68 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
+  {
+   "title": "증권업계 연쇄 해킹 피해···현대차증권, 고객 1만9225명 정보 유출",
+   "source": "뉴스웨이",
+   "date": "12.21 16:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSFZpckc3SG0zMFFQYTE3UEc0N3JXeTc0VTJrUkJKWlc5cUlOYWFOemdJaGVRTlhSUGFIV29jeE9rUE9JODJaaS1xOXN3cGtEQ0ljYkJvajN6anV0M0RhMkJtOWlWZWJS?oc=5"
+  },
+  {
+   "title": "증권사들, 해외 토큰화 자산 시장 각축전…'14조 달러' 신시장 겨냥",
+   "source": "이투데이",
+   "date": "12.21 16:17",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZHN1MXl3eksydHAzTTBSTTNVYl9wNTJWSkZxZ1FHODFpS2UycV9hWjd6TElwSm9SaUpKLThPQzRkeTl5S04ycTdVRlBnaUVqSEducQ?oc=5"
+  },
+  {
+   "title": "새마을금고, 악성앱 15분마다 탐지…카드·증권사와 보이스피싱 공조",
+   "source": "뉴스웍스",
+   "date": "12.21 16:14",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42VU9sMXBkQmMyZS16TTAwekRQdGdlY0lxaWtiX2g5Umx3SWFxb2x0eW1rc0lWLW94MzJoU3Q1UVFCWjdyQkxMV2RoaG5zWE9HNlNwb3cyXzRIMmdnUWFmekdXN1htNDhoLWExNm85a9IBc0FVX3lxTFBCaGFJNkYyZlFTVzBFZnJMeVNDalBSYnhlM0s1WGZlOGFja2dQazBiR25JaVlJa1Y2Q0RXOVNtTU5EbW1md0RRLWxXWm5acFkxYnhJaWR1RGVrSUIxQ3k5cUtHOXVWLXd3TmRoRTRUWDk3WFk?oc=5"
+  },
+  {
+   "title": "[2026결산/증권] 역대급 증시 활황에 웃고 해킹 사태에 흔들린 ‘증권업계’",
+   "source": "스마트비즈",
+   "date": "12.21 16:04",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40WUVpTFZFbEdTZk52N0F1dm5FcW1hM2tGbEc0dGdtN2Q2aDRrTWp2OUFZcEkzVmhzT290N3paeXRRM1VPLVR6bTJlbkJFZS0tUjM4bDBsMVZTVUNURlo3cGFrd3BJZUFERkZNRg?oc=5"
+  },
+  {
+   "title": "해킹 막으려 '해외 IP' 빗장 건 증권사···비대면 영업 '딜레마'",
+   "source": "뉴스웨이",
+   "date": "12.21 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JbDN0TElZaUlLNlVSTGVpZGtGV1JHZnM5Wi15N0dxSnlDUHJkRzYzT0VqU0FXcUNwTmFYbXBuQTJ4MHJhcllka0R5R0JlZHcwTk1DQnlHY0VBMVdvVFEtNDZOOEh1ZDdDS2c?oc=5"
+  },
+  {
+   "title": "대어 사라진 IPO 시장…'딜' 쌓은 대신·한투 웃었다",
+   "source": "머니투데이",
+   "date": "12.21 15:48",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bWlrV056R2NOWG5DS3RQSU1wU0pMUmVLNnc5dnN4aDlsbUNNdXJtTDY5djE5aGFJbzVfbVlpclR1OWh4X1NELXZFeXNpallITHRGZEJZbllJQWRhZEJmMGtJWjNiNlZm0gFuQVVfeXFMTnhBaDFnSFRDTHl1QkpLMTRNVWFVaFlzQVRFVTVUSVZlVWNGWERMR1FMbVRZYVROVkR6ZFhtTlJFMkUwQWNMV2JZeUxNUGRQNlZqeGNfREkyRzJXTXptbXdDMjZIMXQ3QWNGWWtMNHc?oc=5"
+  },
+  {
+   "title": "대어 실종에 의무인수 부담…증권사 IPO 이중고",
+   "source": "뉴스토마토",
+   "date": "12.21 15:46",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fYnpCM3ROLURaS2YwVEpSUlVhVnRWN2c3ZEo1VGdRNmc1d0pTNXZnUk9qZUtmU3hXbGpHYXVvZHNIcXdxVC1KcEQwUkNwXzJxNVFkT1lnRVVReWhlQ0s5Qw?oc=5"
+  },
+  {
+   "title": "ETF LP로 재미 본 증권사들… 단기 차입 급증에 괴리율 관리도 구멍",
+   "source": "Chosunbiz",
+   "date": "12.21 15:45",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmhNNFhsb0Y3Mk9zSFFpTU8zQXFkMzY5YmR5RjY5SHhoQTdkbzBUYW9JbS1kMktWWExnWkJJOXJWWTZtbXpBRmJZTFN4MlNHVURGdEhES1E2b25Pb3FDMzhzOHdpTlZkd1pmYWlMTUFCYkJjR0lYR0dSX1c2ZWdESjVHS1VXTmRI0gGcAUFVX3lxTE5QaS1TOTctdEdJdXJITUo4cVZRTjNtdU9lQXd0NXJZSFY3Tnk5VWFKdF9GTUlNOWNfUkk4RjBDVm1OMUJWaEFYekNYT2NiRVhXSHJ3anV3aHg4THlQeFo3R3RrVTM4SE5DMUZBUEItaXVZTXBMSDNWdGFNRmlnRzVwTk1yMGRseWt6c0pDUE15WkNjZ0Q5ZFdpMXpwdw?oc=5"
+  },
   {
    "title": "증권사는 '무료 수수료' 축소하는데…운용사는 '초저보수' 전쟁",
    "source": "글로벌이코노믹",
    "date": "12.21 15:13",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWVSM0RNeEJKcFVDVTZwWDRGa1lLYzk1TXBjUzcwSXFsYTFYZlFaamJodEhSZUI2MEltRUNjYTFfOUM2MkRnUlc5TDdwcFdacjc0QWJLT3VMNmRKbUpCMjEyYTBTUnF2bzBBdUZkRy14RmZ6M2gzSGpQckEtMnJvakhHZEc?oc=5"
+  },
+  {
+   "title": "삼성증권, 발행어음형 CMA 고객 확보 나서…증권업계, 자금 유치 경쟁",
+   "source": "초이스경제",
+   "date": "12.21 15:01",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvQkJaQlVpQ01MU1V0aFd2M3BodlhCSmh5amM0QVlwaTBOWTMwQjF5dTI2SzhQOVh1VlRZZ0h5VjFDTWUwMjhzakZGcGFYa1JJc3paUHpOeGl0ay1QWDNBSDE2VEoyOE9XNDFXa1JFaFbSAXNBVV95cUxPLTdvRnN1d3otNHRzZHhPaGp0b1NHU2NYUUR6aTBNeVpkMlg3eWJXb29JZU1jQWJiOXViQzF0Y2N5alN0Q1dORDZySzBYZFlab0NLeHc0a0w0WFNwNEJSWl9WeDhWTzd2NURSc3Y5Y0NhdWxJ?oc=5"
   },
   {
    "title": "증권사 교육세 1조 '폭증'…이찬진 \"F4에 업계 입장 전달\"",
@@ -37,6 +93,18 @@
    "source": "매일경제 마켓",
    "date": "12.21 14:03",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xbU0zRzFVcHR3SnFYNHdFZ0h6dDlROWpER0E2WVlqTC15SGZJY0M2SFRBUEVmOV9NTkdOM2dRRWxRT0lkZ0Z2dHBJSTk2MEN6V3c?oc=5"
+  },
+  {
+   "title": "한국투자증권, 취약계층 지원 복지부 장관상 수상...증권업계 나눔경영 확대",
+   "source": "초이스경제",
+   "date": "12.21 13:58",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zQWZNMWxJYnhRV29wTE5GMlZ2ZzRNZDdCS3pQN0dJRy1iaXJYMEU2U1FYLW1pc0R3YnhaNkxpNlNjTFJMMXlkNDZWczFmWE9kQTFHUURYNHNrX0J6U2F5RnoxS0oycDM2ZGFVZ1M3OUHSAXNBVV95cUxOQjljeDI0MmhuR1dwMjZXeTNaS005V0pVSGhfX2NmRldBUHJrY3hTZ1ZPVVllYXFVQ2xyTGFkeWIxZXJIOUtGTktKWmdLbFJicVo0dzBLeVVPRnZycFdmN1FHUkxNQWpvXy03QmhIOVlSeTlR?oc=5"
+  },
+  {
+   "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
+   "source": "연합뉴스",
+   "date": "12.21 13:28",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjclZMMEV5NTdjRFlwVzQxVmZibDdmWF9EZDRBQmc2U0VhMnZ1SkFZTEZVSC1zUDFVU0kxRkd4Qmo3ZHRHdmh4eWxEeUFBYlRZcGpOOHcydGlEZTTSAWBBVV95cUxPc2hsZ0IxWXAwZVFtenNJTlV2c1V2MDR5LWFmdWxIcjhNUGhsX2RGUWhVdmFlcGlDZUticjhWdDhKeU9kSjBmV25lamUzWm85RS1vd05PTWptQ2xvUE9BWGQ?oc=5"
   },
   {
    "title": "2026.12.21.(월) 증권사리포트 \"케이앤에스아이앤씨 - 놓치면 안될 위성 통신 밸류체인\"",
@@ -207,6 +275,12 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzU3p5MFhmTnE0NVFyMkNKbmJsYWVaNmU4R21Zd1hmVk5mOFY4YWJ2NWt6OU9pdlRVRUpOcmo2eGN6NHBpcEtRQkNoSzhMRkVLZkHSAVNBVV95cUxQNmhIb0xqSU9VV2dVRjBsaU9KZmFvRmFLMWI4bDNFZF9PM3J5U2l5ekxMdjZqNmloM0ZuRW4wQ3FGTUttYU9kLXV6SHhtTl9Wazhlbw?oc=5"
   },
   {
+   "title": "증권사 MTS '수익 인증글'에 추종매매 경고문 붙는다, 금감원 가이드라인 내용은? 📱",
+   "source": "뉴닉",
+   "date": "12.20 18:15",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FZmdnQWFVdmVvWVNXSE41UGJTLVh3dUpWZ3JpU3BLYmZmT0dmb25oODcwdFdBcUw5WldIb010aTN4dVZaSHBpNk1reDVPM1JfN0Nv?oc=5"
+  },
+  {
    "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
    "source": "매일경제 마켓",
    "date": "12.20 17:02",
@@ -334,9 +408,9 @@
   },
   {
    "title": "\"주식 고수 이 종목 샀다\"…금감원, MTS 추종매매 제동",
-   "source": "이데일리",
+   "source": "마켓인",
    "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGlSQ2xNS1lZcGg1aWx2UEMtSVE2OTNRWWZRMUVGYXFVZk9Rbk9KQ3lFV3NMdTJTTE5jbzdyWFVvM3lpbHozSXN6RHE0dlhneHpfR2x4a3BsUzBSWndBUjA1cVMyREZjNVVhS0ItYWkxYmxqaHlYWnk2Nmc0UVZiYw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGaERnZ1hLekJHcGRtZ3dkM3pTY2lHZl9TNG1haVhZaTY2cjJCV2pzeFppS1ZSN3FfQVVWQlRObkJ6dlY0NEEyaklRdDhGbVN0LWZaaDIzd0xWOUdmenBmc21PWURMejZWbFRQNkV5VDlrYnM?oc=5"
   },
   {
    "title": "금감원, 개미들 '포모' 부추기는 증권사 MTS 손본다",
@@ -465,7 +539,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNG1zLTZ3NVZfT3RfNF9CRTJHOThBUzQybVBHcFZjR1IzSll6aEk1cHg3VHRmRjNVOUZ6TDduNEtsWUNmRFRiM0N6UzhOSUNwRjM1bXJJbnBVUzTSAWBBVV95cUxNcjZPaFZuVGFCd05KMk5GNTk4S1JadDVjQ2JOLXpHUXpUb1RpSjZlM3lXR3h3a3ZkS0x2Yl81TFVGZ2VyMVRIeWwyX2MzOFRZYlJPSGVENUlDOGg5VU1WejA?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 15:42",
+ "industry_updated": "2026-12-21 17:04",
  "industry_days": 2,
  "hmc": [
   {
@@ -879,5 +953,5 @@
  ],
  "hmc_updated": "2026-12-21 15:42",
  "hmc_days": 14,
- "updated": "2026-12-21 15:42"
+ "updated": "2026-12-21 17:04"
 }
