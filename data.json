@@ -1,5 +1,7 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
   {
@@ -13,6 +15,12 @@
    "source": "더밸류뉴스",
    "date": "12.21 18:35",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMUHdtRGI1dmxQVDJQTEl4SDk0SlpfcW1pYjQ3TXN2d3dpWEJycTdSMzFjcGhHcFA3TjU1NzdZQURiZjY3VUt3MXpSVlZmVkl0dnVYVg?oc=5"
+  },
+  {
+   "title": "[메가이슈분석] 증권사 모바일 영업 변화…투자자 보호에 무게",
+   "source": "메가경제",
+   "date": "12.21 18:09",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvY1FTczRqcXpyak9jVXJhenl1VW9PWlVmUTFTX1I2M2dnVk5OVnl5YnlITFE0dG1SLS1lUEc4VVVjTmhvWFlhdWRwbU1ZRjhTNUpGQVp0SWhYOU15NERKSTdWTzVVSXJNOXlWY1VrOWNYUdIBckFVX3lxTFBvY1FTczRqcXpyak9jVXJhenl1VW9PWlVmUTFTX1I2M2dnVk5OVnl5YnlITFE0dG1SLS1lUEc4VVVjTmhvWFlhdWRwbU1ZRjhTNUpGQVp0SWhYOU15NERKSTdWTzVVSXJNOXlWY1VrOWNYUQ?oc=5"
   },
   {
    "title": "내년 증권사 유동성 규제 강화…부국·리딩투자 등 중소형사 대응 여력 ‘시험대’",
@@ -93,6 +101,12 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmhNNFhsb0Y3Mk9zSFFpTU8zQXFkMzY5YmR5RjY5SHhoQTdkbzBUYW9JbS1kMktWWExnWkJJOXJWWTZtbXpBRmJZTFN4MlNHVURGdEhES1E2b25Pb3FDMzhzOHdpTlZkd1pmYWlMTUFCYkJjR0lYR0dSX1c2ZWdESjVHS1VXTmRI0gGcAUFVX3lxTE5QaS1TOTctdEdJdXJITUo4cVZRTjNtdU9lQXd0NXJZSFY3Tnk5VWFKdF9GTUlNOWNfUkk4RjBDVm1OMUJWaEFYekNYT2NiRVhXSHJ3anV3aHg4THlQeFo3R3RrVTM4SE5DMUZBUEItaXVZTXBMSDNWdGFNRmlnRzVwTk1yMGRseWt6c0pDUE15WkNjZ0Q5ZFdpMXpwdw?oc=5"
   },
   {
+   "title": "정년연장 드라이브에 540조 퇴직연금 머니무브 불씨, 은행·증권사·보험사 '신 삼국지'",
+   "source": "비즈니스포스트",
+   "date": "12.21 15:19",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRzJ5SUN2TTlQVDJFLW9wbWU5aDRSRDBOOUFwUERVS3M4TTZKeV84OXJYb0RMSjA5Q0Z4V3FRTEFHTTJYTktucmhFS2hERGxpdmFuMndPeEJQZi1VVDBEdlM0YnUwaUd4Rll4dHFIZFQ1Y1U?oc=5"
+  },
+  {
    "title": "증권사는 '무료 수수료' 축소하는데…운용사는 '초저보수' 전쟁",
    "source": "글로벌이코노믹",
    "date": "12.21 15:13",
@@ -147,7 +161,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xbU0zRzFVcHR3SnFYNHdFZ0h6dDlROWpER0E2WVlqTC15SGZJY0M2SFRBUEVmOV9NTkdOM2dRRWxRT0lkZ0Z2dHBJSTk2MEN6V3c?oc=5"
   },
   {
-   "title": "한국투자증권, 취약계층 지원 복지부 장관상 수상...증권업계 나눔경영 확대",
+   "title": "한국투자증권, 취약계층 지원 복지부 장관상 수상...나눔경영 확산",
    "source": "초이스경제",
    "date": "12.21 13:58",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zQWZNMWxJYnhRV29wTE5GMlZ2ZzRNZDdCS3pQN0dJRy1iaXJYMEU2U1FYLW1pc0R3YnhaNkxpNlNjTFJMMXlkNDZWczFmWE9kQTFHUURYNHNrX0J6U2F5RnoxS0oycDM2ZGFVZ1M3OUHSAXNBVV95cUxOQjljeDI0MmhuR1dwMjZXeTNaS005V0pVSGhfX2NmRldBUHJrY3hTZ1ZPVVllYXFVQ2xyTGFkeWIxZXJIOUtGTktKWmdLbFJicVo0dzBLeVVPRnZycFdmN1FHUkxNQWpvXy03QmhIOVlSeTlR?oc=5"
@@ -193,6 +207,18 @@
    "source": "파이낸셜포스트",
    "date": "12.21 11:21",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zT1pKU29fdDZxMWpTS1lsN0VmVDZQM3RxTVhoWVpvaHl2aWc0TGtpZzZlLWl2TWJxenpqRnVtRnllVGdBVFduRWIwaVViQ3N5U2JhQUg4MTc5Q0VOUXZWU2syWGc5WjB1dmhZVzBxNlF6aWFS?oc=5"
+  },
+  {
+   "title": "베트남주식 VNDirect 회장, 증권사 근무 숨긴 이유 공개",
+   "source": "씬짜오베트남",
+   "date": "12.21 11:07",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HcThmZ3dhNklMdVN1RUlvOVotbktWUnV4U0plb1dqMDN2UVBkNkl3X0wwdG0zbkVIMHl6M2VHWEhmZXhaUExHbw?oc=5"
+  },
+  {
+   "title": "베트남 증권사 채권 투자 한도 규정 개정…가장 큰 영향 받는 곳은",
+   "source": "씬짜오베트남",
+   "date": "12.21 11:06",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IS0FwYU5yVzEzcExSQjlJOW16Y1RYMExwX0JIN1I0ZE9uYlU3dWdnVkdyZjl0U0J3RUV5STJSTHRnY2FsbVQ4Zw?oc=5"
   },
   {
    "title": "금감원, 증권사 ‘포모’ 마케팅에 제동...타인 매매정보 공개 시차 둔다",
@@ -273,6 +299,12 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cnR2WWo2QS1VY1RGTjBHRy1aODNXdjVKazdSalFDSG1qVnJ0TnRSZzd2cXBHWVJ3cWFNMWhXYndPSTJEVzRaQjhZRU9rVmhyMkoxNEozSWVZYmhSTmc4RkdNa1JrRTJVZGc?oc=5"
   },
   {
+   "title": "박현주 반도체 고점론은 착각…미래에셋, 내일 日증권사 인수 발표",
+   "source": "SBS Biz",
+   "date": "12.21 05:28",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YNHVrQjltdzlKb2dSZUpXQ2lBeTVSY0hBQjJkLV9kNHljT1RkUTBLamQwbm8zR3RucFg2SExVcGRneFNEdlRvNlpndFVrbVdMTmpGMjdiMnhReGEzZXhjOWFvckF2czFIRnFpTVNnWjVVeDN2SDZMRVJrbE_SAVhBVV95cUxPdjU2R1V2Yzhuc21rOG5vSkczaG1EemFDQk1DRnJhYi1WTzhYdFN6eVBYWXRzQlRQTF9LN1hIVnFWOE43Q1V4OUhTZnBRbG9vS1VET2Z6MUVB?oc=5"
+  },
+  {
    "title": "증권사 리포트 4건 중 1건 ‘중소형주’로 [서울신문 보도 그 후]",
    "source": "서울신문",
    "date": "12.21 01:15",
@@ -321,6 +353,12 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FZmdnQWFVdmVvWVNXSE41UGJTLVh3dUpWZ3JpU3BLYmZmT0dmb25oODcwdFdBcUw5WldIb010aTN4dVZaSHBpNk1reDVPM1JfN0Nv?oc=5"
   },
   {
+   "title": "증권사 MTS 과도한 매매 유도 막는다…금감원, 가이드라인 마련 - 경제 | 기사",
+   "source": "더팩트",
+   "date": "12.20 17:28",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCN2VfbktOVERaR2hxdzZJaDlmRm5GeWFudlpncWNsYkVuQ2tkalJPSUc4TzdRSnVxVmJINVQzbUZkNTZmeFptbExpLW01YXlnSnZORUdGa2JoQQ?oc=5"
+  },
+  {
    "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
    "source": "매일경제 마켓",
    "date": "12.20 17:02",
@@ -337,12 +375,6 @@
    "source": "세계비즈",
    "date": "12.20 16:26",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ibWp0M01LZjBnaGJhNEFDdjVpR2JaUEFtLWlXN05XRC12V1dLNHludllpMHZWaERCcTFXWHZMVVhpM3dJVjRGcUJqeHpfWWJOOU1GdHJTSDd3d241?oc=5"
-  },
-  {
-   "title": "증권사 앱 ‘따라하기 매매’ 제동…거래정보 공개 시점 늦춘다",
-   "source": "재경일보",
-   "date": "12.20 15:57",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2U0xCVllIbnFfejdWQTFxbUllRlI0V21iVTJIQXRqX0VyTVJ2Q1pjNGdmUHBzRWU3ekEwR25ZaFJLNHYxd2J4SVl2VQ?oc=5"
   },
   {
    "title": "금감원, 증권사 포모 자극 막는다…추종매매, 리딩방 유도 모니터링",
@@ -417,12 +449,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLWN2QlprTWt1R0FoZjRQLUtjcVNTMHhkcWt1cjNCeENXbm96WWNYTmo4NEpMQzJ1NFV6NXdSUVZueEJ2V3AzWUlDODAza0kzeDYyRlRuOHBWdkFqTmtXMVZlanZ1czg?oc=5"
   },
   {
-   "title": "\"포모 확산 막아라\"…증권사 MTS '수익 인증글'에 경고문 붙는다",
-   "source": "파이낸셜뉴스",
-   "date": "12.20 12:02",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MWlBfWC0tM1dDaUFqQ1FSNHpEVUJVUUwtODV5aklFRXVodUM0b1kwZDRkQ3BBaTEtTjVqU0hQRU56T2x0amFXeEZWZ3pxMjJwX0JNVkI2VXNFQQ?oc=5"
-  },
-  {
    "title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
    "source": "Chosunbiz",
    "date": "12.20 12:02",
@@ -477,12 +503,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUWp5bkx0VzVMcXR5NWtqRmNfTlR6WDZOZTZWVUMyQ2pVNVg1U3lDQWpFSG5VZXNoXzVpbllDckEzM0JXWDJibzl2VWtRQWJpS295SmU3Q1l2YjlkWkdDWTExVDZYQU8z?oc=5"
   },
   {
-   "title": "증권사 앱 무분별한 이벤트 제동…내년 1월 운영 가이드라인 제정",
-   "source": "뉴시스",
-   "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuUnNwR1BWZmpIQ2Zob1ZuZmlDTjRWWE5iMHluajd0S1hBanJucG5CVEJTQjZJX0E2SnNuZGJNbExxLUxBUzJqQUUtbTdHcl9XdlFTajByNldVcXE0M3RJbtIBeEFVX3lxTFBGcTg2OHhNZS0temxHX1p0OU9CekgzMlR3dGhydUJlRU9iTWdCNXoxMW5pQ25idUN5Sy02VGI3ZTdmeGxQcldobHJRRXlUcnhRQlRHdzViaWhOR3FibHF4X21HM1VSTVBTeFpiUGV2WGs3TW5wTmF6Vw?oc=5"
-  },
-  {
    "title": "증권사 커뮤니티가 포모 자극?…금감원, 가이드라인 마련",
    "source": "데일리안",
    "date": "12.20 12:00",
@@ -505,12 +525,6 @@
    "source": "매일일보",
    "date": "12.20 10:00",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96clE2UklidlVSTEdLeUt5M1hLQ29ZLVlhOEhfbkEzSkFNZGJ3ME1YcmRmUE9fWlR1M21tTV9zX0lXazJYTmQ3amJ0dXRrUVJNek1NWjctXzdWVUJvRFVnLTgxQUo?oc=5"
-  },
-  {
-   "title": "증권사 리포트 83%가 시총 300위 안…'스몰캡 25%' 의무화 눈앞",
-   "source": "중앙이코노미뉴스",
-   "date": "12.20 09:59",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jbHA0bTd6aFpyNVR4bFIwcnhPcmNvUGVWY1FXMkhiMHRoc1JpRXpiN0pFajczdnJUenRwdWtsWFJld1NFTjZ5WEJ2RU9YVFE5REpabExBSXF3dDV1WDhLRVdSX04wUldSWDFqT0lCYVptZw?oc=5"
   },
   {
    "title": "해킹 확산에…증권업계도 '2단계 인증' 도입",
@@ -567,7 +581,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNG1zLTZ3NVZfT3RfNF9CRTJHOThBUzQybVBHcFZjR1IzSll6aEk1cHg3VHRmRjNVOUZ6TDduNEtsWUNmRFRiM0N6UzhOSUNwRjM1bXJJbnBVUzTSAWBBVV95cUxNcjZPaFZuVGFCd05KMk5GNTk4S1JadDVjQ2JOLXpHUXpUb1RpSjZlM3lXR3h3a3ZkS0x2Yl81TFVGZ2VyMVRIeWwyX2MzOFRZYlJPSGVENUlDOGg5VU1WejA?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 19:17",
+ "industry_updated": "2026-12-21 20:29",
  "industry_days": 2,
  "hmc": [
   {
@@ -939,5 +953,5 @@
  ],
  "hmc_updated": "2026-12-21 19:17",
  "hmc_days": 14,
- "updated": "2026-12-21 19:17"
+ "updated": "2026-12-21 20:29"
 }
