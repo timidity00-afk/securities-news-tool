@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "2026.12.21.(월) 증권사리포트 \"케이앤에스아이앤씨 - 놓치면 안될 위성 통신 밸류체인\"",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "12.21 12:31",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEM0bnM0QVJ4aXJnY2pXOTF2RC1YVk90a2VIZjZ3dmxQSUNJT0E5R1VKUDEzV2lORm9rMjUtdU5KT2I3WVd2U0U0RkFlaFRIbnVRQXBqNmRiTTNiU0c5RGtFX3ZCTjNEd012dmI2cERGaFo0aTh5RnRHbFVtNjFvdXh3?oc=5"
+  },
+  {
    "title": "12월 수출 최대부터 증권사 보안 강화까지 이시각 주요뉴스",
    "source": "연합인포맥스",
    "date": "12.21 11:49",
@@ -13,6 +19,12 @@
    "source": "포쓰저널",
    "date": "12.21 11:44",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sTnNHMkVXR3Bic1lMVWpEdkNSR1JmNGlOTkMwU01LUVJhRUN5bmtwc3dUVk1zSmd4TjBJU2lOQ3ZyczR6Ump4R1Atd2lfRk9XMUVSLXVxakVLeXU0THNMMC1ydnk?oc=5"
+  },
+  {
+   "title": "AI 썼다간…증권사 취업·승진 필수 관문도 10년 막힌다",
+   "source": "SBS Biz",
+   "date": "12.21 11:27",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeURndkhES1lPalRFWGZWUmJVbWhEYTc3RnV5UzI1dHVGSXRRN3c0REJxeGVKM3RmYjNMbGlXUGNsRlljTXlQNnJCa2NEM1h6RnRj0gFYQVVfeXFMTTdkb21DSjhkeU51dmlKMWRNRzFiTE02VXV0b0x1ZHdsTGNOa3lyNHFuUHdqSDBsLTdvQnlSTkx0ai1KVkZIN0JIeTV3aDZqOFQwTl9NYm5vUw?oc=5"
   },
   {
    "title": "증권사 'MTS 포모 자극' 원천 차단 …금감원, 과잉 추종매매 막는다",
@@ -411,9 +423,15 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 12:36",
+ "industry_updated": "2026-12-21 13:42",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
+   "source": "연합뉴스",
+   "date": "12.21 13:28",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjclZMMEV5NTdjRFlwVzQxVmZibDdmWF9EZDRBQmc2U0VhMnZ1SkFZTEZVSC1zUDFVU0kxRkd4Qmo3ZHRHdmh4eWxEeUFBYlRZcGpOOHcydGlEZTTSAWBBVV95cUxPc2hsZ0IxWXAwZVFtenNJTlV2c1V2MDR5LWFmdWxIcjhNUGhsX2RGUWhVdmFlcGlDZUticjhWdDhKeU9kSjBmV25lamUzWm85RS1vd05PTWptQ2xvUE9BWGQ?oc=5"
+  },
   {
    "title": "연 4.5% 내건 현대차증권 ELB…모집액 5% 채웠다",
    "source": "한스경제",
@@ -497,12 +515,6 @@
    "source": "로이슈",
    "date": "12.18 13:28",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LUTN6ZTI2OHFxLXk1QUdtSzBwWG5DSzJsZGVmcmdPS3UtbkViVkp1ZkV5LTgyX0lyUVBSTTlpUEZHY2NYb045TW04UFlEaURBQzZkUS1CeFUzU0cwSVRubVd2RW5yV0k3ZWVWUk5wbnBCQmtBZ1ZFMUhR?oc=5"
-  },
-  {
-   "title": "현대차증권, 마스코트 ‘산타 레오’ 인증샷 이벤트...나눔 문화 확산",
-   "source": "핀포인트뉴스",
-   "date": "12.18 11:25",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VT2pkbThfdFVRNmJ1enVKNWRpS1h2VXZac0FpRHNtRVNrYXRWWThTalg0YlRBa2JjMmVJQURNdW81aktnUmpwZjBScXFUQW4xQ0JBTDM4RXZmXzIzamlocXFZLWNCMlcwT3BRdHpWT3ZPdkHSAXdBVV95cUxPZlBWamlYdTdGUlFabUVLdnRLS214ZTNLakNuNEVRNGxSUktrNnBLWHJlLVpRTTRxd1kzbEx4dFBDVTFOZU1oNEc3Nm1JSUR0ejViOFpYX1plZUFndnJhOXZKeFBfN2JmemFKM0d3cXlwMFNuV2JjOA?oc=5"
   },
   {
    "title": "현대차증권, 마스코트 '레오' 활용 연말 인증샷 이벤트 실시",
@@ -727,12 +739,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QnAzNUpJdldybUhwemJkdjJGRHp0TFJhZ05ORGhsSVpjclZaa2IyWVhwYUFHM3pLZ3hfYWtBRkRRdDdTdWR1Yk1fRkhLZHZpZUxGSXZOeFhDS1pxVy1YcDJkWWd3MVdO0gFuQVVfeXFMUHdOWFpxZlMzY2FWZ1FfVGlwTzVWWng2bTk1SHJwUTBJTDBuY3NwX1JvTDRVdERQbERjNjZZdEZVdHo5RUVGZlpjcUZYSjI3T0MzUHpaSHlGVzBlMVZTUE9sT1NmQWtiRWo5aHNqS1E?oc=5"
   },
   {
-   "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
-   "source": "매일경제 마켓",
-   "date": "12.13 17:27",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zUncwQXJKN0ptSmcyYXZUTVNMSEZ4bFpyNGxCeUFUZU1XZDgwdGtqcWlXZ0pOenotc2pTN3p2dE5RcVUwMk5oUFRkTWZkdkJvMlE?oc=5"
-  },
-  {
    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사…연말 따뜻한 나눔 실천",
    "source": "더퍼블릭",
    "date": "12.13 09:04",
@@ -919,7 +925,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 12:36",
+ "hmc_updated": "2026-12-21 13:42",
  "hmc_days": 14,
- "updated": "2026-12-21 12:36"
+ "updated": "2026-12-21 13:42"
 }
