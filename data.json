@@ -3,6 +3,12 @@
  "sample": false,
  "industry": [
   {
+   "title": "증권사 'MTS 포모 자극' 원천 차단 …금감원, 과잉 추종매매 막는다",
+   "source": "파이낸셜포스트",
+   "date": "12.21 11:21",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zT1pKU29fdDZxMWpTS1lsN0VmVDZQM3RxTVhoWVpvaHl2aWc0TGtpZzZlLWl2TWJxenpqRnVtRnllVGdBVFduRWIwaVViQ3N5U2JhQUg4MTc5Q0VOUXZWU2syWGc5WjB1dmhZVzBxNlF6aWFS?oc=5"
+  },
+  {
    "title": "금감원, 증권사 ‘포모’ 마케팅에 제동...타인 매매정보 공개 시차 둔다",
    "source": "더퍼블릭",
    "date": "12.21 10:15",
@@ -121,6 +127,12 @@
    "source": "서울경제",
    "date": "12.20 18:17",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzU3p5MFhmTnE0NVFyMkNKbmJsYWVaNmU4R21Zd1hmVk5mOFY4YWJ2NWt6OU9pdlRVRUpOcmo2eGN6NHBpcEtRQkNoSzhMRkVLZkHSAVNBVV95cUxQNmhIb0xqSU9VV2dVRjBsaU9KZmFvRmFLMWI4bDNFZF9PM3J5U2l5ekxMdjZqNmloM0ZuRW4wQ3FGTUttYU9kLXV6SHhtTl9Wazhlbw?oc=5"
+  },
+  {
+   "title": "증권사 MTS 과도한 매매 유도 막는다…금감원, 가이드라인 마련",
+   "source": "더팩트",
+   "date": "12.20 17:28",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCN2VfbktOVERaR2hxdzZJaDlmRm5GeWFudlpncWNsYkVuQ2tkalJPSUc4TzdRSnVxVmJINVQzbUZkNTZmeFptbExpLW01YXlnSnZORUdGa2JoQdIBVEFVX3lxTFByZEJiM0lBdFROODRsZkxiSllUcHdwdUhncTVqaGdNNEpfeG1vUm1QX2wxUjkwWVNPb1dEU1M4VkpGeG9DSGpraU5WekQ1dDVoNG5jRA?oc=5"
   },
   {
    "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
@@ -261,12 +273,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRzhWRHRXUlE0eTBUek94OS02NnpqLWRZdFR2QzBnU2ZKZ0VOLUdrbFk1R3JvOFNDak1NVGQ3ZzlMUTczZXB3WVhmOTNRQ1VhT0IzWTFSb0gxNm15aEtuOU5oQjUzSy00by1Va1VyWXU?oc=5"
   },
   {
-   "title": "증권사 MTS서 '추종매매 유도' 안 된다…금감원, 가이드라인 마련",
-   "source": "머니투데이",
-   "date": "12.20 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Yd2Y1RHBnblNDR0E3WFZZT1IzT29ReFF1My1TM2JnWFhPQWY5VDlVNFZsUG4taVZndkhnNVVyWTRNOW45Z3MzZ29LVmpsRXNZRHhUc29XaGtqSnkxQWhvZVN2b0pvQ2FF0gFuQVVfeXFMT2s3RlVzSDE4cGoyaVF3TkFfMEVCOGI0bU1fbk1lN3ctWUQ5RkhvVGcxbW5rejJoSmZXd3U5TUNWNVFqamRQcGNUOWQyQnBjbnBtRG1xbEhCb3ZqVmhfNTRMSlBwLWJ1blZlV2pXOVE?oc=5"
-  },
-  {
    "title": "[2027 증권업 대전환⑤] '단독 vs 각자대표' 엇갈린 선택…경영 전략 시험대",
    "source": "글로벌이코노믹",
    "date": "12.20 12:00",
@@ -399,7 +405,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
   }
  ],
- "industry_updated": "2026-12-21 10:42",
+ "industry_updated": "2026-12-21 11:41",
  "industry_days": 2,
  "hmc": [
   {
@@ -407,6 +413,12 @@
    "source": "글로벌이코노믹",
    "date": "12.21 09:36",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHNGczZ6R0FrUWFubHdid1pRLXRIXzREbmxFb21XOGRPRmpvdDRBWmNBYXg5RXROZmtURkdKdHl0amlzOVJoQWE1U244aS1QLW16R0ZFX3JjV1dUU0xxUG9fc2VZSVZha1hlVW5VRTBKMDRwckF5dXpVcnh6bFk4d2Z4X2s?oc=5"
+  },
+  {
+   "title": "현대차증권, 마스코트 ‘레오’ 인스타그램 인증샷 이벤트 실시 | 뉴스 | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "date": "12.21 09:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3diWkVVTGpWRjlxRUdfZW9NdDA1QUZZWHVzWDZUZEwxUEpUSzFqdzBuNEJYZnlsaVQwY0FVMW5OeHV2LVl6RGN6N2ZaVUI2b3ViQjlMdDJIWU1GR29UbFdodWIwZnNXMHhSbzFRZkxsZWZaLXJUbzhFb1V4QXFHbW5qUUxfOHNhSFM3cEN0OWVLWUlRT0lVMDRtdXNKQzVD?oc=5"
   },
   {
    "title": "현대차증권, 연말 인증샷 이벤트…발달장애인 예술가 작품 굿즈 증정",
@@ -451,10 +463,10 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENEFMNEpWU3Z6Qm12SldXa0RqTFZyOUtIWjBNLXBiMTg1Y2RCZFZvc05CSWVHYXV3TTRKOGNOSU1lRmFYVnUzODZwbzNuVGtHRkNRVU5jakFaRTFkV1FQNQ?oc=5"
   },
   {
-   "title": "현대차증권, 마스코트 ‘레오’ 인스타그램 인증샷 이벤트",
-   "source": "뉴시스",
-   "date": "12.18 14:07",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bdIBeEFVX3lxTE9XY1ZFVVVRN1pCN2V4RkgwR2J1RzdTLXJpanJiUi1fLXRidHNTMUloakQ3dXB1cU5GUllwQ1ozZVNLNmNoX3J6aFRBNGpUZ0VFTGp4T0RYZkhfa1d2REZaUDRiZ25La0UtR0s5c2NVRTBLUWs1dXh6bQ?oc=5"
+   "title": "[포토뉴스] 현대차증권, 마스코트 ‘레오’ 인스타그램 인증샷 행사",
+   "source": "CNB뉴스",
+   "date": "12.18 14:24",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CenpoT2ZXQkktX3hVWEpZRnFrRUFjMDUtQ3IyNXlJRGVwSkhHVFBXQjVXZUtMaTd6Q0RSU2x0LVBJem0tRU9BVmxNb2h4ZWdKMExpdjZLVjh0VjhPR2h2T0R4N2Y0d2FSTXI4?oc=5"
   },
   {
    "title": "현대차증권, 연말 맞이 ‘산타 레오’ 인증샷 이벤트",
@@ -629,6 +641,12 @@
    "source": "메디컬투데이",
    "date": "12.14 15:53",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MX3B5aUJWSEJHZXZ3V2JWNmFkV0JZRXV3SVF4alpvcks0UHF0Ukh4dW9PNDZKNzNFWmtLYUotMkg1bXFKdjd4VzdETDVrMjdKMXlyZEl5WkZuOTlmd2JVak9DNHQ2bTFCNktYdw?oc=5"
+  },
+  {
+   "title": "[카드] 현대차증권, '소비자중심경영' 사업자 재지정…고객 중심 경영 성과 인정",
+   "source": "프라임경제",
+   "date": "12.14 13:45",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SRURJbVJ0TFR3UFR6X0oyWU4xN1ZaRHNvdGIydXVoOWhlQVdzcUtXOWNubG9rRTVJQlFsWnd3WXVsWTljMVp2eUhGRlFlLTJYWDV1b1c3ZDhNR0M1WGNKRE5vcFdsSHo5ZGxSMnFlRzA3Zw?oc=5"
   },
   {
    "title": "현대차증권, 한국소비자원 소비자중심경영 사업자 재지정",
@@ -895,7 +913,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
   }
  ],
- "hmc_updated": "2026-12-21 10:42",
+ "hmc_updated": "2026-12-21 11:41",
  "hmc_days": 14,
- "updated": "2026-12-21 10:42"
+ "updated": "2026-12-21 11:41"
 }
