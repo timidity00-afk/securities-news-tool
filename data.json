@@ -3,6 +3,24 @@
  "sample": false,
  "industry": [
   {
+   "title": "유안타증권 “중소형 증권사 중 부국·대신·교보·현대차證 주목”",
+   "source": "에너지경제신문",
+   "date": "12.22 09:15",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjY3RDNlVZelR5cVMyTkpybEtRVUhua3hVekNodDE3UGo1Z25QaV96NzV4V1VCckNSaVh3TDNKU05qQTI4eWJGOE5HQmVIRm9HWll4bi00Um5HXzQ?oc=5"
+  },
+  {
+   "title": "[증권가 크립토대전] 토큰증권에 달라진 경쟁구도, 상품판매도 협력",
+   "source": "KB Think",
+   "date": "12.22 09:05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IQTFpM3dWaExaNXBBSjdSN3NMdC1ZWjg3Z09GNGdxQ3k2bGxaUFBPWS1RUzJyUk9xc1VWRVlSSnZoaFBsTjQyck1NMFZMakY0LUNYZHJ0RDdvM2w3OEFTVFhzbFhzcjJiZXVlaTJLU0c4UQ?oc=5"
+  },
+  {
+   "title": "증권사 AI가 일제히 매도에 나선다면…금융시장 새 뇌관 ‘알고리즘 쏠림’",
+   "source": "더파워",
+   "date": "12.22 08:45",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lLUtpS0JfZTBCVEVaVzZxdGVMMUo2NGYyU29QSlNwUm83c3MwWGxyWUVMWWRIUlIwMG9YdXZ2VTd6b0tHZVZYVWpMRW9QWnZuajFLZzU3UlM1aEZhWUk5Z2E1UWQyOTZVbm5uUmhzQkZaTmNNYjhPb2UyMV92dw?oc=5"
+  },
+  {
    "title": "“AI가 내 연금 굴려준다”…널뛰는 증시에 증권사 ‘로보 연금’ 경쟁 본격화",
    "source": "Chosunbiz",
    "date": "12.22 08:31",
@@ -21,16 +39,16 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JM05fakMzeVAycmt5NlpfSGNFUEhlSnNOZGRpZ2VTTDNPVEJZR3k0a2lWWkV4UWk0aWREZFVqWWhyT1doRV9qakp2M250MW9JWnJGSmhsa2F5ZWlQRmllWXZLT3Bfejg5bEJ2UDE2YnZBZw?oc=5"
   },
   {
-   "title": "증권사, 자사주 소각 속도…대신증권 연내 67% 이행, 미래에셋은 1.4조 대기",
-   "source": "CEO스코어데일리",
-   "date": "12.22 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGWWdydk1EUURyZEJOa0UxTHNkMXMzbFhVWmxCWlE3cV9wd3BlUXlIZmJhNzB2TnBSbk9qY1QzSjZFWUJWVVZpT29JTkU0M0dIVlhiUUNUcnFGekY1MWl5QVVIZjRMZldU?oc=5"
-  },
-  {
    "title": "[DCM 2026] ①고금리에 얼어붙은 채권시장…영업 경쟁 격화",
    "source": "FETV",
    "date": "12.22 07:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ha3htZjZQWF9wSlJSS054eXF3ZVM2ek5BdDNrN0hWakR4My0wVjczWWNXSjN6dU9pY1AzejJ0SkJqRnZQWGlfM21kWUw3ZjBza1dZN09Ia0ZWTURHa2l1R2RaM19TSWE5?oc=5"
+  },
+  {
+   "title": "증권사, 자사주 소각 속도…대신증권 연내 67% 이행, 미래에셋은 1.4조 대기",
+   "source": "CEO스코어데일리",
+   "date": "12.22 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGWWdydk1EUURyZEJOa0UxTHNkMXMzbFhVWmxCWlE3cV9wd3BlUXlIZmJhNzB2TnBSbk9qY1QzSjZFWUJWVVZpT29JTkU0M0dIVlhiUUNUcnFGekY1MWl5QVVIZjRMZldU?oc=5"
   },
   {
    "title": "불장 끝난 증권주…이제는 성장보다 '배당'",
@@ -75,6 +93,12 @@
    "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPQ19IN25fbEJ1Q3ZwWnFqeHVjYVRFV1Ewelo1bVVnRlhhLXgxTzF2QUhqeFJXanVqNVJ1b1o4d2lDUWxLQjZFcFh6Tzl0OVZDTFgwZ2xUTFh4MDhCNTJTdGE3OGJ5bl9tbmZqTUVoTFE2VUM2RVVPeDhpbERmSHp5azFtWW1KSk5yMWU0M3NNSDlLQ256QUtEVU96TlFTRGJpU1NsblJ0dG14NE43MHYxMDRySGw1MU1GLWVRVEU2c3RCaGJ4SUFnZEQxS0prcXE0am1oZGNfSmFza25Id3h1cmthc1dHdlphVkRBdGExaW1uSEFNRG9DbmUtbkl0YkF1Y21reVFLZGNlcDJPRlhzUmVVaE1PSDJyQ2R2TzI2RnFsNGg3MmFZR1lBNmlUZjdsV2RzNlNlWjNnZFJHS0N6WWNUTWsyUDRwaDJSMTRtaWVsZ3ZwcHFFY0dheWdVT212WVI1ek5JRGYxeVpIQldLMjZBTnRaQTVXUXZnSF83N1ZEZGVIVTlMdFU1bnVWTnQtOUlaaWpfQktGZkVtQ1FiTm51T0dEc3Q4M2gwUHdvaHplaVVMQ0NQeFE4TUNHNk4xX0lGN2pDNHJNbndTSlZsRDBNWXJVUWJmMkNHQ3VWNHBkZXlxZmVhbVFqb19tR1FGbnNPUU9oT1FSSHhqU1B4VGpHTmRHYS1YRkgyamlwWUdxQUQ2TDFqVFkwMDZyMG1MOGtfakRNMjl3Nkx2SVY3TEV2NWRNa1FhZlpjSVMyaVBBX1dCeFhUdExZdzFjMlU?oc=5"
   },
   {
+   "title": "증권사 교육세 1조 '폭증'…이찬진 \"F4에 업계 입장 전달\"",
+   "source": "머니투데이",
+   "date": "12.22 00:18",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLUFQbGhwTHlFMnZYZjBKazN3TVZKOEgzaGxqVzBOdGFDcS1FQm5OUHZNZ3IzYXNPWGFQRUlBM3lpTXVaSDZwRHJIU29pWS16U1I5TjhTSnRSMnBhS0VoaGlnZnVGV0NN0gFuQVVfeXFMT0NNRlhqLWM3SmxDSVBUTnQ3cGdPaDlNalozYjc3WDBwYVJTOEtsYjV3Y3Z1S1B5UWxTRWNtSnV5SG9MTEVqb0JGcHU4N0ZoYjRDVXFRWXhHcmVuUFNGb0tFbkdkRUJXUFNDWXZqZ2c?oc=5"
+  },
+  {
    "title": "회사채 발행 톱5 싹쓸이…주인공 된 증권사",
    "source": "이데일리",
    "date": "12.21 23:48",
@@ -114,7 +138,7 @@
    "title": "내년 증권사 유동성 규제 강화…부국·리딩투자 등 중소형사 대응 여력 ‘시험대’",
    "source": "CEO스코어데일리",
    "date": "12.21 17:32",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMFhka2lWY2daUmpFY2hEckZTQzVFSVczSzk0dUZCam4xSHJ2aVhlR2IwQkkwWUNlcDJUX2swQlJXbHpZc2pHNE9nczBSSjhTQWFVd2hHdDIwYjRyaTduYWJ3anhuOWtsTFQ4?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRUMxY0Jxcm1qMkpneEVHY3Z4X2FKM2R1RHV4azBYa3lsRUFRUmR5dVppdnJLcDluYjBudWNVYlhWYTY0NG5hWHpUWnEwQ1FQWWJXdFpFejhadXlIU1hXRk5VcGhUYjBa?oc=5"
   },
   {
    "title": "금감원, 증권사 '포모 마케팅'에 제동...MTS 영업 패러다임 바뀐다",
@@ -213,12 +237,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvQkJaQlVpQ01MU1V0aFd2M3BodlhCSmh5amM0QVlwaTBOWTMwQjF5dTI2SzhQOVh1VlRZZ0h5VjFDTWUwMjhzakZGcGFYa1JJc3paUHpOeGl0ay1QWDNBSDE2VEoyOE9XNDFXa1JFaFbSAXNBVV95cUxPLTdvRnN1d3otNHRzZHhPaGp0b1NHU2NYUUR6aTBNeVpkMlg3eWJXb29JZU1jQWJiOXViQzF0Y2N5alN0Q1dORDZySzBYZFlab0NLeHc0a0w0WFNwNEJSWl9WeDhWTzd2NURSc3Y5Y0NhdWxJ?oc=5"
   },
   {
-   "title": "증권사 교육세 1조 '폭증'…이찬진 \"F4에 업계 입장 전달\"",
-   "source": "머니투데이",
-   "date": "12.21 15:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLUFQbGhwTHlFMnZYZjBKazN3TVZKOEgzaGxqVzBOdGFDcS1FQm5OUHZNZ3IzYXNPWGFQRUlBM3lpTXVaSDZwRHJIU29pWS16U1I5TjhTSnRSMnBhS0VoaGlnZnVGV0NN0gFuQVVfeXFMT0NNRlhqLWM3SmxDSVBUTnQ3cGdPaDlNalozYjc3WDBwYVJTOEtsYjV3Y3Z1S1B5UWxTRWNtSnV5SG9MTEVqb0JGcHU4N0ZoYjRDVXFRWXhHcmVuUFNGb0tFbkdkRUJXUFNDWXZqZ2c?oc=5"
-  },
-  {
    "title": "중소형주 리포트 25% 의무화 추진…증권사, \"인력 확보 부담\"",
    "source": "매일일보",
    "date": "12.21 14:55",
@@ -243,10 +261,10 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySjZkVm9JMFMyXy1qalBzRkxQa3FiUG9mcTNsWmpHWTZzcmNhU19peXQyNUVxRTlMaVpxT1JubHpWN1p2MXhCaHhsZ2JyclZpdzNDUG1HN1ZfQzBWODI0bFJXMUNiR0xZZG5JZw?oc=5"
   },
   {
-   "title": "SK, '중복상장 우려 해소 및 개정 상법 수혜' 증권사 발표에 강세",
-   "source": "매일경제 마켓",
+   "title": "SK, `중복상장 우려 해소 및 개정 상법 수혜` 증권사 발표에 강세",
+   "source": "매일경제",
    "date": "12.21 14:03",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xbU0zRzFVcHR3SnFYNHdFZ0h6dDlROWpER0E2WVlqTC15SGZJY0M2SFRBUEVmOV9NTkdOM2dRRWxRT0lkZ0Z2dHBJSTk2MEN6V3c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2QkM3TkRTVUdZRnFqTXIwNllwcnlsZ1Vzd2M5elpYUTFjNk5Sa1RnRFE0UXVyN3lWdU11QnNOZTZVbEFKWWc?oc=5"
   },
   {
    "title": "한국투자증권, 취약계층 지원 복지부 장관상 수상...나눔경영 확산",
@@ -331,12 +349,6 @@
    "source": "PRESS9",
    "date": "12.21 10:03",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjbl80QzRtTHlmNm1NdUdwejk5RlhZMFA2UWpwYzdqUDJrZmw3RDZoVVZwVzVfSzFhX2d4OUc5ZVYweWwtbDM4aHRZbVJlemE2U2hSclJIeUZlS1BmS2NSakdtMzhMQQ?oc=5"
-  },
-  {
-   "title": "타인 매매정보 장종료뒤 공개… 증권사 MTS ‘추종매매’ 차단｜퍼가기",
-   "source": "동아일보",
-   "date": "12.21 10:01",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZjNVMDJrZ1NsMndGeEpLeEgzcmN1Ny1sVk1YcDNtMHp2UEJaY0w4cVBCT1pCXzR6OFdVeGtrX1NHUU5CandZWE5sby12RlJqYXZmTTNIRVhiOUdhUW9TUFNDQndxVmt5YURuLXFZWjhZSloyMzQ5U1dWTGFZalQ4Wg?oc=5"
   },
   {
    "title": "지난주 증권사 CP·전단채 12조1천755억원 발행…금주 만기 3조5천287억",
@@ -565,27 +577,9 @@
    "source": "www.ebn.co.kr",
    "date": "12.20 12:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUWp5bkx0VzVMcXR5NWtqRmNfTlR6WDZOZTZWVUMyQ2pVNVg1U3lDQWpFSG5VZXNoXzVpbllDckEzM0JXWDJibzl2VWtRQWJpS295SmU3Q1l2YjlkWkdDWTExVDZYQU8z?oc=5"
-  },
-  {
-   "title": "새해부터 전 증권사 ‘신(新)유동성 규제’ 시행…중소형사 조달·PF 영업 비상",
-   "source": "매일일보",
-   "date": "12.20 10:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96clE2UklidlVSTEdLeUt5M1hLQ29ZLVlhOEhfbkEzSkFNZGJ3ME1YcmRmUE9fWlR1M21tTV9zX0lXazJYTmQ3amJ0dXRrUVJNek1NWjctXzdWVUJvRFVnLTgxQUo?oc=5"
-  },
-  {
-   "title": "해킹 확산에…증권업계도 '2단계 인증' 도입",
-   "source": "전자신문",
-   "date": "12.20 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXVFFQU3NVZGppWTBBOXNfemtLaTZRT1hTckVIdEFzRWl4VjRwLXcxZ2xKazhUN0tVUEZsX05BdXAwTTdVcU1LSlB5X3RDdw?oc=5"
-  },
-  {
-   "title": "신용공여 이자수익 3조 돌파…빚투 문턱 조정 나선 증권사",
-   "source": "PRESS9",
-   "date": "12.20 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xNlZRSkNpR0VJdHUxUjVsVndqRFNPdERJYXFQWVhheWhuM3Q3Ul9vY2RSZzlCRGp6MEVlbVltNlVUdEJUMHJYQV9yeDRGSkY4MnJqY2dmaUZDeldvOHF0ZlpubkFRUQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-22 08:52",
+ "industry_updated": "2026-12-22 10:19",
  "industry_days": 2,
  "hmc": [
   {
@@ -823,6 +817,12 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqQUdIMFhiMEkyd1duMTNVaGlsU3hSeUJSeXRPZXlDbnRjV2hJekE4NkVPX3hLSF95TmExaVB4elJydWtiTjhQd0ZnSm1UN0FOUTI3ZUxrLW1vb21yeVYwdEgyOU9Qb0I0?oc=5"
   },
   {
+   "title": "유진투자증권·현대차증권, 공정위 ‘소비자중심경영’ 사업자 지정 [여의도 소식]",
+   "source": "매일일보",
+   "date": "12.14 16:22",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaTZQSDZGTU9Od2JrQjYwZ0pLNjJ3UlNmMGsxNy1kOHFNOUJpNHpURmxwZEpJaUIyYWljdktCRE1vdFRpWG45VzVLM0ZtMTlWT3I0M1U1SFpReENQTi0yU1BZcXg?oc=5"
+  },
+  {
    "title": "[카드] 현대차증권, '소비자중심경영' 사업자 재지정…고객 중심 경영 성과 인정",
    "source": "프라임경제",
    "date": "12.14 13:45",
@@ -879,7 +879,7 @@
   {
    "title": "현대차증권, 임직원 직접 만든 빵 취약계층 40가구에 전달",
    "source": "매일일보",
-   "date": "12.12 23:01",
+   "date": "12.12 17:00",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaEJWR1kzNzFHNTR0R2Fld2FQQUZEMElwd2VwWTlEYkM3UlJLNWtxUkVUZllNN21UWmpueU8yV2Zpa2pzOXpQUHhQRkZHM2NfNnRLOURkSTRxdlFMd0VwZGZQMTg?oc=5"
   },
   {
@@ -919,12 +919,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QVGxWOGx0MzF1YzJKWjlQUWQ4WUVLQWZPVFE4MUxQdno0c3BsVXI5cGZiM2Utd0pKZGRSSHBTUmptSHM2eDVQUlh6by04N0pMME1Ha01XSGhONFBheVBYQUZlbnU2TjZJbjgwVmVVdWhUZw?oc=5"
   },
   {
-   "title": "현대차증권, 취약계층에 직접 만든 빵 전달",
-   "source": "뉴스포스트",
-   "date": "12.11 14:52",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbnlGRXpkaXdvVG8yTWVWdVY4NkZVRm1iQTJJQVR6WFpjWVNoR0ItanhOSExEb05KWVQwVWY5Rk9lbm93Q3V6bVN0dGt0RkthYnRobW55Qy1PRmQ3Q2t1NFNsVk9VWkhnM3c?oc=5"
-  },
-  {
    "title": "[저PBR 기업 점검 ⑤] 현대차증권 0.31배…차세대 원장 12월 가동",
    "source": "코리아리포트",
    "date": "12.11 13:45",
@@ -949,7 +943,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNGtnbXdIY243eE5JVmkxU0RUYVp2Q1JwbEhpQnRQMDdsZlJGWDVWbDFyeTFHT1M1WkJjaE5IM0NOeFhjb3NJX1pXcWtvSjBVUUtiUEo5a01Nb0JXaTJz?oc=5"
   }
  ],
- "hmc_updated": "2026-12-22 08:52",
+ "hmc_updated": "2026-12-22 10:19",
  "hmc_days": 14,
- "updated": "2026-12-22 08:52"
+ "updated": "2026-12-22 10:19"
 }
