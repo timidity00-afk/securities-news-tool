@@ -3,10 +3,46 @@
  "sample": false,
  "industry": [
   {
+   "title": "대형 증권사 모험자본 공급 의무 두 배 상승…벤처 신규 유입 자금은 '글쎄'",
+   "source": "뉴스핌",
+   "date": "12.22 17:54",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcHBfMGU3OWFoNFloZGttb2xzeExmNzhpeHRDUmRSdENUMG9pbzl4MFRqbUtqaWJDdG1OQ3JPOXJKQmtLV1JuMGp3RWR5S1ZEbHhkcTZqVVR0Wnd3?oc=5"
+  },
+  {
+   "title": "고객 유치 창구 된 증권사 MTS 커뮤니티···규제 강화에 제동 걸리나",
+   "source": "뉴스웨이",
+   "date": "12.22 17:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbklmeHY4VmxsY1NBQ25EWnhxbGdyQllKR1c1X2o4RDFQSmZoQTlQa3pfY19NOXhmUDNpcmNWX3RNdmltdmZyQzBwQlJQd2ZiSnBnNTg2dE1yZERqUTNkTndSN0tDVDk1?oc=5"
+  },
+  {
+   "title": "주가 오를 중소형 증권사 어디?…대형주 이어 반등 기대감",
+   "source": "더리브스",
+   "date": "12.22 17:10",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zWUFQUWtsclZEbllzN0hOMWZERFNzWjQ4MVZiaXBxdUI0MTFDanFwclZNTllCc0t4QnBjRThRZUNvQVF5ZzVPRF9DWTFEZ2s5cHdZRkFZZ0pKZ2lQd3pJWU5FdUlQMVdQS3RZ?oc=5"
+  },
+  {
+   "title": "[더밸류 브리핑] 오늘의 증권사 소식...한국투자증권·키움증권·iM증권",
+   "source": "더밸류뉴스",
+   "date": "12.22 16:59",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyd280ZDJQVmZneUhfWnk1emF2T212YndfX05zRHFxV2k3T3AwR0hGbVowV2ZyR0RqM0hOWXllbFdMTTdNc1AtanBlcmc4U0tlc0pERw?oc=5"
+  },
+  {
+   "title": "[단독]증권사 STO 인프라에 504억…'제3자 리스크관리' 관건",
+   "source": "머니투데이",
+   "date": "12.22 16:53",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRjJiMzRna3lFYkh6ZWpmbWxQX3BMRlJkQmpBQ09kZDBGa0RNVlNmeW5tWUlEdS1GXzJGME1rWnJXY1ExTnJSOTJ4Q184ZWE4VWtMVVpqdjFsZm5CTDhYT0JKbzUyQ05q0gFuQVVfeXFMUEVINkJWeDh6MmlMSkQ1XzJhclpCR2MxZUVOUV80V2FRWUF3dWtuWFNOX1pRME4xenJBSFNfbW41dGp0V2d5LU1IRmhLa3lrYzJicWh4YjV3MFlXTGdyOTBWblR3Yk42WWdiZWFLbVE?oc=5"
+  },
+  {
    "title": "내년 증권사 모험자본 의무비율 20%…벤처 사모펀드도 실적 인정",
    "source": "전자신문",
    "date": "12.22 16:40",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zRDAtNVB1blBDci1zMk1INklaekNhTmg2MW9uOFdfdjhHQl9kOTU1aEVOek1faXBiaE1Na0t2YWJIb3FyY05YeU8xZ3Zfdw?oc=5"
+  },
+  {
+   "title": "한국투자증권도 AI 투자정보 강화…증권사 앱 경쟁 가열",
+   "source": "투어코리아",
+   "date": "12.22 16:36",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvZjhfU1NPMXFWOWt4V3dEN1hDZ0I0aWlKTnUzbUN6ZFFSdFFGQTYydS1lSGhfdTRyTmdpQlRiMXctajZ6ME5HaW9pQzRlQWxQVnl4ZlJJMHZjVnFDVmxhTU9MYjF4ZEN3T251QmpB?oc=5"
   },
   {
    "title": "금감원, 내년부터 모험자본 인정범위 확대…중소형주 분석 증권사에 혜택",
@@ -52,9 +88,9 @@
   },
   {
    "title": "日, 은행·증권 통합영업 허용 검토…규제완화로 자금공급 확대",
-   "source": "연합뉴스",
+   "source": "매일경제 마켓",
    "date": "12.22 15:43",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qaEV5bXhFVGtoRmh5eWdIcFJXMnZBeWxEUDFWa05sUnQ2QnBWbV9fS0U2UkdUTkgxVWlJU2RaSzVFMHZ3S2wxQXVJZXlFQmVqRzJ0OGFQb0J0WUXSAWBBVV95cUxNcXRkQklldml3WVd4UmVYQTVWaWdwaURJc0VMTWdCRVFPS24tcENZODdOZnIzOW1FZ0R6dmZrTERxZ25TV2FIbHZvcHhlc2FGbVVNQlNZbkxkSzZNY3o3SEU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0Y0czdlhIbTRuNkpHeFlFeWF3bktRTVl3T2RoSFljSHRRLTNDaVpiSkpCLTV6Z0V4WDZ2YjZjVEZ6aDBhNVFKMkJGVURoamgzdGc?oc=5"
   },
   {
    "title": "증권사 모험자본 의무 두 배로…금감원, 인정 범위 확대",
@@ -121,12 +157,6 @@
    "source": "블루밍비트",
    "date": "12.22 13:55",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54cnY2ZzZJbVpRR1FSc085clJ1SUZxQWozTThjVG14WGpXRzI4c2RvU3hFWE9jeEJUbUZnNTZveFV4Y0ZOcDZCYmR5VkhvZl9k?oc=5"
-  },
-  {
-   "title": "[인사] NH투자증권, AX본부장에 이형주 상무…카카오·현대카드·증권업 거쳐",
-   "source": "https://www.ppss.kr/",
-   "date": "12.22 13:53",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ba1NZSFVDaE1zNmVrLWZLT3RGWDhIVjFwTGkzMnlCSjF3RDY5SHJsbkZLUVlEMEp4X25GbVVnSFAtMENyQnkxY2ZpN2VNYmU2YzdYc29LbWIzUEMtVDBfT2tNQk0?oc=5"
   },
   {
    "title": "우리금융은 왜 남기천 우리투자증권 대표를 다시 택했나 [인사돋보기]",
@@ -363,12 +393,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMFhka2lWY2daUmpFY2hEckZTQzVFSVczSzk0dUZCam4xSHJ2aVhlR2IwQkkwWUNlcDJUX2swQlJXbHpZc2pHNE9nczBSSjhTQWFVd2hHdDIwYjRyaTduYWJ3anhuOWtsTFQ4?oc=5"
   },
   {
-   "title": "금감원, 증권사 '포모 마케팅'에 제동...MTS 영업 패러다임 바뀐다",
-   "source": "핀포인트뉴스",
-   "date": "12.21 17:04",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjeURVQkpfZ0ktQnp3aG5JUzl5bWRXR1hPUkYzTE81dzJxUHdZVC1uNDJxaFVHc2ZHMzFVT1JxRUtRVXM4M1BjMlluSkc4U3VMLW5mRmVfbVp0RXVOamxOejNoaWhvdkNKT2EzTzc3M2RrbEHSAXdBVV95cUxPbDNIZlVOamxVb0pEcWdqaGdpLWRtSW5nbmFINE5lZW9Gc0gyU1hSYjJ0NWlKbXZyNDF1TWMwZ01qTlJBb3N1bTFVZWc5MDlsN0JSUTF2YXdPVXF0Q1hPR3czd1ZieW1ZOWRBaklUWFc2R3hRbDdSOA?oc=5"
-  },
-  {
    "title": "홍콩 증권사 해킹에 '무단 거래'…결국 거래 전면 중단",
    "source": "이데일리",
    "date": "12.21 16:59",
@@ -411,12 +435,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40WUVpTFZFbEdTZk52N0F1dm5FcW1hM2tGbEc0dGdtN2Q2aDRrTWp2OUFZcEkzVmhzT290N3paeXRRM1VPLVR6bTJlbkJFZS0tUjM4bDBsMVZTVUNURlo3cGFrd3BJZUFERkZNRg?oc=5"
   },
   {
-   "title": "해킹 막으려 '해외 IP' 빗장 건 증권사···비대면 영업 '딜레마'",
-   "source": "뉴스웨이",
-   "date": "12.21 16:02",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JbDN0TElZaUlLNlVSTGVpZGtGV1JHZnM5Wi15N0dxSnlDUHJkRzYzT0VqU0FXcUNwTmFYbXBuQTJ4MHJhcllka0R5R0JlZHcwTk1DQnlHY0VBMVdvVFEtNDZOOEh1ZDdDS2c?oc=5"
-  },
-  {
    "title": "대어 실종에 의무인수 부담…증권사 IPO 이중고",
    "source": "뉴스토마토",
    "date": "12.21 15:46",
@@ -453,12 +471,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUzlkY3g0UWdsWEV2elZLdnhoOWxneW5yVUwySHh3UnBSbm80dllIU0tOUTRvT0FVSHRPZHNxRnhSSVl5S2s2aTEtRWZrcXhpNmUtUmJFclZBMzAtZ0d4NHlEclM?oc=5"
   },
   {
-   "title": "현대차증권, 1만9225명 개인정보 유출…두 달 새 증권사 6곳 해킹 피해",
-   "source": "신아일보",
-   "date": "12.21 14:16",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVkx1SFZkQkw2NEU3cDUzNnJCaEJ5VjBJQ2I5WTI1NEpqRy0tdmNkQmdMenhuZGt4bTBiel9NalBlTFE1VzRLOGhLRG5fN2pJWGg2bmw4WjBkMTIwX3Voa05UcE0ySVh0UnVYVkFrMkM?oc=5"
-  },
-  {
    "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
    "source": "연합뉴스",
    "date": "12.21 13:28",
@@ -475,12 +487,6 @@
    "source": "연합인포맥스",
    "date": "12.21 11:49",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqM2RpRlZ3UDkyOVMwWG5TeTFYT1VXelpRcm9ZdDA4bVNkVldzMGhfd0hBWlJ5Q0pBdjFGWmtMTGZzX1A4TmV5OGtnSjlodzNhYlZuelRUQ0pfczJjejdTWDVDb0pvY1A3ZVNqakFVc3PSAXRBVV95cUxQekREQzdvREhVc28wVTFka1YweWd5QWc2SjVicjZya1RoWjJ3dkgzcVJ0ZHdDaHZsUnhETGVoeGV1TU5NZ1ViTWFOM1NlWjE3U014ZTBlTGd4dEpLUW93Z0w0SjE1NFhyRXpieTgxb1lDZ2lBRA?oc=5"
-  },
-  {
-   "title": "AI 썼다간…증권사 취업·승진 필수 관문도 10년 막힌다",
-   "source": "SBS Biz",
-   "date": "12.21 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeURndkhES1lPalRFWGZWUmJVbWhEYTc3RnV5UzI1dHVGSXRRN3c0REJxeGVKM3RmYjNMbGlXUGNsRlljTXlQNnJCa2NEM1h6RnRj0gFYQVVfeXFMTTdkb21DSjhkeU51dmlKMWRNRzFiTE02VXV0b0x1ZHdsTGNOa3lyNHFuUHdqSDBsLTdvQnlSTkx0ai1KVkZIN0JIeTV3aDZqOFQwTl9NYm5vUw?oc=5"
   },
   {
    "title": "금감원 증권사 'MTS 포모 자극' 제동",
@@ -507,12 +513,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRHBwNl8tSGFmV2xaZnZsazRzeUR6cTBRbnVjTHpEd2hxTVN3R1MtdWtFclNzSGFsWUVtRDBiWUN3cWs2TmxCTFYtMi0yeDdfZTFBTGNnY3p6RXZtajRmOWp0akk?oc=5"
   },
   {
-   "title": "금감원, 증권사 MTS 추종매매 제동…타인 매매 장 마감 후 공개",
-   "source": "알파경제",
-   "date": "12.21 08:44",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UeUw2Y2s5VUFOa1RTTVFGaXJIdHBBYm1HajVkWlNOZXJPYVoyVUpsVGhZbnpUYjRxRTlZemF3Yk1RVHZNaW4tQmE2Rmd1VU12QXpmN29hcnlxMVpxMDdzdEtIMUlIbXZDdjhxam1R?oc=5"
-  },
-  {
    "title": "상장 전부터 성장기업 잡는다..공모 한파에도 증권사 IB 조직 확대",
    "source": "한국정경신문",
    "date": "12.21 08:31",
@@ -529,6 +529,12 @@
    "source": "서울파이낸스",
    "date": "12.21 06:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cnR2WWo2QS1VY1RGTjBHRy1aODNXdjVKazdSalFDSG1qVnJ0TnRSZzd2cXBHWVJ3cWFNMWhXYndPSTJEVzRaQjhZRU9rVmhyMkoxNEozSWVZYmhSTmc4RkdNa1JrRTJVZGc?oc=5"
+  },
+  {
+   "title": "타인 매매정보 장종료뒤 공개… 증권사 MTS ‘추종매매’ 차단",
+   "source": "동아일보",
+   "date": "12.21 00:30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyejJKVHF1Rkx6M0RZSXFQdHp1bHRyMHVWVU5HUGdBMHBySWhxMnZ4aVJ2LWh1MGNHblMxd1BtamRLREU4WFVpNjBmX1JWN3BHRW03elVCUXNEVERtZEFlNm9ualdkMW9nNGJVdk1tUmZLTXhtcmfSAWZBVV95cUxOazd4WEpra0dTRlFqWUZIdWxVb1B1V1doUHBHTzVmaTJLbkc4S2lrenY4Ukg3TS1PZGUwdGtaTmJwSHY5VDkxMW9zYmFIQnl1YlY5anVTcklYclhETmx5a2hTZFE0OEE?oc=5"
   },
   {
    "title": "NH투자증권, IB 경쟁력 앞세워 은행계 첫 IMA 진출 [대형 증권사 탄생 10년 (1)]",
@@ -559,17 +565,17 @@
    "source": "뉴닉",
    "date": "12.20 18:15",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FZmdnQWFVdmVvWVNXSE41UGJTLVh3dUpWZ3JpU3BLYmZmT0dmb25oODcwdFdBcUw5WldIb010aTN4dVZaSHBpNk1reDVPM1JfN0Nv?oc=5"
-  },
-  {
-   "title": "금감원, 증권사 ‘포모’ 자극에 제동…MTS 과도한 추종매매 차단",
-   "source": "동아일보",
-   "date": "12.20 17:57",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pLTVPbFdPbVNtRUxXZzZZOUxhUDVsdmg1b2FlLTRMaGRydkVHSS1TWmE1OHB2enZ5UkVtSjhxOUdfVHZKRi1PTjJaX1Nyc2szR0hFMHdldThINXM5WjZ1eVMya29wWkNYRDJXcFhPT0R4UU9vb1HSAWZBVV95cUxPbVRYbnVuOThybHNQOF84aEtoSWZLQzZQeklDVzd4YnVoMk1jdm1pVnpYRHdBaWFHVEpPT3AtcDROckk0NG9HV0hmdUdpSjFVMzE2LTZ5T2Z5OWtrOTQ2OW1tLXQxc2c?oc=5"
   }
  ],
- "industry_updated": "2026-12-22 16:50",
+ "industry_updated": "2026-12-22 18:00",
  "industry_days": 2,
  "hmc": [
+  {
+   "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+   "source": "데일리시큐",
+   "date": "12.22 16:02",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85a3pMcmFncW5YdWp2NmxEUlU0ZFB1bHdvaTQ0NXNRWk8yLUNMNTVaRTd2NG1lNWFEUDVHX2tuRW5na0Flaml0Z2VIejg4Y2hRRjZpTGtrNDZEaDVvd1dpVVh4eDFNY2FfWnkzVA?oc=5"
+  },
   {
    "title": "현대차증권도 고객 1만9225명 정보 유출···증권사만 6곳째",
    "source": "서울파이낸스",
@@ -587,6 +593,12 @@
    "source": "아이티데일리",
    "date": "12.21 20:37",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlQWNDbE9FdTVqQUhHZUY2X1IzeU83R1NnR0pwRTQ2SVJ0OUZCaFEyc0FDdkpGelQtb2RHNmtwM2JMQklwRWlDaXpZTkFLdVhSVGJaZkxmZXZQa2x5ZU9GR3daMTFBblhI?oc=5"
+  },
+  {
+   "title": "현대차증권 1만9225명 개인정보 유출…홈페이지까지 접속 중단",
+   "source": "월요신문",
+   "date": "12.21 17:30",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UlJsRlg0aENWX0VEdk1YRmZlcTNVUE9nejJCcjBpNFQyeHREM28xODZJR3FjNlczakcwZFo4NE9Bb2pkdFUxMGNoTm1HRk9DSUNsdElvZmdNSmNYckY0TFVzcWNjWVR1ZHc?oc=5"
   },
   {
    "title": "현대차증권 고객 1만 9225명 정보 유출···계좌번호까지 샜다",
@@ -607,12 +619,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UkJXQjkzc20yRUF6SG9OZkVLVXhsWVNRTUpHVHRtbDkyY1hXQ3I3cWNEbGV2bVhXWHpIRWJ4YTlqNE0tZ1I2Q0lQUkE1OXlIVVZIZzU2T2NKcFhxbUVHaUFyV3hHMDJ6SlE?oc=5"
   },
   {
-   "title": "현대차증권, 고객 1만9225명 계좌번호·주소 등 유출",
-   "source": "머니투데이",
-   "date": "12.21 16:42",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOSGR6cUd6eXZiSW1JbWZ5WEpLdHNlUnZDSjI4aW51OWY0Y1pZZVVvdWlYVnFkUVdpaW92QW84N19ZcDlEUW9JWHhXYnlWU3BtX0pPdzQzcjk0Y1EwanpabmhmZ216Y0FW0gFuQVVfeXFMTzBfWlFoc1QtMXJOM2xKODZtMnNfQmhSbTJGNng3MWdlc1UtRmRVOWw3WmlMUUJXUXpfendtOUxqckJGYmEzSGk3Qm9zMmVKU0VoVDdYRTZJNzZXVlVIZElqVFdVVnVYZFdkZnpsc1E?oc=5"
-  },
-  {
    "title": "현대차증권 1만9000여명 정보 유출⋯계좌·비밀번호도 털렸다",
    "source": "아이뉴스24",
    "date": "12.21 16:09",
@@ -623,6 +629,12 @@
    "source": "강원도민일보",
    "date": "12.21 15:58",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QcmlfU3RnTDFPTlpqWWRGbzExVE9OSFdTMmdNcVQ5ZHNWeXJkV19ubVF0QmZyVFk3NDhjWHp2bzQ3T1lXRnBQdkFVUmJNMDVsZ01PNU56Zm5Cc2pKVDMzbURwSjRrbDg?oc=5"
+  },
+  {
+   "title": "현대차증권도 뚫려…고객 1만9225명 계좌번호-주소 등 유출",
+   "source": "동아일보",
+   "date": "12.21 15:53",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43NTVzajU4WE9NM0FpZERUY3M0azZsb19jbUdueDdzT0RCUW1XTUppRlZ4cUNNd2owVEhyM19uNFIybkh0TWVaTVZBcE9GR0UtekxrTWJqZ285UlFKbS02T0JMRlNWR1NJLU5QQ1RZWTZ5Mml2bmfSAWZBVV95cUxOMEU4OFFQYm5oX0RJTjNpbGhZSkJ4WTJrcTZMMDQzaHVJTmRyR2FzUHZzZzNvaDIxQlA2aldsSVZHUy01dGp5NFNlNnVGTDhiYzFackdBUFYwc1E3OGFELThLOUMxaHc?oc=5"
   },
   {
    "title": "증권가 해킹 또 터졌다…현대차증권 고객정보 1만9225명 유출",
@@ -679,10 +691,10 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QRWJBZ3liOHVfM09DbWNmTkFfWXJqRFl6cWhfM2g1d2dsYklVX05IdlRKeFZ6bkV2T3I2alJNbDFMQl9BYTVMakgtX2N2NVhROHRnZllocVFlbElUb05V?oc=5"
   },
   {
-   "title": "현대차證, 모바일 홈페이지 해킹…고객 1만9225명 개인정보 유출",
-   "source": "포인트경제",
-   "date": "12.21 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQ2l6aU9zQU1nQXFGWlhRdjN0cXB3NTVEWXl0cWEzNW1SZXRHcnl0UVdUUnhTMlBiTjhZLUpmblRqWUVBcVk3dXZjLXZQZlhpaDRqc1F5NmtsSmQ0MGxLSjhVNmRNY3l0dlE?oc=5"
+   "title": "현대차증권 해킹으로 고객 1.9만명 정보유출 \"홈페이지 폐쇄\"",
+   "source": "데일리브리프",
+   "date": "12.21 14:24",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LVGgxanBudGM4Z0J6RXlpYWpFRGItaTdybm1ZLUJzX2kyRVF3SThIX1d1WHUxb2Q1SGlDNzNGOHhIOWlqZWhSYlBQbEJFbnJ6MW52bXpfYnpYSWVLTldPODV6OGU2dDdQZHhFMVpR?oc=5"
   },
   {
    "title": "현대차증권 1만 9,225명 고객정보 유출…“계좌번호·주소·전화번호 등”",
@@ -697,12 +709,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZ0VGa29uYTVERXl5THNrY0U5ZFdjbnZYVFpPY2dFdG95eW5VQUY5eWgyMDZBMk9IUFhTTjJJMC04N2FneXA5QWlhT1BCeV85N0trZ1pSNzdFcnc5VEJESGxPNXEycG9nc0E?oc=5"
   },
   {
-   "title": "계좌번호·집주소까지 샜다…현대차증권, 1만9225명 정보 유출",
-   "source": "더팩트",
-   "date": "12.21 14:18",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1S3hxVVJZUDIxUDVFMTRna2J5cVZ3bXRjeU5Ic0NULTJZRkJzajNxRGJtNllZT243V2pnUUVDMFZ6SVdiNW9ZdUpQdTRBdTdHYk9kS3hOcF95UdIBVEFVX3lxTE9OdThIZFBPall0WXMzTFF4LVY3WkRyUTJIU1hhQ19HTWo2N3lDNWFCd0Vwc1pGWi1xSmNmc250TXdOcDdxMC1XWEIzY3FxZTNVZjZ5bA?oc=5"
-  },
-  {
    "title": "현대차증권, 1만9225명 개인정보 유출…두 달 새 증권사 6곳 해킹 피해",
    "source": "신아일보",
    "date": "12.21 14:16",
@@ -715,16 +721,16 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WeEZVZFBwZDlONlNYaGlDU0xPU2ZOODhjOHpYSmZNTjFDYmlpdzhjZ1VuOC15bUJNRDFGMl9rdFNsOXJQcERuT3NBX2RGbWhqUkZSbEVxcWVZOV9wVWc0?oc=5"
   },
   {
-   "title": "현대차증권서 해킹 사고 발생…고객 1만9000여명 정보 유출",
-   "source": "뉴시스",
-   "date": "12.21 13:58",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SemlWdEVaZ2ppYXVaT1NCN1hhYkMxMW1BLWhVWDZUR2Y3akM0SEJpblBfV3BRVkdsekRfcmpMM19vc0g2ZDMtZ3NXOGtBZXNzdG5QS2xSSUV5czVYOUZ4b9IBeEFVX3lxTE1iVVktOW5nM1V5NnQ3a0hVTjNYWmt4ODR0SVBOdjJjT01Fbm5vQ21rV1NaUUR0QlF6eGtwMEpORHowSGxCXzZDRjYyV0JvSmxMR2VZbjJSTEdNWWUxVEJNYkpOTlhvMzl5OHhYVWNIMlBRMkJ3WE82WQ?oc=5"
-  },
-  {
    "title": "현대차증권 해킹으로 고객 1만 9천여 명 개인정보 유출‥계좌번호 등 포함",
    "source": "MBC 뉴스",
    "date": "12.21 13:52",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnY3Q0THAwRjgwaTBPRkdaaENwOE9HLVIzNlNCaU9NZUgzY0IxbEpsNENVRlloZlJoZHVHM2xRQ1drZ0t2OW1pSTFJQXBlVEJpOXQ0dGprZVo2LXpYV2hWMmM3dk9MRFM1M1NxdzVHWDB3TWg3RWfSAXZBVV95cUxQNW5KWE5RMVBobnp4Y29aVHlFRmo4eEJ1WlVKb2dkYklmWGhUc3NSdU90QWlNNVJhaTExbnFSOU0wN2Y2NXZfcUlrMGE4QnZKZUJNZG82OG1pLTN2V0NuTmx3YzQ1c3ZSNFhYOFNUWGEwdDRPWHFB?oc=5"
+  },
+  {
+   "title": "현대차증권, 모바일 홈페이지 통해 해킹…고객 1만9225명 개인정보 유출",
+   "source": "메트로신문",
+   "date": "12.21 13:50",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FWk5uSUd0cU5LcmE2X1pZNzdNVUdZUmpFMDF5Q1gtNklKbkpSVTBwWE5FcDQ0SFozUm9hMFp4cjJtY1B6SG9CNUM5NFRRU1hkZ3N2MG90MmRCRHNfXy1pcA?oc=5"
   },
   {
    "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
@@ -901,12 +907,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QVGxWOGx0MzF1YzJKWjlQUWQ4WUVLQWZPVFE4MUxQdno0c3BsVXI5cGZiM2Utd0pKZGRSSHBTUmptSHM2eDVQUlh6by04N0pMME1Ha01XSGhONFBheVBYQUZlbnU2TjZJbjgwVmVVdWhUZw?oc=5"
   },
   {
-   "title": "현대차증권, 취약계층에 직접 만든 빵 전달",
-   "source": "뉴스포스트",
-   "date": "12.11 14:52",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbnlGRXpkaXdvVG8yTWVWdVY4NkZVRm1iQTJJQVR6WFpjWVNoR0ItanhOSExEb05KWVQwVWY5Rk9lbm93Q3V6bVN0dGt0RkthYnRobW55Qy1PRmQ3Q2t1NFNsVk9VWkhnM3c?oc=5"
-  },
-  {
    "title": "[저PBR 기업 점검 ⑤] 현대차증권 0.31배…차세대 원장 12월 가동",
    "source": "코리아리포트",
    "date": "12.11 13:45",
@@ -931,7 +931,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNGtnbXdIY243eE5JVmkxU0RUYVp2Q1JwbEhpQnRQMDdsZlJGWDVWbDFyeTFHT1M1WkJjaE5IM0NOeFhjb3NJX1pXcWtvSjBVUUtiUEo5a01Nb0JXaTJz?oc=5"
   }
  ],
- "hmc_updated": "2026-12-22 16:50",
+ "hmc_updated": "2026-12-22 18:00",
  "hmc_days": 14,
- "updated": "2026-12-22 16:50"
+ "updated": "2026-12-22 18:00"
 }
