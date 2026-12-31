@@ -1,7 +1,195 @@
 {
- "notes": [],
+ "notes": [
+  "hmc 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests"
+ ],
  "sample": false,
  "industry": [
+  {
+   "title": "초대형 IB 노리는 대신증권, 자본 경쟁 속 '주주환원' 차별화",
+   "source": "https://www.ppss.kr/",
+   "date": "12.31 14:39",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Z0sxNmM5TUZLb2tOX1Rzb3cxWkJNbFFzS29vcGdWVDBOcV9XNTVORWVzb04yM0NBckFXMkRHWkVGVm01Z0ljLUU2cnVxQkdETUQ5UjhyTjR1UzhlM1YtMXF2REE?oc=5"
+  },
+  {
+   "title": "[신년사] 황성엽 \"증권사 법인지급결제 허용…기업금융 규제 풀 것\"",
+   "source": "한스경제",
+   "date": "12.31 14:32",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiS1VGQW9aWk12dXhucU9sOXVuMTdZVmxyY3NYUGlrSGFsQmZaX2loMGRIZ2tVZUtBNWNCajhuRjZSR3VFU0xkOUZ0aFdTdFl0Z3lpSy1Ba2dMTllUU0ZldmxSa2dxdU1nMURv?oc=5"
+  },
+  {
+   "title": "암 투병 환자까지 등쳤다…'증권사 사칭' 70대 수거책 구속",
+   "source": "머니투데이",
+   "date": "12.31 14:17",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uN1A0blZyRGtNSzNZQTN2UkphTlBqQ0ZRT2RYNldsdVlPQm5oZXpyd2xBT080WGVrelFjeUNIYUZXQklldExjcXF0T0hkOUlHenhVTlRibk1XeVlqMzVHUXZQVnh1QlozWWQw0gFwQVVfeXFMTzRZd2Naa2xLUzRxemF3RkhvQjBlNnE3U00wQ2RRell0S3VEeDlNUHdZcUZUVkhJZTJsWEdPR19qY0ZKclRGVXVtdUc5ZFVJT1pXS3B0OVpoZl94Z2VsbU5pTUNreC1GWXo1VG5kU202bw?oc=5"
+  },
+  {
+   "title": "증권사 실적 상고하저... 내년 증시 불확실성에 수익 다각화 과제",
+   "source": "이코리아",
+   "date": "12.31 13:38",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TemlTakVUaGVNYU9CbXpEbUFXalVuMjZQUzZFeUlKTEhfNzdyMmpLa3Y2a1NTRE1VMmROaHpXbGliM3BKY2l3ODRuY3p5X0NfeEEwT2ZjS3ZKNV9LV2wxTG56dDBTbFRiN2Jpb1NkTQ?oc=5"
+  },
+  {
+   "title": "가짜 증권사 사원증 만들어 1억5500만원 수거한 70대 구속…항암 환자도 피해",
+   "source": "프레시안",
+   "date": "12.31 12:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtbEZDVDlNZ081bmNIZHdYYURHYjhPV2FBREdfVjJmdFBGRTNmbXZXRkgwR2d3NHBteklvWm9IQ0YtdXAza0tGd0tiOEVMRUtyNEhYanNWZDl2NUZDeXlGQ3NQUlA5c3duNWt3?oc=5"
+  },
+  {
+   "title": "[2027 증시 대전망①] 코스피 9300 다시 도전 vs 4000까지 추락…2027년 증시 전망 극과 극",
+   "source": "데일리25",
+   "date": "12.31 12:12",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdXhoYS15WVVBSUM4ZnVDOTQ2WWVMVmhOVGFlMEd3enZXV1pocjJhZHhtMXBGX1JOTEw2dl9VTHNDTGNwU2RocVN0clpzMW9ybTk5eGJCZFZaUU90ZW55SWxQWWZzbjNGM1o2UC13?oc=5"
+  },
+  {
+   "title": "공모주 청약증거금 이용료 1분기부터 지급…이율은 증권사 자율",
+   "source": "머니앤로",
+   "date": "12.31 11:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTDRnMEhLTGFhdGJOd0NqVTVJVFMyNG9wbUI3WDFPYkROSFVoLWxOTkNWYnVqSmt0aHNOZXd5bVRZMU5NQzNGQV9FOVJ3b2MxbjlsODROM0hkLThsR1BTWWh3S2NtTHU1Z2l5bA?oc=5"
+  },
+  {
+   "title": "증권사 사칭해 사기 피해금 조직에 전달...70대 구속",
+   "source": "전라일보",
+   "date": "12.31 11:32",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NaFB2VUN1ZkVrVTlMM1kxQWRrck1RaHdxTk5LNXpadnBlbjE4MEpjbGVaS0VMMHFFM0l3SVprcEFuOFFoTXhWRFdlM3BOUFQza1FGZ2ZCWjhxeXh6RFYyNXhybDhFSmk3b2dmSdIBcEFVX3lxTE53R0plNTVDVjV1ZlBBdzlFcG5McWVQb0VzSFZTcWhaQ2Y5MGpITlNsYzZxaWFaMGVTbXRYc0FqM1Q1V3A2eEdPTW5oLXd6b0pYNWhBQVJ0T3N3NnJkd25nTlZPNThhYlJZS21PQTY0NDE?oc=5"
+  },
+  {
+   "title": "[신년사] 황성엽 금투협회장 “증권사 법인지급결제 허용·기업신용공여 한도 확대 추진”",
+   "source": "스트레이트뉴스",
+   "date": "12.31 11:26",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OcFhhZktPZGxxMEw5TlduR3BkYUwzMl84dkJKenRqNk1XN2Q5RFJaVmRCWHh0R2hJUzJLUXNpZ2JMTUhncUhybm1BVVd0Vmh1bnhGLUNkTnN0dm03T25MdEZydjlvZ2libENZOGVneU1MMknSAXdBVV95cUxQQ2hVQ05KVnNhbENGZ2Y0Y2xBTHR4b2pYQ0c5UEdGOW00alVEMWtRT1N3ejBMZEJfMlJlYnZtVFl5M3ZYaVFxbU1mYW5tVUpoOHlOWWFya2hLQzNWblJaQzBKaHAxQ3UwZ3pBZ2pTQ3dMSnd0SzV1SQ?oc=5"
+  },
+  {
+   "title": "사업 다각화에 '투톱' 내세우는 증권사들…2027년 전문·책임경영 강화",
+   "source": "녹색경제신문",
+   "date": "12.31 11:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRZWZwMDZJb3RUcE4xbDBmWS1Tdnh6bmZDeGpZVld1cExGVDdmOHEzX2JzM0lxVzNkbEpYQmdQYVdxeEpNRm1Ja1RfaW5BTEJrRmxfWlE1MUY0bzVkeWJ0aXJHNTNqUXBv?oc=5"
+  },
+  {
+   "title": "증권사 직원 사칭 투자사기 조직 현금 수거책 검거",
+   "source": "뉴스데일리",
+   "date": "12.31 11:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ic091eWVZUVpKVmRyRmVORGJvaUFJMy1jZEx4eU5YTFRFQW1LUW1ibXFzdmxVdmxIUjBtd0dRa3F3S0hwd3NnQkQwUjNoNmdMendOOEpWZHRTZGpFMjZMRTd6MGYydG1VVUd3?oc=5"
+  },
+  {
+   "title": "[신년사] 황성엽 금융투자협회장 “자본시장이 기업 성장·국민 자산증식 뒷받침해야”",
+   "source": "아시아투데이",
+   "date": "12.31 11:08",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aU9MOHRqOGllU2RlZF9rN2IzU1llSm1aOWI5TDhVNFJyOFg3ekZPeEY2UzVDc013SHBqSFlhZDh2M0pJVVFpRHNiRVBoZlpEYVRrTUYxNDZHbW9oSVlta1R3ekVPUElzY0RZNm93?oc=5"
+  },
+  {
+   "title": "두나무에 2조원 투자한 은행·증권사들, 평가손실 우려 급증",
+   "source": "파이낸셜포스트",
+   "date": "12.31 11:06",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpaFIxUHN2UzVkaVhSM09WMm5OQl92bHFjRXNFVXdZVFh0RkpVN0pZT0VrTWpaQkVYeDVLRTZJWVd1ekhBbjA0VGxnbFZ4MG5jWDlrTHRQZmtXZnMwVE5EaFpTNnQ0d2ZPdFBRQmY0TEU3bElY?oc=5"
+  },
+  {
+   "title": "일당 10만원에 증권사 직원 행세…73세 투자 사기 수거책 구속",
+   "source": "중앙일보",
+   "date": "12.31 11:06",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBud09vbFBxQ0lQZ0wyMUlmQi03X0VyYVlEQzQwR2tlRHVYT1NmeDIwTVp1MU5ab1ZnM2ZLXzdDVkpkdG9HV0RYLXVMX1AyU2ptblhoOXBR?oc=5"
+  },
+  {
+   "title": "황성엽 금투협회장 \"증권사 법인지급결제 허용 건의할 것\"",
+   "source": "서울경제TV",
+   "date": "12.31 10:50",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16ZVgxU0VISGZWUGVuSWJ6b3IwRHFzbVdqRVAwQ0ZkdWM4NzAtb2RsaTg2SzZGbnJWa2tVMlFUNlFKWnVZd0pMVTN0dDJKYVRfci0wZ2luQ0JZcEdCOHNwS2VsU0E?oc=5"
+  },
+  {
+   "title": "유명 증권사 사칭 투자 사기…1억5500만원 걷은 70대 구속",
+   "source": "전남일보|진일보",
+   "date": "12.31 10:47",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdmY5bjRIZy05WV9MYlpZMEQ5bkctUUk4Z3hieEZUVm9FbFdfODZmNVphUllzblg1aG5Ra1BVdVE4cG8xZTJaLTc4bkpyYkxRYUloQXI3U3ZiY3p3U0lGRmQ5QkQ3OEZIRGFuTEN3bw?oc=5"
+  },
+  {
+   "title": "황성엽 금투협회장 \"2027년 증권사 법인지급결제 허용·퇴직연금 투자형 전환 추진\"",
+   "source": "아주경제",
+   "date": "12.31 10:41",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OUzVfNmFFenpxLWlZdDFhcW9RODJlSXBhUHhxRGhsd0t2NDBGUy0zVGdGM3NEVnB1WldqeU4yMHRhN2N0b18wcnVjWnVrZnZZWmlFNG1xdmN4Zw?oc=5"
+  },
+  {
+   "title": "금투협 \"증권사 법인지급결제 허용·퇴직연금 제도 개선 추진\"",
+   "source": "시장경제신문",
+   "date": "12.31 10:36",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IVkVxbU5HVDlVZkNfbG5scmpMSFlUcW5hOENzMHU2TVNrekp1N2VXNVo4QkE2UUI5RlZnWWVuRU4tSi1XOUhxcG5Xc0tkeXdvazFwcFJoaGduSE5xSWN2MEE5VTJjcVpDLTREQWJyS24?oc=5"
+  },
+  {
+   "title": "증권사 직원 사칭하며 사기 피해금 걷은 70대 구속",
+   "source": "연합뉴스",
+   "date": "12.31 10:36",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qUUpEWUZyNHBWMzJTUjlFT0R3d0ZBLXhsYno3aTdqNGE5S1p2N0tGWk1lTzZoVndMQU4wLUtPd1p0ZUZYN0FjcXlRczA1SUJVb182c3JNYjNyTzTSAWBBVV95cUxOS28zZl9QSkhacXh4TEJmdVM5QVZxNGxwRzJ4NExMZjlNdzlqd0pIbXdfYXRPQUFBYVdrSlZLNWlMWFBqTWp4c0dMc2JOTFVPSi1VX04wcEV4a0ZzSmMwUnM?oc=5"
+  },
+  {
+   "title": "[신년사] 황성엽 금융투자협회장 \"증권사 법인지급결제 허용 목표\"",
+   "source": "파이낸셜포스트",
+   "date": "12.31 10:35",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYlR4ekJKOUJVbUZ4NVkwWW9rWHdTTWhFZ1V4Rkp2TDlmR1ZqTE1qN0RMLW1IZWxIU3dKdnV5NmFfX19nRU1KN2R5ZkZnVzAzY1V1U2kteEFBSGVqSGctMkhuZjM3S1h6QXdjRzBETzFHUkVq?oc=5"
+  },
+  {
+   "title": "항암 투병 중에도 몰랐던 투자사기···경찰 연락받고서야 알았다",
+   "source": "경향신문",
+   "date": "12.31 10:29",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10aUYwdHhKR0N3MzRCRW1BUUdUb0FuLXVSXzltTzR2OUVsUnZNem5ydzdSb0Mza1U3R0JySzN5UU80eTNLazA1SDgyT2Q5b2JVdEVVbmFhTWREZ25NQ00w0gFfQVVfeXFMTXRpRjB0eEpHQ3czNEJFbUFRR1RvQW4tdVJfOW1PNHY5RWxSdk16bnJ3N1JvQzNrVTdHQnJLM3lRTzR5M0trMDVIODJPZDlvYlV0RVVuYWFNZERnbk1DTTA?oc=5"
+  },
+  {
+   "title": "황성엽 금투협회장 “증권사 법인지급결제 허용 추진…모험자본 공급 확대”",
+   "source": "FETV",
+   "date": "12.31 10:28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PMHVDZGZYMno4SkFTNkl1Q29aVjZmenZ1bFJyNTYyX1NrVnVSZkZOcmltcjlJc1JIWmVLT0pzUlpJYkVqV0VTUkF1U2xlQ1d3SENzR2dEcnhwVFNKNXc2eF8xbWJLTDMx?oc=5"
+  },
+  {
+   "title": "황성엽 금투협회장 \"증권사 법인지급결제 허용·기업신용공여 확대 추진\" … 2027년 핵심과제 제시",
+   "source": "뉴데일리 경제",
+   "date": "12.31 10:24",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOVm5yVUxKNlR6SnJ3MmZSR3VnYkN4RnZMd0plU0hIbG4zbTdqd2RFcE8wMmdVdkprS0F1UU5RTnZYRGhvbFJER1pFaTJqeDlzMVI4VVEwZmtEdXlraDE4VHhrVmZxN21Iajl5V3hPS3BPcDRaLVRhdUZ0d9IBgAFBVV95cUxOU21LYXlvTEJEOWY2ZVBoUmZscHJhUVRRMWZ4b1VNUEtnMW1oN2FXT20xaFlOUWFQdktNMEhYQ2dqci1mV3ZEeE5VREhaSG0yTzdiVWtVVG9sZGVzaDM4TWVkT0xUR1Y4WXN1VUhUM2F4ZFpRZUdYd1dmd2JzakhRMQ?oc=5"
+  },
+  {
+   "title": "증권사 직원 사칭해 1억5500만원 수거… 70대 구속",
+   "source": "이투데이",
+   "date": "12.31 10:23",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMZVFXZm8yZ0x2b3Fmd3haWXFuWkJhOHluNVE2bjFtTkhCRkthOTlnanNETm1wdmd6SXF2QldlR1VncHhmLTVLbEFMQXBGTEZ2eFl4eg?oc=5"
+  },
+  {
+   "title": "전주 완산서… 증권사 직원 사칭 70대 구속",
+   "source": "브레이크뉴스",
+   "date": "12.31 10:10",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VWUQ3engwQWlNRDgtZHU2SFlvUWZjWFExSUQyYm10dFBLNUZFWkItd1hmT3h2dE5rcnpGcFFiVXExQQ?oc=5"
+  },
+  {
+   "title": "[2026 증권업 결산] 9000피 찍고 출렁…11조 벌어들인 증권사, 하반기 급제동",
+   "source": "더트래커",
+   "date": "12.31 09:38",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yYVZubUI0aHlVZENEcVl3Yl85bjFUNFNhMkloQi1qNHJRa1ZUQzZDMkQtUXdvMlhHTklGZGRqQ0lUWDMwbHNkamF2UFc3QlJMbnFCQS1xcDg?oc=5"
+  },
+  {
+   "title": "증권사 사칭 1.5억 가로챈 70대 수거책 구속",
+   "source": "동행일보",
+   "date": "12.31 09:37",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQnA2VEF4bnc1U2hQdDVxNElCVDRyR29JVFpOWXdMbUxaLXBqVTBFWTQzVHA0bVRvSUZBcDZHM3NaSG5ON0lwUTRQS25lQjZEZFh0SFl3U2xpbUVCSlMyZTFsVHZhNnRu?oc=5"
+  },
+  {
+   "title": "\"은행·증권사 펀드 자금 어디로…\" 한국펀드평가, 비교 서비스 개편",
+   "source": "파이낸셜뉴스",
+   "date": "12.31 09:23",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZOGJabTcwUk92MURSbzFEbDZDdXZTOHotOVdPZnpMR3N4TVkwRTFtU2xFdGFMVjQ0YTNNcWp5cm9iLTdwRmU0R0dYWDc5ZHc4d0ZHa2VodGh6Zw?oc=5"
+  },
+  {
+   "title": "‘9000피’에 웃던 증권사, 반년 만에 실적 급제동…미래에셋 4056억 적자",
+   "source": "현대경제",
+   "date": "12.31 09:20",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kR19vWkdhNUhmRnc5bzB1aTBNZ3k2QWpWOURUTEl6ZFByVUZMOEdWSVRwZk5xSjFpV1VNMHc4NU95MktqcWt1ZDM2QzJ6eXhBZzJNZWhyd0pGTUdPTVNNMFVTVm5BZFVWTE1Z?oc=5"
+  },
+  {
+   "title": "국내 증권사의 아시아 탑티어(Top-tier) 도약: 역내 거점 통합과 구조 전환 방향",
+   "source": "KDI 경제교육정보센터",
+   "date": "12.31 09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yNnBrRE4wblgyaWZZNGVzZUZQVXNYcW1aTXJ1bXk0UXV2eVVnSmlMNVlnWlFvTGc5MFJYTTd2bDlLVWxha0lvVjlvbG13eEdzajgtdkw3dmY4bnZCb01PSWFfWkw2UHNFRENr?oc=5"
+  },
+  {
+   "title": "전주서 증권사 사칭해 1.5억 뜯은 70대 수거책 구속…암 환자도 피해",
+   "source": "뉴스1",
+   "date": "12.31 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51ajJXRkFXdWdnUDRMRWZOdlh6SC04TXNtQ2FhbExFNVFsdDVadEdqbS1ZUDdZU0s2V2dGaFhOenQyeDNwcEdQYzJjbktVMEJYUXpCNA?oc=5"
+  },
   {
    "title": "[데스크칼럼] 2026년 은행은 이자로 벌고 증권사는 장세를 탔다..고객에게 남은 것은",
    "source": "한국정경신문",
@@ -9,10 +197,10 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BNHZvQ2Q0QTdZZ1FvT0JpNFBqZHM4bW5lR2tZRnl4alc0Y0RUd3gzOS1NVEV1ci0zZDdKM1pyQUVFNUg5MDQyR0l0UkNSWk1CVlE?oc=5"
   },
   {
-   "title": "증권사마다 엇갈린 2027년 코스피 전망…4,300~9,000",
-   "source": "재경일보",
-   "date": "12.31 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1weHA4NzVhUS1WYTVaSTFaQl9CajQwNGNCX1d3aV80Wll4MGY3Y2pZcGZDWDBhM3IzRFN0cXlBa0d3NzBCeEY1V2pyOA?oc=5"
+   "title": "증권사 CEO 절반은 ‘투톱’…쌍두체재 왜?",
+   "source": "이코노미스트",
+   "date": "12.31 07:56",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuYk5JZzZfWktlNi12SUZONFFMT0sxSjRBcm5vRFRDUlBaVDV4dzlHVk0zVkJ2by1wMENlN2R3a1czLUVMSmt0eTlJemIxa2JnWlhMalpMNVlNcEVRSkpJd2hB?oc=5"
   },
   {
    "title": "폭락장에도 \"사라\"…못 믿을 증권사 보고서",
@@ -87,12 +275,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nd3VkWm0tbTRvREtfQklWTDdhRkZkaTB3dnJJRUNTS1NxVV9YVVhrc1VNUjEtZW1tc3ZIU3RRSjB3cEFweXZaQXE0TzhhTnoxNjhmTk5FS1p5MVdtQ05mdmFOaXBfeVc3b0HSAWZBVV95cUxQZTl1U1c3dFpjVEpEZjJjX044VTBvQzRWYnBQWjczeWpUb0RQSmZaMllLMlJwa1FvSnY4Z1NFRmNOYXByRHJGdmw4OEJGOFR1djdlSXdBZC1hcGt4OXN4VlVWV0hTNmc?oc=5"
   },
   {
-   "title": "증권사 반성문, 중학생도 하이닉스 얘기했다…전문가들은 왜 틀렸나",
-   "source": "톱스타뉴스",
-   "date": "12.30 20:57",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lTGppTlRaNVZUS24yT2FSWjFxdHRyNzJ2SWJzRm5RMUJoUnpFUk9RaU45SjhaU3NvQVhwWjJGN1U5WmdGM3pyY2pQbHlaZC1oMzhFZGhVYS1LdVQ5M2tlNnBnOEF1NEY5MThQcDBjeUE5QQ?oc=5"
-  },
-  {
    "title": "금투협-증권업계, 청약 위해 넣은 돈에도 이자 붙인다",
    "source": "머니투데이",
    "date": "12.30 20:06",
@@ -103,12 +285,6 @@
    "source": "매일경제",
    "date": "12.30 20:05",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EQUVBYUc2T2ZXOERqX0o2S1hxSXl1Y0RyMnFxUVpiNjEzNmZYcVZHeE5FTXdOSUtzVkEtaU90MHdiSWdzTk14TGJYWm9fU1Vlb0E?oc=5"
-  },
-  {
-   "title": "\"중2가 SK하닉 이야기…그때가 고점이었다\" 9천피 반토막에 증권사 반성문",
-   "source": "아시아경제",
-   "date": "12.30 18:56",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RbEJLU0pBcTVyNGQxYjZqS2ZMQ3lyazEwRHdiMzRMRGJYRUlLcS1UOHh6N28zWFAwN0tvQXlwaUk3NHZTUmZwSW5kRXNUM1VReTNOcGxtd3lmSFBOMnBvNw?oc=5"
   },
   {
    "title": "8조→2조 ‘용두사미’로 끝난 증권사 실적… “내년이 더 문제”",
@@ -147,12 +323,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4TWRGQkljOGUyUUhxalRERHFVN2NNN3pqRV84SGxnWG1ndXN1TG8wei1fRVJhUmIwQzVCOVNBY2VqeFJoam1zOGo3QzYzZ1NJVDY1MTRHa0h5VU9lTXk5VHN2Wk5zMTVm?oc=5"
   },
   {
-   "title": "[데이터 뉴스룸] 금융·지주사 영업益 10% 넘게 증가…NH투자증권·삼성증권 등 증권사 4곳 영업익 증가액 TOP 4 싹쓸이",
-   "source": "녹색경제신문",
-   "date": "12.30 17:44",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81VUxPUmN5clFWdWlCTVpDZ3VSLUozTEYzME1vZGZIc2RlT1M5MGp2ZGliU2tseHZnZGtxc05pZ1hucGloWXlzaFk2Z2o5SGxBLTRQOTBBR3U4ZFM1aVdHOFZPYlBlSngw?oc=5"
-  },
-  {
    "title": "본궤도 오르는 토큰증권 사업… 1호 증권사 경쟁 가열",
    "source": "MTN 머니투데이방송",
    "date": "12.30 17:39",
@@ -163,12 +333,6 @@
    "source": "전자신문",
    "date": "12.30 17:34",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoMmZJUERhSzNpR0pZMVZ5bzRPdXFwcHZYMms1X0gzbGZKblhobjJHb0VPRzdHaHlwVlkwU3I4X3I2UlVOdWpicnFkU0V6Zw?oc=5"
-  },
-  {
-   "title": "\"공모주 청약하고 이자도 받는다\"…증권업계, 증거금 이용료 지급 추진",
-   "source": "데일리안",
-   "date": "12.30 17:19",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOcllkdldGX1FjOU1VRzdGVjg0Rm10bkZPcjdlN3lNMjdRVXBrUDd2bzVWQ0F2N1BVVUpycHlVSmM3Ym54VlBqbTAxZ2FpZGh6SFR6OWxxVE94cXlwWVFSblViTV9KVkhYR3FQUlhrUE5xWmVndVJlOVU5cDAydllIU2F0ei12ZXNIMTFqZ2pRcllVNDc2V0g3TUdqWWVBaW5EYnRyZmhkckhldTFKR1NlSVNrbFdIU2pQREwtWURoSl9Kc0NXbEZ1d09ack1KSGJxYVhNX19fQ0pJUHNuVVFya0h0ZTN1QVFaeXJ1cHBELURLVm5vemxaMEl0VjN1dG03OWdUUlo3TEFQWE1PRlBFWGlCQ3hJVHBJWC15VVNyWk91d21lbWJFdFdhd2Frdw?oc=5"
   },
   {
    "title": "[새해 달라지는 것들] STO·IMA 새 먹거리 확대…증권업계 사업·규제 지형 바뀐다",
@@ -187,18 +351,6 @@
    "source": "인사이트코리아",
    "date": "12.30 16:58",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SbTFKVWFtTlpEUXJSckZHNERSOGk0Y0J1UWxwOGxFb0hLQU9HWVY3TFllYlBtY0hFeWZlckZiaDNfMC1NT21mdmN4TXdlTkRCZ0lHYXd5d0ZheGlkWUp6bGhDbDZMNHRPc3FQUFc5V3UxbEHSAXdBVV95cUxOU0liX18wYk1lZm1KQUhXQmJLNzhGcnZhVC1OZGlJSVFRSVJhMDUzMXJVeXFjN3VZclp2NnRDLVVDaHJub0RKUEh4TGM4UDVidks4VFczYm4wekVVanoybGtyanpUa3ZjUmJjTElHeTFvUW9rdm9fYw?oc=5"
-  },
-  {
-   "title": "롤러코스터 탄 코스피 1년…증권사 손익계산서도 '천당과 지옥'",
-   "source": "펜앤마이크",
-   "date": "12.30 16:40",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lazhfWmZWRC1rYU0zdGkxMDE3M2JaNEhFNjZESW9KcUkwdGZwcEp3dGpocDh6aWR5ei15SGFGTTQ3Z2k1Y3hoMmVtaFJld0hlQTRsYTM2V0lFdV9aTUlNcEo2cklxM1M2aHRB0gFvQVVfeXFMTTZXM2lOWWNYVXk0UTdpb3pUV1hKck1OSFpIVVZBMUR0M1IxSE9hWjd4dEx0WlhWVkZMZnJmSHlzZmQzMzcwM2FjODh4Ri0ySjF0Qkhva05NSnJwVVdJLUJ2eXVKajlTeUdPQnhGMS1v?oc=5"
-  },
-  {
-   "title": "[쇼츠]\"전망 빗나갔네\"... 증권사가 연말 ‘반성문’ 쓴 사연",
-   "source": "브릿지경제",
-   "date": "12.30 16:02",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aVhmc3FNYmtyN0QxVU5fVUp3M2FUckhrQUVCb2I0R2lXNFg1dXlhLUROM3QyMzJ3bU5oemYzbXlQTmstRWdIRVRLZzlRbmJIQ2duVmU4NXNPMkdLUllZ?oc=5"
   },
   {
    "title": "공모주 못 받아도 '기다린 값'…증권업계, 청약증거금 이용료 지급 추진",
@@ -243,52 +395,16 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01dTdTNlJYTlZ5UXFVazlaZ2dJdmg4eVQ1TlEzUFBLbC0ya0kwSTVsV0xVZHgzUTh1QTZHMktlZVVET0pBVm5oQU9YZWZEaEdPX3BIRkJOcGVzTzNrVHkxNHVhY2lmYmZOSktqaQ?oc=5"
   },
   {
-   "title": "[증권UP+] 공모주 이용료 지급부터 MTS·콘텐츠 강화까지···증권사, 고객 접점 확대",
-   "source": "스마트비즈",
-   "date": "12.30 14:56",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DUDl6eXBmNjZQQjZVaU93a194dHlOLU5YeWppZkRXejNIYm5mTFFCcHhTWHZqUVN0UUM4WmRNQWNhZENkNENObkt2ZU92SG1yeFRqWjlmM29SUWZEdFVoMWhCc3UyUFhvQVdhWg?oc=5"
-  },
-  {
-   "title": "새해 전자주총 의무화돼도 소액주주 통지는 공고로도 가능…증권사 '주총 알림'은 일러야 2028년",
-   "source": "녹색경제신문",
-   "date": "12.30 14:48",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGT251UjZNMDBVN2pCQXZldVhXUlJnMjFBU3owWmhHQVl1c01EaTAxYUdURFJaYnhSMTlpRE1rbGI4cXdtZmE1dHJUSWVTTFphMzRBYV9IdzlLeUxZNUcwTGVZTm91ZWFj?oc=5"
-  },
-  {
-   "title": "[심층] 교보증권, 금감원 증권사 재점검 주문 79일 만에…비로그인 창서 992명 정보 샜다 : 알파경제TV",
-   "source": "알파경제",
-   "date": "12.30 14:45",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9US3Axc3JKQ1FwQWtUTnpSUjFpcWZUdkZ5X2tpc3BVeXFDUE1oRldGVm5wM2hpLTVwUEVpb2tEUW9qMEllZXJwOVpJZ1Z3Y1UweW9xQzFJcVEzQzNCYUhFV3BvRU1lVHRsdjlqYWVB?oc=5"
-  },
-  {
    "title": "\"장밋빛 전망 내려놓지 못했다\"…'9천피' 돌아본 한 증권사의 반성문",
    "source": "연합인포맥스",
    "date": "12.30 14:21",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IazhzcmZrVzhQbmZOMlJCalpCZURBV2Zuek1ad2VsWGQxRG1XQkpjMHhEN0k5ZGR0WDQ5d3hodExSaTJ4MHR4NENnT3ZjLWJWczFuYjljOHU3ZWcwQkVvdGJoamgyQVh0YkFHWGdtSzQ?oc=5"
   },
   {
-   "title": "증권사, 공모주 청약증거금에 이자 주기로…내년 1분기부터 단행",
-   "source": "파이낸셜포스트",
-   "date": "12.30 14:15",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tZjRRQzVaM05ULXVFZ0pPNGliLU10Y0R2cmd3WEZQQ1VUT2VrQ25WSDhhRXF3VmdFSWZuLS03TWxsMFNUTFNrMkp2UTFZTFJsb0VrRkFCb0N0UUJlTE56bWFnSlFiMUlZTENDSERfVzl3TUZy?oc=5"
-  },
-  {
    "title": "증권업계, 공모주 청약증거금에도 이자 지급…내년 1분기 시행",
    "source": "뉴스핌",
    "date": "12.30 14:15",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrQmNGWDMwMUZsaU9RRDVmVzg5TlhlOVZISUNwNHBvVHl3LXFsUlV1R29IMmQxRWZLRkk3OE1iekpqakZmZkNVV0haeXFFZlMzNkx1ekdrcEhidzg2?oc=5"
-  },
-  {
-   "title": "[미리보는 2027] ③ 자사주 소각 시한은 9월…증권사 '남길 몫'은 3월 주총서 윤곽",
-   "source": "팝콘뉴스",
-   "date": "12.30 13:59",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxUUt4SE82UVJKSWprY0xPQkMxblVMNVBBamNnZzBCaGxoaGRzRkh1TkZadnR4TkYyRFA1N1hpVkQ1a19SMlhJSWpiaExfTVA1ZUNPbmpFeHNwNDVlUzNJTzduWUh5ZlVzcVBtTVl30gFyQVVfeXFMTVhoQWtyS0pFLW56WEJ6LTdJajNFWHNsMWR3S1EzUndaeFFYYjA5VXhnWnY3RFdRcmM4TWpMakgzMHBha2VVUHQwRjMyUGM3WEVWMGpnWjBUQWw5ZGNpVkcyOEhSZXlYaFRXN3hJS3BHbDVR?oc=5"
-  },
-  {
-   "title": "“중학생이 점심시간에 하이닉스 이야기를…그때 알았어야” 증권사의 반성문 [내가샀다]",
-   "source": "서울신문",
-   "date": "12.30 13:51",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83RkNSVGh4RHBqMUYzQ1AtR1ZWM3JpWU95N29KcnZtT2JXSGJHOERzeEVRUkNTYkFpTDR0YmVxa2o1NHVZVnc4NEZ3cmR5Q2sxVzJ1MkRSWU12WEt1VVkxMFNnQ09nNktVWm1EVWRXTFJtSGZ2aEZtb19xZUJhUQ?oc=5"
   },
   {
    "title": "공모주 청약증거금도 이용료 준다…증권업계, 내년 1분기 순차 추진",
@@ -309,12 +425,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wSE0zNEwyQi1BSS1wdU9fMENKZFpTa216enNDTjVibzB4N2VQOHBGVElubWFUTERvTHUyM1A2Z0dqakxDV3NwZXRkcnE2MnN2T1I5OVZR?oc=5"
   },
   {
-   "title": "“이번엔 다를 줄 알았다”…증시 폐장일에 반성문 내놓은 증권사",
-   "source": "미주중앙일보",
-   "date": "12.30 13:11",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WmNiNUR5UnpLYlQ4eWpIa1hYZW5ockVJOHpmd25wQ3pNb0ZaM0FRSGZxOTd0TEZacUZCV2ZBWFBUaGJZdUZTNjhORXFvS2JXT0dxODFqR3BkUlIzR2U5TEl3?oc=5"
-  },
-  {
    "title": "증권사 해외 진출 성과 가시화… 미래에셋증권 존재감 부각",
    "source": "이코리아",
    "date": "12.30 13:03",
@@ -333,12 +443,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kckxKYUoweGZ4WFVyNS1KRTY5Nm5TM1BvLUJ5SWh3WHh2Zmtldkdlci1iU2h1SlUteDkyTnNfNExONG5HT0lpek81aHZTc2tYNlJLTDNodGRjTVYzd1dPZ09OeEp0WDFMS1lVZHp2MnlfbHfSAXdBVV95cUxQdFhENHE5eG9JRmMwYXYxUGhKbVl2eVZZX0ZacERQOFRTaTIyaUVWN05ES1hHQnk0aUt5WlZwQTRSX3VOTXB3ZG5VVm8wb0k2UllTYjdfX213bDkzbG9VamgzTHdlM2N2QnVSR2JrbThrTVhBankxdw?oc=5"
   },
   {
-   "title": "내년 1분기부터 공모주 청약증거금 이용료 지급 추진",
-   "source": "코리아리포트",
-   "date": "12.30 11:45",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGT0xwZTJvMklPTGU3U1lneGs4aXpIMm8wNlA3emlPbTltSk9DQ1k0bldxNmFtNm9nMENoaFE1T2J5Sk8taDlIU0NXOWpJSHlRaXNlV2tqTERVaF9od2IyZXpEWUdKSTRlOWFnckpHck4?oc=5"
-  },
-  {
    "title": "\"이번엔 다를 줄 알았다\"…코스피 반토막에 증권사 이례적 '반성문'",
    "source": "KBC광주방송",
    "date": "12.30 11:03",
@@ -355,12 +459,6 @@
    "source": "이코노미스트",
    "date": "12.30 10:45",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TODBLTVR3V19DaEJMWXRvM3ZfVVN1d0JRamhMeVJGQmpJZDJjVF9VYWNLUmtTc3JHV21nWkhCV3VFeXVGTlNyMXo4cVRMZm56aTZ2VlRqSUExYzQ2dzVwMHln?oc=5"
-  },
-  {
-   "title": "유동성 규제에 달라지는 자금조달…공모채 시장 찾는 중소형 증권사",
-   "source": "뉴스저널리즘",
-   "date": "12.30 10:35",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ScmVmcThTemNUM0I1cnZsMjl2a1I3b1ZBb3RUS1IyUXRfMmZsTldsZW1RTW5qZWdQZTdlZEFPNVBNdUQ0LWRITkczclNlRHUwOTJ5emt3SEF3Xy1NbmFDRHFpVnJKdWdqT3d3?oc=5"
   },
   {
    "title": "미래에셋증권, 유튜브 구독자 300만 돌파…증권업계 미디어 경쟁 확대",
@@ -399,121 +497,13 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fNExNRkNFQWluVWEzTUpIeWdDSl9jQUFMZHl6ZXFybWs0OG14UFpQaTYzYndQQV9jVUVQeGxyUUpCOHdEaV83aFVvN0dfa29aMy1BQ1lfNWYtZGFoN1phYzVnREV3bVHSAWtBVV95cUxNNmdZakI4UmF4Y1dZdEFFU2tDSGFTd2l6Zl9Sako2TEYyOURuWmpQaTdOZE5ocGYtV0Z5dXgxQ2JMbVp2cWxjeGlXQkh4djZjQjVvaEM1ZHdCaUw1U3Vfbk9YSndmZW04cEV5bw?oc=5"
   },
   {
-   "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
-   "source": "매일경제TV",
-   "date": "12.30 07:29",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNGpLZEgxRVhxbk5UOFh6OHZsR0xudEEtRnhibUUxdWc3V1hFTHMxUVJ6MmZuZ1NybEVCbnJCNUxhVjRjYWNOWDlOS0pGWVFVNU5oNUtqN1dRaTVkREdQaW95UnZaeWV3aUdUT0xqVUxSVncwc3c?oc=5"
-  },
-  {
-   "title": "[이슈&논란] 제재액도 건수도 증권 업계 1위…한국투자증권, 3년 연속 무너진 내부통제 경고등",
-   "source": "뉴스스페이스",
-   "date": "12.29 20:25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUHd0UDhROUhfeEF2WU9hWUdQbTNfWldzMjI2SkJ5NGo1MWpSTzI0QVVOc3VoQkpleUU1UnB5bjBnTlh2Rzd6ZXJDR3RVWTBHQVVqd0F2OHlINWJjcVJFaQ?oc=5"
-  },
-  {
-   "title": "가짜 증권사 주식거래 앱에 고수익 내세워 수십억 원대 사기친 일당 검거",
-   "source": "한국증권신문",
-   "date": "12.29 19:31",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lb1RFSGNDUWdGSHJHSWlja2VldEFGLTh0RXhWVHlBTDUzckp6SFh3RzE0bURibUpqQ1NqcTdtRS02MFVWTUJfSXVzekloNG53Z2xCMEk4NXBGYWduMGF0dHkzSUlHeHllRUkwZg?oc=5"
-  },
-  {
-   "title": "한 달새 90% 폭등에 '관심 폭발'…증권사가 픽한 종목 뭐길래",
-   "source": "한국경제",
-   "date": "12.29 17:35",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qNlhyVks3ekhCaW5aZ1VOYlBfVXJ3Y0J2RjV4MkV4dHIwQXhMS2pXY1hudm95UEVCdExYR1VwbGxTUDcycjZoTDNIa0Q4c041T1Vnb3pvYnM5UQ?oc=5"
-  },
-  {
-   "title": "증권사 IB 새판짜기…조직 바꾸고 세대교체",
-   "source": "매일경제",
-   "date": "12.29 17:26",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yR3ZQcWlOUEpkYzFHOC1oc0dMcHpYY0JaMlJCNDZXMzBxbkZlVURTWi15clhSMGRGUldDcU5FYUg4QUlKeDlrMmVvRkhVZTlTZXc?oc=5"
-  },
-  {
-   "title": "공모주 한파에도…증권사 IPO 조직 키운다 [시그널]",
-   "source": "서울경제",
-   "date": "12.29 17:19",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oa1ZJdGZ0dGVNS09jS0dJWnBLdzdQcXZDV3pIai04dGdhQmlQZ2poa0h6U1VRUWJZZ2hGX2k0ZktSNHdCa1RzRjEyMjRlU0NTZWfSAVNBVV95cUxQcGstcUk0UFdWSnNuTzFqZm00LTdiNGRsNGlILXlzTzB5cE1hUWF2ZmFkQjlBcjVIclNGTVZscTIwdUhUYzJwcVhnOHJWOUtYcTJEaw?oc=5"
-  },
-  {
    "title": "증권사 해외법인 순익 4억5600만달러 '역대 최대'…수익성은 국내 절반",
    "source": "뉴스핌",
    "date": "12.29 15:42",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yYmI0QXVDWXRrRmNScmNpcmNvQWdzWTVwcjBMRHRCdk1UaFpkeTBNLUpCOWdvLUxlUTlsODZxcFRKajV2T1kyTUgtQUYyX1NrUTkwWnlrVGhlcWRO?oc=5"
-  },
-  {
-   "title": "포스코인터내셔널, 'Andaman: 인니에서 찾은 신성장동력' 증권사 발표에 강세",
-   "source": "매일경제 마켓",
-   "date": "12.29 15:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Tak1xaEpqc05CMEc1WVhsZ0FGZ2p5eXlzd21QZDg2ZlN1TGtDNWt6cnZCLTFwWjhSSGkxajVXYlFvN1k2STJOclZ0dkw3LThYTVE?oc=5"
-  },
-  {
-   "title": "토스증권, 임직원 등 997명 정보 유출…두 달 새 증권사 8곳째 피해",
-   "source": "신아일보",
-   "date": "12.29 15:27",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5UlFFT1ozaHF3OUtVR0JKVzFsekozOTFQaGNod1hLZ2tTTE1IR3ZWbkVzSUxQODNra3NmWUZkYjNBV0QzdEc2NjNYYXBHbHBraWE1TWdvTDhLdXI0OWV0WTVOWDNJWXhzT05lbV9RVXY?oc=5"
-  },
-  {
-   "title": "증권사 해외사업 순익 6110억 '역대 최대'…자본 효율성은 숙제",
-   "source": "한스경제",
-   "date": "12.29 15:09",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGTHBNbGlBdHhQSUtQa3R5ZElmVkFpd2JyZmN5MGpadE5MQ1JZaXdkOGJTQXNuRHZkTmpKdmZUejN2SWtOdFp3Tk1MR1pmRzlMQ1BQSXZieFVEa1d3RVZ1WTRYdXFiZVN6QzdF0gFvQVVfeXFMTWZVczE3WXpjaV9Ca1RLWnBLTXFUN0xuRlotRWRUSHRSbEw4SEZHS2dWSGY5MkNiR1ZSSUdDSDcwSFR1WVFsa2FKWVk1VTJPbWJYOC05MjkyRTQ1VGduMHNpb1ptTkpoSWhLdmVhWURF?oc=5"
-  },
-  {
-   "title": "케이프투자증권, 업계 실적 잔치에도 역주행…실적 악화에 신용도 ‘경고등’ [크레딧첵]",
-   "source": "에너지경제신문",
-   "date": "12.29 15:08",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQnlRel83Z3dHSGR6YmlpenFsY0RXd3dzOG1ScDE4NzBFdEpaLVd4SXg2YlFOaFR5OEtXaVc2dEwzZVYzYjRzbVhLaEJMQmlyNDFpZzhRWFQ5ZE0?oc=5"
-  },
-  {
-   "title": "증권사, 연금·IB·AI 조직 확대…수익원 다변화 나서",
-   "source": "필드뉴스",
-   "date": "12.29 15:07",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FWEh6djhJb3k2UUl4SDJIcVM5NFNmaFg1cENxR1VEeXpQelJ3TXVmbG92WGNuV2VDM0pRdTAzYkF5MWdPdTlfVFg5dERzNUFFN2VnVGtreUdqMzF1cjBESmNVbFNwUF9F0gFsQVVfeXFMTlJ4dDZjZ2p2RlB3dTcxR05qSjJCczhkTTUtX2QybjhTb3ZTVXdTcE9PSjduRjlCT2YxSjNOTXRjOHl4Um9SNGRzQTdlVkx1bDZEQm9lTmwyT3pPa1RqOTMzVFUwUHFmNzZOdW8y?oc=5"
-  },
-  {
-   "title": "증권업계, 토큰증권 사업 동맹 확대…공동 인프라로 시장 공략",
-   "source": "스마트비즈",
-   "date": "12.29 15:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qdl9CVlh4MXBDZGxqNWFJRDJ0eVYza2lHUUlFR2RKQ25YamZ1T2pIR1NGc3N5eDZRQWJkeDZXcHk3dHZXWVJkMklUc0syTENuazlKTWlvYmZkdmNOQ1ZyTVB2bDJVMFpySlBSSQ?oc=5"
-  },
-  {
-   "title": "신규 상장주 주가 부진에 증권사 불똥",
-   "source": "매일일보",
-   "date": "12.29 14:59",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZaXV4aGZtY05VMkM2ajlBSTdXWWhROE1yYm1vMjFGbTQ2bXEwcmxLTm1CWGFfc2JmNFlqbzl4dlA4ZUFyZlpCSnI4c2VwbUxoTGJTZzNXYUVYUFNBY2ZVR0NSWTA?oc=5"
-  },
-  {
-   "title": "새해 증권사 키워드는 'AI·IB·WM'…성장동력 쟁탈전 예고",
-   "source": "글로벌이코노믹",
-   "date": "12.29 14:41",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDFPTVJTLTJjZ3ZMaHJsYjNndWhHUFFLbmFxT05QZHh4amJ3ZDBPRl8yT0x0WHUxWEFpNHVaMWVOV1VaNDJjT0ZUTEFJRlNLTXdyUHNZeUZZLV9tODd2azdpNXgyUWk4UWxKdkU1MDFYaU8xX1hJeHdHdUpJUXdRNnBkUQ?oc=5"
-  },
-  {
-   "title": "삼성E&A '선순환의 시작' 증권사 발표에 강세…3.17%",
-   "source": "매일경제 마켓",
-   "date": "12.29 14:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15Wmc1S1hxSVZMLWl0ZDI1a2JSR29nQUtfdkEta2Y3TGxMWVlJaVc0QkV0Y2p6UUtUYUFMdGRabjRFYXdrVDRtd0xsS0pmdWxnLWc?oc=5"
-  },
-  {
-   "title": "증권사 리서치 개편안 통과…'괴리율 베스트5' 공개 빠졌다",
-   "source": "비즈워치",
-   "date": "12.29 11:30",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94c05rUndpNG1LRmQ0Z2hzZmIyc2RMeERtZmExRkROaWk0dHJGVFRTTmhKbExFb0ItYmFYbUZha2NGZkN5V1JxelJZdlUxdWc1Q0F3dENVUm40dXZyNXQwc2JZT0tRU3l4X1E?oc=5"
-  },
-  {
-   "title": "IPO 주관 '3강 구도' 재편…증권사, 내년 선두 경쟁 본격화",
-   "source": "비즈월드",
-   "date": "12.29 10:57",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nR19Cckd6Q2tuS2h2NlNRczM0aXpuOXpBUHdRQTU0Qk0xTGhCRUM4TWZTcDkxUnhHWUxBalhLNjhUN3ZESmcxTlp3SkVTMGRQajMzV0JWWWVaam82UmpNcFM3MjdyWGItQXYw?oc=5"
-  },
-  {
-   "title": "AI 주식투자, 확실한 승자는 증권사",
-   "source": "포브스코리아",
-   "date": "12.29 10:48",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UZmlvT3o2YUk1aGIxWko0S0tTOWpJdGhaUmtVakgtbDd5N3hvcm5sOVYwcVQtM1Fub2UxQTk1ODg3bTBTdHo0Q0N4M2xtUXVpSzJhX1BfUGxrTXNDWGtBV0Ewd0NmTjJGdjhhWjl2bnRjQQ?oc=5"
   }
  ],
- "industry_updated": "2026-12-31 09:08",
+ "industry_updated": "2026-12-31 15:27",
  "industry_days": 2,
  "hmc": [
   {
@@ -1005,5 +995,5 @@
  ],
  "hmc_updated": "2026-12-31 09:08",
  "hmc_days": 14,
- "updated": "2026-12-31 09:08"
+ "updated": "2026-12-31 15:27"
 }
