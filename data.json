@@ -3,6 +3,24 @@
  "sample": false,
  "industry": [
   {
+   "title": "코스피 4000에서 9300까지…증권사 16곳 전망 제각각",
+   "source": "자본시장뉴스",
+   "date": "01.02 17:30",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSXBuOVRSTDhHVVI4ZDdCM2pld2d4cVl5OENmaEg2VzFKN2NvNEh0TXkwWWlaaS0zd3pFOTBNbVBMVVJpU0ZpMWFWQWZSNklnZ1VxQW9oZHYtMzk2SkRpZmNtNGxYX0dz?oc=5"
+  },
+  {
+   "title": "롯데쇼핑 영업이익 35% 급감 전망…증권사는 왜 매수 유지했나",
+   "source": "핀포인트뉴스",
+   "date": "01.02 16:08",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rLXlQNkx0eVN6WDIzaHhuWGV5ems5UFloN19CWnlJajJRd1ozcHRZTzY1RFVJN01lLVBSazRRenZXbW5LSTVvSUhIN3g4b3ZOWlpSUmllNjVWYlBzOXh3OXFvOGNhTVU5WnhZQm5OQm12c2c?oc=5"
+  },
+  {
+   "title": "OCBS CEO: 2027년은 성장을 가속화하고 확장해야 할 시기입니다.",
+   "source": "Vietnam.vn",
+   "date": "01.02 13:14",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFdYTm5Iend0OEt5THlpVGdpSFFHOThiT0hDbDJKRGZma1lfUWgwcnRwOGQxRHZvd2VRVGFndmtpck5zSjhjVzExSlhGWDJ6OFVVUk5XTTJiQVlueDFVT1hBOVMtTFlBR21NdEgzemFZM1J6S0Q4dTRuZFRvX2d4OU5ZZlFGa0ZxTjFvWHpyNEFXdUlGUkE?oc=5"
+  },
+  {
    "title": "‘내부통제 성과급’ 챙긴 정상혁은 증권사로…김정남 신한은행장의 ‘무신불립’ 시험대",
    "source": "뉴스필드",
    "date": "01.02 13:04",
@@ -93,10 +111,22 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pZHBFQ1F5RnUxZ2pzYXR6VzFfNUU1anp5VmtGMlJROUFlN3hqeGdKcldERUR6Q0NCaGJ5dzVDOFJVbC1SYkY4ejdSUzU2RXFKMVp3WFM4c1Q4Nkd4aERSV2ZxQ2VldEFr?oc=5"
   },
   {
-   "title": "[2027새해증시전망] 증권사 주가전망 '중구난방'...삼전닉스 합산 영업이익 1천조 기대",
-   "source": "통일경제뉴스",
-   "date": "01.01 19:57",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6ZW45Y3NQWVdpSFFOVzY2T0w3YUF5RXlUU25JaEdZaE5ZZEw0VzZvdDcwSi03eU1LZTREaEMtci01cVFvamduUnhTZG1YRHQ2ZGpHNHhGc1BFcVBIZmlsQ0k3U0ZGZEhCQTdYUQ?oc=5"
+   "title": "[오승호 칼럼] 인위적 부양책으로 개미투자자들을 다시는 울게 하지 말라",
+   "source": "디지털데일리",
+   "date": "01.02 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wSTZTVjFPNXZVTm52Tll6bDVtYVNfbmxSbEtMU3BfYW02ZDctV1hZM1NFb0xFY05HQzJGX3FXU2VHT25ycUU1VDVQdDNibkNiY0FfNG1MQVM1eDJicUJIYmRZWko?oc=5"
+  },
+  {
+   "title": "2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000",
+   "source": "전남일보|진일보",
+   "date": "01.02 01:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCaTVkXy1kNXBnWFNxbVBCVzU0OUV6cjZia1JzelhVREJ1TG5aOWNoRU9QZ2JzWUNDZFhZZVhLWFVUSDZwY1NOTXZuOWZWb3gteDFPVENkMGJFd3hYb2pyRWtIODNpZUU1WGh0a2VvWQ?oc=5"
+  },
+  {
+   "title": "[2026년 결산-증권] 증권사 점포 7년 새 320개 감소…신한 최다",
+   "source": "한국금융경제신문",
+   "date": "01.01 23:36",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GQUtEYk9uZjIzMS1SNERGM0hTbzJyRGFFOVpwdmRNT2F5UldnNDc1a05oZ0Q0WGNuQVM2ZDhoaG5WVXlVeWUwSUo2UUF6YTNDLTlzQXg4SktWSldQam1BX3RjZFFoSVAwcDRaOdIBcEFVX3lxTE1yTVRvZXRWSUI5QTNHQ1dBT1JlLWVDVmNEU3Y4ajJpWmc1MHN2azE0TWJYbUlRUUNQbnhqSVBLWmtzR2ZheTJBZktSM1FzQVgxR01xZXBHTHhZaXB3Vi1rRkF6X3lBTVRiNWZDcFB6Q1U?oc=5"
   },
   {
    "title": "새해 코스피 4300에서 9000…증권사 분할 매수 주문",
@@ -121,6 +151,12 @@
    "source": "금융소비자뉴스",
    "date": "01.01 12:45",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQjBOWktNbHFzZGw1QkRBeGo1NW1xbFUwemxVV0s3dDViSnFPUVZiUm9MTWQ3eW15S0h0WjN0M1dsOW9Dd0hsMFR6emZqRTFpcG9ydl9FZEhzbTN3c1JPVUhZcEIyM2VFZ3c?oc=5"
+  },
+  {
+   "title": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\"",
+   "source": "뉴스핌",
+   "date": "01.01 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QUZqZUVhWTJneUliZ0haVFlWbXpIRlpEN3pXNVdWQm0xTDAtZXRCSnVoWkY1OVdKbndqYTZON1VrM0VNN3ZqVGZBdUFIanh5ZTR5OXVzTkxPNFVN?oc=5"
   },
   {
    "title": "pc앞에서 10분내 금리도 낮게 부자네스탁론",
@@ -163,6 +199,12 @@
    "source": "데일리한국",
    "date": "01.01 09:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wak9YU05pRk1wRjJDdDZMTldXWHRYSkgyd2NJUDhBbXNRa0VlSDhleFJTTzNRRVFYa0FzYk5nSWlXVGRxOWtaNDdfbm03ejlpOFM0MnFhVFN4NlVwbEFvbGtUdm5XRUwzbkJpR0gzSdIBc0FVX3lxTE9TZTlLeVJxS2E3QTREVzk0TmlOV2FYNTlWM29NRXNLX1ZGWUk1T1dMVVVpTGl4LW1GdnlXR3lzN2lqb2RINkJwNUFhYlgwck9oVHNEZVkwUXhleklDdE00LU5mQlNGUUdqS1N2MWN2RkFsY0E?oc=5"
+  },
+  {
+   "title": "'관료 수장' 굳어진 한국거래소...김용범 고사에 '민간 후보' 부상",
+   "source": "청년일보",
+   "date": "01.01 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RTE1UN1FTbVNuUXl0Mk9iT0l3X1JDQjRfczdILS1meVZFS0ZieWxNZDhaejZLUmlxdXRqTVRPRTZXSGtFVlVfOUw0NUJsTEZIU1VOM0hwRThaSG1YQmZRblZhdENaY1U?oc=5"
   },
   {
    "title": "올해 코스피 4000~9000 전망…주도주는 여전히 '반도체'[붉은양랠리 올까①]",
@@ -213,16 +255,34 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sSnBGUk9LdXBXUG0wNURORW5heldldDRWOUlzY0N2Z1JyS2JxTXVuaS14LVhiNDNHcXNjOWpocmFhT1ZXZ1NwU0JiTnd4R0V4RUgzaWFzVENWeG5D?oc=5"
   },
   {
+   "title": "\"4천피 추락 가능\" \"반도체 실적 확인시 1만피\"…증권가도 엇갈려",
+   "source": "뉴스1",
+   "date": "01.01 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeDVabTVEOG1zbE11dWc1T0piUUpJU0prR0t4WVUtLVJqOHNodHk3M2p3enFkYktzSlY0SExVVmY4anFGemtkbGRxODF4TVpPbm1XNW0zZV80Q1VtN2Vv?oc=5"
+  },
+  {
    "title": "거점 늘리기 넘어 역할 전환으로…국내 증권사 ’아시아 탑티어’ 로드맵 By FinancialPost",
    "source": "Investing.com 한국어",
    "date": "01.01 05:45",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZMC1zN3RPWnB3ZVYtOWphRkRxRVhTLU9LdG54dUY3RDZnbzFRX2VDV2hQTXkzaXVSbWstemxQT0pzQmVMRVJ0UjZNNnIzeVU1NnhKZGZ1SExWMzk5SXg1MmZLN0xZSHhsNVpTMGR4ek8?oc=5"
   },
   {
+   "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수",
+   "source": "데일리25",
+   "date": "01.01 05:13",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weC1sTC1tUVNDMkNuQW4zNnBhYkZtZ1hZUXdYdFRRd1NlZkZkcUFqbVhMaldibHdMTUQxTkVWQXJQX2M4R284YnE5dkYyS1RUR2EwQ2pfS3VaUjNfelNNSFdpV1ktcTQyLVBxRTVB?oc=5"
+  },
+  {
    "title": "브로커리지 호황 이어질까···증권업계, 2027년 실적 방어 전략 주목",
    "source": "스마트비즈",
    "date": "01.01 05:00",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hbFU3ajZpRXZtb19HcW4zcnlqazVMeGg2dm1iYmVLdlN6RTFXSWhlVWZHWlpuVi1xenFrTXlwWTZ2YXhnWFoxTTk5QUN1ck9DZm83SWJMTHhCeEhtenlfNElCaVJqSllNVnFKaw?oc=5"
+  },
+  {
+   "title": "[2027 금융전망②] 4대 금융지주, 수조원 승부수 통할까…비은행 경쟁 2라운드",
+   "source": "파이낸셜투데이",
+   "date": "01.01 00:30",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSRmpIa21zQnZTY2dpWG9qT1BHQU1wWkJ6VGt5UV82YVJZNk5XUHc2dkVteDhzcEZFZ3RCd0hsbXZRc0NIV09BTmpjZ0dwcFpSZ2N6TEUtdGE4Y1dCdWo4cjdsMkotT2NSTHfSAW5BVV95cUxNWjduSm92VFgwcXhFdTdDZkZBaTd0NGpIWmNNYnZYcXhpVEJEbXlBcl9qaXJsenZLY3NhbGdPZDU0aGRsbDRUVUQtX1dPQlNfMy1BZC1PdWw1eGZvdGY0Z3FRX0JOaDI4Vzl4aHF5QQ?oc=5"
   },
   {
    "title": "경험, 의존했거나 무시했거나…증권사 연구원들의 '양극화 반성'",
@@ -243,67 +303,19 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eVVtc1BsUzBheGNDTVhuMm9zN3gwMTM5cDB0eVVVUkh4LVFjNXEtenF4eGFqVTNpcnlTLWhxTTAtRDhEUEhYYzBnd2RJMTlkc1VqT2tB?oc=5"
   },
   {
+   "title": "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
+   "source": "더팩트",
+   "date": "01.01 00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUE1wUjVYM3J4dHFNelBfVUwtOFlQX1I3VXgtOTVFOXZLd1ItaEpLZFM5aTlEcGlXeFpvcWxmMTdHbEZuMUd3SzlSbWdTWHNyalJsR0pVZlFDQdIBVEFVX3lxTE5tMk9lYm5JQkpoS0JsWm1SVHBBOUx2ZUppT2ZLNG1sdGg3X1JreVlQZ0RkZDJBSnE5aUo0MlJmMF9WUmRZZGRmYkNKWDBzY1ZOdHhJZg?oc=5"
+  },
+  {
    "title": "[증시 2027 ①] 2026년엔 5천피, 올해는 어디까지?",
    "source": "IT조선",
    "date": "01.01 00:00",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsX2NQSjFlQ0lFT1ZTT1hINy1GaExSVTZkN1pEclYwdUNlanBYSmFmMGVnSjd4aDd1Vi14U1k3SW5tT1lySFJHYmY2R1U5SmZoSnBQbTVFWnFvcFBwT2d6VHp1eXNLTW9wbHhncGZDT03SAXRBVV95cUxOa2lOOFIzcFBJVFNSbXN6Uk9KVC0tRjNteTVUQ0ZZaklGcF9HV1JQWktHTlVNSXAzVFVhT3lYZDBUbmdpSU5hOGJrZGNxMlpVYVE2ZHA3Xzg5dTB6OWVzUmdMejIxZ0xYaVVEOE1uYk9oYXZJUQ?oc=5"
-  },
-  {
-   "title": "'도약' 외친 여의도... 증권사 8곳, 1년 전 약속 얼마나 지켰나",
-   "source": "뉴스락",
-   "date": "12.31 18:57",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWmV5OGVzNTU4OUVMMkNrdUZ2OWx6MGZCaGdWMHRLZzBacFNaMTJZVkZFcndHR1N4OWxnNkoxMXBiZ0g1Z2Q0QUtoNE5saldWTGR1UzVXT09lWWhDZXVvUXVpaDZDNlp5Y0xZbg?oc=5"
-  },
-  {
-   "title": "증권사 직원 사칭 투자사기 조직 현금 수거책 검거",
-   "source": "4차산업행정뉴스",
-   "date": "12.31 18:17",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DRjJLZTZJY3dqWWZ5U3NCaFNON3djb0ltSUM5Vm9VaWRzZnUyNWNCR0pZMnNudG9jR0hVcWo5dVV3YVkyVUppc0dTa253bUh6LWc?oc=5"
-  },
-  {
-   "title": "황성엽 금투협회장 “생산적 금융 위한 증권사 규제 개선”",
-   "source": "서울경제",
-   "date": "12.31 17:46",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Yi1BQXhxM2l6ZDc0Ni1VUGNrSHZxY2dPNmtiNV9KOWl4dTlNMk9mY1lrMUtQNkNYQmpvVE5IZjFodmtSSWYtOUxTWTlUbjN3Ni1B0gFTQVVfeXFMUHZiLUFBeHEzaXpkNzQ2LVVQY2tIdnFjZ082a2I1X0o5aXh1OU0yT2ZjWWsxS1A2Q1hCam9UTkhmMWh2a1JJZi05TFNZOVRuM3c2LUE?oc=5"
-  },
-  {
-   "title": "증권사 직원의 매도 거부, 법원은 인정하지 않았다",
-   "source": "로톡",
-   "date": "12.31 17:43",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EODB4ZXF5UXc0bk5rR2xDQlZHYWtxbmlfUzRlNGJ0RE9tRzJ1aklMNmJRMC04b3l4SVl3MGUyYkUyOThhQzh6Sml4aDRLUnpxdjVBMjFWSQ?oc=5"
-  },
-  {
-   "title": "증권사 직원 사칭 억대 금품 뜯어간 70대 수거책 덜미",
-   "source": "연합뉴스TV",
-   "date": "12.31 17:21",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SdFBYTnR6OUFSNHZGNkpyNms0NElvSXo3WFZ1VHJ3aDIyRUk5RjFJakF2ajYtU2N1WFctYlFXVjJWTmVNWE9HMUZQZUZacFFET2ZybzdIT3l2d0ZkWGF5c210ckRtMU0?oc=5"
-  },
-  {
-   "title": "2027년 코스피 9,300선 도전하나…증권가 반도체 실적 회복에 기대",
-   "source": "제민일보",
-   "date": "12.31 16:51",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMjJQaXVQd3Yzd083UmY2TmFoUXdqTFQ3VkxmeXB0ZmNjdEc3c1VXNklnekNZc0d5d3BMM0lhdVVOeTFieC1Bc2dJTExLWnV2SXI2UXFMY2wzeEQyRDRPZkxqZlRJMGM?oc=5"
-  },
-  {
-   "title": "\"원금 보전하고 이자까지\"…IMA·발행어음 인기몰이",
-   "source": "TradingView",
-   "date": "12.31 16:40",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veVdGRHJNTHV4VFEySi1BLTZydTQ1d3RJY2Vvc0x2ak9XampzWTRrSGpqVHJrdkdyLTFDZFBrZEdXZi1tdXZYckZBNFpHOTVtNWVTUFg3enotU3dUX3l6MUpQb1NvNWdl?oc=5"
-  },
-  {
-   "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
-   "source": "한국경제",
-   "date": "12.31 16:39",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5"
-  },
-  {
-   "title": "[2026년 10대 뉴스] 증권·자본시장_코스피 9000 돌파부터 ETF 500조·국고채 담합까지...격변의 증권업계",
-   "source": "이지경제",
-   "date": "12.31 16:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rR2dxYjJlYnc0Z0UyaFdES0V6MFIwVW5WWGx4SVE5bGF3MmptTFZtOGJuQ3Q4bGVjV1hvQkRiaDFpcjFDYzBVZXJ4UXV5dlZ6aHNhZnlTX0hQYTZFTVBVTzREYlVvOHh2WDJkS1dB?oc=5"
   }
  ],
- "industry_updated": "2027-01-02 15:25",
+ "industry_updated": "2027-01-02 23:05",
  "industry_days": 2,
  "hmc": [
   {
@@ -323,12 +335,6 @@
    "source": "전자신문",
    "date": "12.31 11:08",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45SDZTdEQwMVA0OGd1NlY0TkR5RERzWTA2bmVudWZOT0lJSGVkWmxtaGJoUmc0Y19sTmtoMElMUW9jeFQ2ZGdNaXJMdmdmUQ?oc=5"
-  },
-  {
-   "title": "中 전기차 경쟁력은 '412만원 싼 재료비'...현대차, '30%' 절감 나서",
-   "source": "뉴스핌",
-   "date": "12.31 10:13",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEZJaHNySDBzdnNKYnJ0a2h0bWVUOUNhUTRJaGlRd0lWYVJkdG9UQ2FVZGppWHAtUTJEZzk3NFhDdmlPQk1vYUxYdW40SzhzMThDNl81VmdidS1U?oc=5"
   },
   {
    "title": "비지트, 현대차증권 시리즈A 후속투자 유치…내년 매출 200억 원 목표",
@@ -451,12 +457,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CLW9hZnBJeXZVekFsdkJKbFpPY29UTXNHalBsR3ltbWwtRS1zb1hvQTQzNGRBUVlVa09HbUt3Z2tmMGt1ZnRuUlZ6cTAxWm5QcmdIcGNtVkxFVDRhQjJUZHNqdG5xSFNHNldfZEwybmdYODg?oc=5"
   },
   {
-   "title": "내년 ‘구천피’ 간다더니…모건스탠리 이어 현대차證도 7000대로 [마켓시그널]",
-   "source": "서울경제",
-   "date": "12.29 06:30",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wenBLYk91a2hJclY5cnZrYjlxeW1JWTNnV01IZFVBVURwMHhSbk9qdmdxU2t1R0p4TTVTSVZTX0k5bDJyaXRtWDgybkowTHpQM2fSAVNBVV95cUxNSG5JVlBNT1NaOHZjcmJ3Snp2NHRwVGpDeEtrQkhCdzZhX25uTDl6MWtuaWdOUkMwYkJHUkp6VFYydWhuTFluOFBjQ2N2cTJBRGVScw?oc=5"
-  },
-  {
    "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로",
    "source": "뉴스핌",
    "date": "12.29 06:02",
@@ -491,12 +491,6 @@
    "source": "뉴스스페이스",
    "date": "12.28 13:53",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54ZW9Mci1XaFRXS0RuYl8xVENQMUVqWTRodHJ2WlNtLVpxajBWbFR2UmUzeXdORkh3UkFlNGxJZ2N2UHN6LTdaMTB5dGp1cklBdF9MMmNJLV9yR1dPOWxSZA?oc=5"
-  },
-  {
-   "title": "내년 ‘구천피’ 간다더니…모건스탠리 이어 현대차證도 7…-증권플러스",
-   "source": "증권플러스",
-   "date": "12.28 13:30",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kWEtMaFY3cmJiZFVFOWtkeWQwaXZQUU1kdjZYNUhxc2s3cXdoeV8zTWtvWjRZVmxlSVFGenJBU05pRXF4ZUdVTi16NmpEQjBXM0xSWDkyUQ?oc=5"
   },
   {
    "title": "현대차證, 코스피 눈높이 9000→7500 낮췄지만…여전히 43% 상승 여력",
@@ -571,28 +565,28 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JTVJQekNCTUczV0xXZ2pVS1JBWEVySXoxWHJfSGZSQW9PZ1BfV0MzVWltWjBvVG5OcDM1Qk1wTEVITmZmbWRhOHQyOVhSZlhQWU9TaFRkY3JOTHRKNVAyWGEzbEktMmUxenNCTU1XUUlRSTQ?oc=5"
   },
   {
-   "title": "월급 200만원 93년생 간호사, 4년 만에 '자산 27억' 비결은…",
-   "source": "뉴시스",
-   "date": "12.24 00:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yTFNYTlN4ejJJU0sxSDhVdmNHVVVQM3NiUjZveHQyR29CM0dzRDZUUXpoU1c5YU51R2Q2WTBVOW8tRmF5aW9IX3FicFd0RmdqT29GYkJZeU1jTXJEQWFjZ9IBeEFVX3lxTE5CcWtud3BKeU5aUUJUdW41bXFoQm5VSW5OXzZGQ0lFOWFSNWhzazlId21NOUNnVTBWQm5NVENwZDZSVkZjU25EVGlfeDZLN3dyMUxfVlBBd1VuSXJGV2xDQzhoMjlkQVhFak1nTmJFS2Y0ZGpqX2dEMQ?oc=5"
-  },
-  {
    "title": "[리포트 브리핑]한국타이어앤테크놀로지, '관세 확정, 이제 원가 하락이 보인다' 목표가 83,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.23 17:00",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12alhwa2d1VFpvSDZaSDhPU0hnQTQ3THBlNUJkMGJWMXJsSHVyOWZOQVFkcTNrT3QzYlhpVEozd3p2LU5MWDlDRERRT0o5MXVONE5yd2o2YmRyN29O?oc=5"
   },
   {
-   "title": "현대차證 “한국타이어앤테크놀로지, EU 상계관세 확정… 목표가 8만3000원으로 상향”",
-   "source": "Chosunbiz",
+   "title": "아틀라스가 배웅하는 무인 로보택시…현대차그룹, 티저 영상 공개",
+   "source": "뉴스핌",
    "date": "12.23 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHN4V3o4Q0tDV3k3QWtxWXZVbVJtNTBvQm9aZ2d5RjJBQ0VER0hLNHdyaVJUR1lIU09ZVTdvblRsaERIYVN6UWNUWE1Id3RDYlIxV2hrS2lIY0hOZHM4QkIyZHA5cEdJR1RWcDd3ZXhKMS14akl6MGhhbzFFQi01VXNzNjlVMko40gGcAUFVX3lxTE9FYkVBUUxTT1h1ci1RSWduSFBNVXhqd21TSE1sR3ktU1pxalpjT3V4MGIyV1lxanItWkFLUVFudEY0UmFJbGFhdDJuN0tkZ1dGR3VkS2tKakQ4aEl6ZWIxQnlzN0ZOWmMwQUtEMjNSdUliZkVrWnlxbTBpbk1lQjd0bHdSSmxuSUhvMkdMUlpUcXV3RmtZQzFxT1dYSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85OFZSVTY5QnhHWXBaUWwxdmNPbnB6Z3hQZVJ1aHk3V05ZVWNVR0JoYVdGWXkzSmJQZVEtXzB5OGZEbVpaVnB5bHNvblhVdzZSOHdmMVRQUmdST2ky?oc=5"
   },
   {
    "title": "[모닝 리포트] \"한국타이어, 관세 우려 완화에 목표주가 상향\"",
    "source": "뉴스핌",
    "date": "12.23 08:37",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mZE9QbHBTQVRkQnF1Z093QjBxaVlFdUhoUEJjdm5hR19RWGZxM1RHSC1YTFdTdG1KSUdiOU9FRUcwWU1IbW5rX21oLXliRE84NDZDbkgwT2RnT2la?oc=5"
+  },
+  {
+   "title": "[모닝 리포트] \"중소형 증권株 주목…부국·대신·교보·현대차證 관심\"",
+   "source": "뉴스핌",
+   "date": "12.22 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CRkI1eGllU2xnQ3VEYWlpd3huVUhqNmxfRmU2NlpMUnZWWTFJeVZhallNWWlyRjNNYzhpWWd1d29aNEJvOUlPODN4VDg3LUdoR3BmMHJ0TFZCaURN?oc=5"
   },
   {
    "title": "우리은행 신탁 고객 겨냥한 현대차증권…달러 DLB 133억 발행 추진",
@@ -605,12 +599,6 @@
    "source": "머니투데이",
    "date": "12.22 17:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KbHMwMm4xLU9aSkpRTE1yd3pITi03anJZYXJxZXdEUXBZZVdmTDI5THpzekd2NzNKeWFoLXYzQ0NWbXBrdG5LTFNOTVlWSG0tdlJkYmRTRlpxd0sxOC0yekxKZFExRWZq0gFuQVVfeXFMTmNacVB3bXgtYkFuREVpYzE2QUQ1cjY2SFhLWm4zNnh6WEVxejZGXy1XU3VnLXR3cDVvTUFoY3kxdDRBT0NITG9fRHVCcXo4VXhIZHE4STViVGN6X05rQWVTTzRVOExUdWpaVnJOSEE?oc=5"
-  },
-  {
-   "title": "현대차·기아, 11월 유럽 판매 7만5289대…전년比 5.4% 감소",
-   "source": "뉴스핌",
-   "date": "12.22 16:12",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ONHF4ZGpJLWdhTGI3SXdxZFhPblNXdGMwdmxCYTVJS3cxVzdfZEtHTlBKZ1JZY0NDblQ3QjJrbWgxTkQwaXpXaXJQN0QzeTBQeWRZZWtOazVOeEJm?oc=5"
   },
   {
    "title": "대형 증권주 반등에 중소형주도 들썩이나...교보·현대차증권 배당 매력 부각",
@@ -637,12 +625,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjY3RDNlVZelR5cVMyTkpybEtRVUhua3hVekNodDE3UGo1Z25QaV96NzV4V1VCckNSaVh3TDNKU05qQTI4eWJGOE5HQmVIRm9HWll4bi00Um5HXzQ?oc=5"
   },
   {
-   "title": "[모닝 리포트] \"중소형 증권株 주목…부국·대신·교보·현대차證 관심\"",
-   "source": "뉴스핌",
-   "date": "12.22 08:54",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CRkI1eGllU2xnQ3VEYWlpd3huVUhqNmxfRmU2NlpMUnZWWTFJeVZhallNWWlyRjNNYzhpWWd1d29aNEJvOUlPODN4VDg3LUdoR3BmMHJ0TFZCaURN?oc=5"
-  },
-  {
    "title": "[리포트 브리핑]HLB이노베이션, '예상보다 더 좋았던 데이터' 목표가 25,000원 - 현대차증권",
    "source": "뉴스핌",
    "date": "12.22 08:48",
@@ -667,10 +649,22 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mS1pJeFdTQnMzZmFBVkZITTRZLWdKbms1aGhJc1BRcFFERkFWNUdTb2YtQXA4ZTBfMHJXNTR4QXdzaFJtTHNsS3BYWHJ6UmVibm91WVBneTFhdzdCSmZXUnpFSjlkOUVG?oc=5"
   },
   {
+   "title": "현대위아, 계열사 현대차증권에 퇴직연금 200억 맡긴다",
+   "source": "한스경제",
+   "date": "12.21 17:10",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jd3RIdnFNaUg1alR1ZEVGYnJqWTJxVVhob3l2RFZ4VHVKYk40Ul9uaVJKVWVDTG9xMHVjV1gwVThrTkhpMGF2YnRsSno4Vy16U3lvTGVKdmxYdm1iR3R4QndPMmw2MUVGcTZF0gFvQVVfeXFMTjQxQ0VOa0l2U0xQNl9CRGlZcWN1c2JuQk5Vd0t6a2lkNThwOTk0YTNZcmVmOXRUUlBzejRSWFdxVjBNMjNrOVRfNGI3cXlLM0t6YnFrWVFKS0lHWTFPeWNNTTJUZmo1Zzd3NTlZQ1pJ?oc=5"
+  },
+  {
    "title": "현대차증권 해킹으로 고객 1만 9천여 명 개인정보 유출‥계좌번호 등 포함",
    "source": "MBC 뉴스",
    "date": "12.21 17:00",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnY3Q0THAwRjgwaTBPRkdaaENwOE9HLVIzNlNCaU9NZUgzY0IxbEpsNENVRlloZlJoZHVHM2xRQ1drZ0t2OW1pSTFJQXBlVEJpOXQ0dGprZVo2LXpYV2hWMmM3dk9MRFM1M1NxdzVHWDB3TWg3RWfSAXZBVV95cUxQNW5KWE5RMVBobnp4Y29aVHlFRmo4eEJ1WlVKb2dkYklmWGhUc3NSdU90QWlNNVJhaTExbnFSOU0wN2Y2NXZfcUlrMGE4QnZKZUJNZG82OG1pLTN2V0NuTmx3YzQ1c3ZSNFhYOFNUWGEwdDRPWHFB?oc=5"
+  },
+  {
+   "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
+   "source": "보안뉴스",
+   "date": "12.21 17:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QMnRjQTdUbHpNVC1JbUV4UUp1VkdTUENMTmVTVVladEM0S3M2S29pYTZXTnA3dVZkMFh4QTZoaU5XUExndGtGcWdkY1FodUJzT1VOSnhubDNfSkVJYkpfeWVpZFNVWDFidEhV?oc=5"
   },
   {
    "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
@@ -697,16 +691,34 @@
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VMW51aXEzR0FkRDJOOG8yX25jU096eG15NTd5R2pWWlNoSVBGdkZYQ2JhUGtKNGxOcUFuY2FhNVRuTklGWlVMZnFJaDBSSFk?oc=5"
   },
   {
+   "title": "증권가 해킹 또 터졌다…현대차증권 고객정보 1만9225명 유출",
+   "source": "뉴스핌",
+   "date": "12.21 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85bTM1MlZVeWJOVkxQM20zVkV6NTNMUVVNOFkxRHl2S0E5Wml5N0pEZV9raGtvU0lvb1N0dDV2d1gzWkdLdW9ONDZPdXdXeFRtRTQyaUJrVXprV2t0?oc=5"
+  },
+  {
+   "title": "현대차증권도 뚫렸다…고객 1만9225명 개인정보 유출",
+   "source": "조세일보",
+   "date": "12.21 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SnQ0YXBjUnpMa19HeHFuODVQM0lZLVJSRHZhU29ITjdvNlMyXzlIUU5oX0pUTnROSWViUTV4Y0RBcEl5UFpDUG9PbFRpNWNtbC0xRHctZVBkbXNSeXJGajEyTnFFVDZPM0E?oc=5"
+  },
+  {
    "title": "현대차증권 해킹 당해…계좌번호 등 1만 9225명 고객정보 유출",
    "source": "뉴스1",
    "date": "12.21 17:00",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QRWJBZ3liOHVfM09DbWNmTkFfWXJqRFl6cWhfM2g1d2dsYklVX05IdlRKeFZ6bkV2T3I2alJNbDFMQl9BYTVMakgtX2N2NVhROHRnZllocVFlbElUb05V?oc=5"
   },
   {
-   "title": "현대차증권 해킹 1만9225명 정보 유출, 계좌번호·주소까지…비밀번호 바꾸세요",
-   "source": "제민일보",
-   "date": "12.21 16:54",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVN1lJMmJPM2Z6bE9ScHpfSnBzemp5QmJzbUhjY3B2czFiS2tHVWZNb0pRLS12VDNSdjdPTG5qekM1Y2owaHluajBfdFpENHg0RlMtMk54QUJySzZvOEEyempFb2dxUQ?oc=5"
+   "title": "[리포트 브리핑]LG생활건강, '체질 개선에 시간이 필요' 목표가 260,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "date": "12.21 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PbS1HM1dDaEtVSkV4UHZ2YzdSTm4xT0hMWjVHYU9samxVTmt1LUtxSWlKRmhrREhJWEticE91OVdKcVFsb1RPQjRIZndwZEZEcGJKMmpWVnJpUktU?oc=5"
+  },
+  {
+   "title": "\"LG생활건강, 단기간 내 수익 개선 제한적일 듯\"-현대차",
+   "source": "머니투데이",
+   "date": "12.21 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TY1ZoTzJrMGlEMXl3MGQ3bHpwNDhkMFhidGkwUXZtdWxwbmRtNE9BOXdyVWZOaUFkZVRJSUI4VzdFa1BlQkMyMnBDc0lnSlJRZjgzMEhxS0JfZG41YnBFc3dEbEFieENt0gFuQVVfeXFMTkNJVk9IZGVIS3UtNzNVQUtEWW1ycU92MTc2bnNtTDFvMXU2QmJTbXNjV2xOaEFkQ3VLU29wZlZkTW9NTlpEVzd0RkVOZ0pnR2pCdVlFWk9YTGlnaEU2c0JDMTdlSDRDSFl2NkpzbHc?oc=5"
   },
   {
    "title": "현대위아, 현대차증권과 DC형 퇴직연금 200억 원 거래 예정…2027년 1분기",
@@ -725,12 +737,6 @@
    "source": "강원도민일보",
    "date": "12.21 15:58",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QcmlfU3RnTDFPTlpqWWRGbzExVE9OSFdTMmdNcVQ5ZHNWeXJkV19ubVF0QmZyVFk3NDhjWHp2bzQ3T1lXRnBQdkFVUmJNMDVsZ01PNU56Zm5Cc2pKVDMzbURwSjRrbDg?oc=5"
-  },
-  {
-   "title": "현대차증권도 뚫렸다…고객 1만9225명 정보 유출",
-   "source": "시사저널",
-   "date": "12.21 15:18",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XVFJUZVFrMy1FMFdYUUNVNUpzTFZFaG5sY3hKcTZSSnRLcVB2TXEzbFBqWklZSy14VzBvQ2ppdzdFMXdDVENvUXlLZXlOT1JKRUxsR2t1dGRwNVE1N3hnT2g0bTRsbnQySHlkYmhWUdIBc0FVX3lxTE9CakQ3Y1dMRXFTN2N6b2tKX1NORkRaakM1TTJ0RmFxc0o3SVpzZU54aU43Z2pRUU0zdzRQWDF3eHVYaW83Q1c0Q09JRWNPOHhUeVAzendCcUFWNnA2d0I3a05SZjdKV1JoNXVOTU5JUWhGbFk?oc=5"
   },
   {
    "title": "현대차증권, 고객 1만9225명 개인정보 유출…“비밀번호 암호화, 2차 피해 없어”",
@@ -769,7 +775,7 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHNGczZ6R0FrUWFubHdid1pRLXRIXzREbmxFb21XOGRPRmpvdDRBWmNBYXg5RXROZmtURkdKdHl0amlzOVJoQWE1U244aS1QLW16R0ZFX3JjV1dUU0xxUG9fc2VZSVZha1hlVW5VRTBKMDRwckF5dXpVcnh6bFk4d2Z4X2s?oc=5"
   }
  ],
- "hmc_updated": "2027-01-02 15:25",
+ "hmc_updated": "2027-01-02 23:05",
  "hmc_days": 14,
- "updated": "2027-01-02 15:25"
+ "updated": "2027-01-02 23:05"
 }
